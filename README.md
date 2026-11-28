@@ -8,7 +8,7 @@
 
 ```
 SKILL.md                       # Skill 入口（Agent 加载时读取）
-使用与方法说明.md                # 完整调用步骤、关键方法、失败处理、自查
+usage-and-method.md                # 完整调用步骤、关键方法、失败处理、自查
 scripts/                       # 8 个确定性脚本（Python 3.9+，仅 PDF 需 PyMuPDF）
   segment.py                   #   分段 + 多栏阅读顺序 + 跨页续段 + 守恒要素抽取
   glossary.py                  #   术语候选提取 / 锁定 / 强制执行核验
