@@ -1,0 +1,1536 @@
+{
+  "skill": "literature-bilingual-translation",
+  "tool": "verify.py",
+  "version": "1.0.0",
+  "status": "pass",
+  "case_id": null,
+  "stats": {
+    "segments_translatable": 169,
+    "segments_translated": 169,
+    "segments_clean": 168,
+    "blockers": 0,
+    "warnings": 1,
+    "coverage": 1.0,
+    "segment_pass_rate": 0.9941,
+    "terminology_consistency": 1.0,
+    "numbers_checked": 282,
+    "citations_checked": 77
+  },
+  "per_segment": [
+    {
+      "id": "p000",
+      "kind": "title",
+      "source_chars": 42,
+      "target_chars": 29,
+      "flags": []
+    },
+    {
+      "id": "p015",
+      "kind": "heading",
+      "source_chars": 8,
+      "target_chars": 2,
+      "flags": []
+    },
+    {
+      "id": "p016",
+      "kind": "paragraph",
+      "source_chars": 1320,
+      "target_chars": 462,
+      "flags": []
+    },
+    {
+      "id": "p017",
+      "kind": "paragraph",
+      "source_chars": 114,
+      "target_chars": 35,
+      "flags": []
+    },
+    {
+      "id": "p018",
+      "kind": "heading",
+      "source_chars": 14,
+      "target_chars": 4,
+      "flags": []
+    },
+    {
+      "id": "p019",
+      "kind": "paragraph",
+      "source_chars": 1174,
+      "target_chars": 453,
+      "flags": []
+    },
+    {
+      "id": "p020",
+      "kind": "paragraph",
+      "source_chars": 121,
+      "target_chars": 36,
+      "flags": []
+    },
+    {
+      "id": "p021",
+      "kind": "paragraph",
+      "source_chars": 1405,
+      "target_chars": 674,
+      "flags": []
+    },
+    {
+      "id": "p022",
+      "kind": "paragraph",
+      "source_chars": 908,
+      "target_chars": 276,
+      "flags": []
+    },
+    {
+      "id": "p023",
+      "kind": "paragraph",
+      "source_chars": 55,
+      "target_chars": 20,
+      "flags": []
+    },
+    {
+      "id": "p024",
+      "kind": "paragraph",
+      "source_chars": 505,
+      "target_chars": 135,
+      "flags": []
+    },
+    {
+      "id": "p025",
+      "kind": "paragraph",
+      "source_chars": 264,
+      "target_chars": 79,
+      "flags": []
+    },
+    {
+      "id": "p026",
+      "kind": "paragraph",
+      "source_chars": 297,
+      "target_chars": 133,
+      "flags": []
+    },
+    {
+      "id": "p027",
+      "kind": "paragraph",
+      "source_chars": 372,
+      "target_chars": 111,
+      "flags": []
+    },
+    {
+      "id": "p028",
+      "kind": "heading",
+      "source_chars": 29,
+      "target_chars": 9,
+      "flags": []
+    },
+    {
+      "id": "p029",
+      "kind": "heading",
+      "source_chars": 15,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p030",
+      "kind": "paragraph",
+      "source_chars": 130,
+      "target_chars": 57,
+      "flags": []
+    },
+    {
+      "id": "p032",
+      "kind": "paragraph",
+      "source_chars": 251,
+      "target_chars": 72,
+      "flags": []
+    },
+    {
+      "id": "p035",
+      "kind": "paragraph",
+      "source_chars": 247,
+      "target_chars": 80,
+      "flags": []
+    },
+    {
+      "id": "p047",
+      "kind": "paragraph",
+      "source_chars": 129,
+      "target_chars": 44,
+      "flags": []
+    },
+    {
+      "id": "p048",
+      "kind": "heading",
+      "source_chars": 31,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p049",
+      "kind": "paragraph",
+      "source_chars": 35,
+      "target_chars": 14,
+      "flags": []
+    },
+    {
+      "id": "p051",
+      "kind": "paragraph",
+      "source_chars": 407,
+      "target_chars": 229,
+      "flags": []
+    },
+    {
+      "id": "p053",
+      "kind": "paragraph",
+      "source_chars": 378,
+      "target_chars": 114,
+      "flags": []
+    },
+    {
+      "id": "p054",
+      "kind": "heading",
+      "source_chars": 31,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p055",
+      "kind": "paragraph",
+      "source_chars": 90,
+      "target_chars": 40,
+      "flags": []
+    },
+    {
+      "id": "p059",
+      "kind": "paragraph",
+      "source_chars": 835,
+      "target_chars": 359,
+      "flags": []
+    },
+    {
+      "id": "p060",
+      "kind": "paragraph",
+      "source_chars": 20,
+      "target_chars": 20,
+      "flags": []
+    },
+    {
+      "id": "p061",
+      "kind": "paragraph",
+      "source_chars": 14,
+      "target_chars": 14,
+      "flags": []
+    },
+    {
+      "id": "p062",
+      "kind": "paragraph",
+      "source_chars": 16,
+      "target_chars": 16,
+      "flags": []
+    },
+    {
+      "id": "p063",
+      "kind": "paragraph",
+      "source_chars": 366,
+      "target_chars": 183,
+      "flags": []
+    },
+    {
+      "id": "p064",
+      "kind": "paragraph",
+      "source_chars": 319,
+      "target_chars": 134,
+      "flags": []
+    },
+    {
+      "id": "p065",
+      "kind": "paragraph",
+      "source_chars": 11,
+      "target_chars": 11,
+      "flags": []
+    },
+    {
+      "id": "p066",
+      "kind": "paragraph",
+      "source_chars": 3,
+      "target_chars": 3,
+      "flags": []
+    },
+    {
+      "id": "p067",
+      "kind": "paragraph",
+      "source_chars": 16,
+      "target_chars": 16,
+      "flags": []
+    },
+    {
+      "id": "p068",
+      "kind": "paragraph",
+      "source_chars": 279,
+      "target_chars": 93,
+      "flags": []
+    },
+    {
+      "id": "p069",
+      "kind": "paragraph",
+      "source_chars": 15,
+      "target_chars": 15,
+      "flags": []
+    },
+    {
+      "id": "p070",
+      "kind": "paragraph",
+      "source_chars": 6,
+      "target_chars": 6,
+      "flags": []
+    },
+    {
+      "id": "p071",
+      "kind": "paragraph",
+      "source_chars": 11,
+      "target_chars": 11,
+      "flags": []
+    },
+    {
+      "id": "p072",
+      "kind": "paragraph",
+      "source_chars": 782,
+      "target_chars": 269,
+      "flags": [
+        "number_mismatch"
+      ]
+    },
+    {
+      "id": "p073",
+      "kind": "heading",
+      "source_chars": 19,
+      "target_chars": 7,
+      "flags": []
+    },
+    {
+      "id": "p074",
+      "kind": "paragraph",
+      "source_chars": 240,
+      "target_chars": 83,
+      "flags": []
+    },
+    {
+      "id": "p075",
+      "kind": "heading",
+      "source_chars": 15,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p076",
+      "kind": "paragraph",
+      "source_chars": 597,
+      "target_chars": 176,
+      "flags": []
+    },
+    {
+      "id": "p078",
+      "kind": "paragraph",
+      "source_chars": 148,
+      "target_chars": 54,
+      "flags": []
+    },
+    {
+      "id": "p079",
+      "kind": "heading",
+      "source_chars": 29,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p080",
+      "kind": "heading",
+      "source_chars": 15,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p081",
+      "kind": "paragraph",
+      "source_chars": 260,
+      "target_chars": 89,
+      "flags": []
+    },
+    {
+      "id": "p085",
+      "kind": "paragraph",
+      "source_chars": 204,
+      "target_chars": 81,
+      "flags": []
+    },
+    {
+      "id": "p086",
+      "kind": "paragraph",
+      "source_chars": 12,
+      "target_chars": 12,
+      "flags": []
+    },
+    {
+      "id": "p087",
+      "kind": "paragraph",
+      "source_chars": 6,
+      "target_chars": 6,
+      "flags": []
+    },
+    {
+      "id": "p088",
+      "kind": "paragraph",
+      "source_chars": 1,
+      "target_chars": 1,
+      "flags": []
+    },
+    {
+      "id": "p089",
+      "kind": "paragraph",
+      "source_chars": 1,
+      "target_chars": 1,
+      "flags": []
+    },
+    {
+      "id": "p093",
+      "kind": "paragraph",
+      "source_chars": 28,
+      "target_chars": 28,
+      "flags": []
+    },
+    {
+      "id": "p094",
+      "kind": "paragraph",
+      "source_chars": 6,
+      "target_chars": 6,
+      "flags": []
+    },
+    {
+      "id": "p102",
+      "kind": "paragraph",
+      "source_chars": 420,
+      "target_chars": 127,
+      "flags": []
+    },
+    {
+      "id": "p103",
+      "kind": "heading",
+      "source_chars": 18,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p104",
+      "kind": "paragraph",
+      "source_chars": 213,
+      "target_chars": 91,
+      "flags": []
+    },
+    {
+      "id": "p112",
+      "kind": "paragraph",
+      "source_chars": 215,
+      "target_chars": 103,
+      "flags": []
+    },
+    {
+      "id": "p121",
+      "kind": "paragraph",
+      "source_chars": 142,
+      "target_chars": 39,
+      "flags": []
+    },
+    {
+      "id": "p122",
+      "kind": "paragraph",
+      "source_chars": 155,
+      "target_chars": 48,
+      "flags": []
+    },
+    {
+      "id": "p123",
+      "kind": "paragraph",
+      "source_chars": 373,
+      "target_chars": 107,
+      "flags": []
+    },
+    {
+      "id": "p142",
+      "kind": "paragraph",
+      "source_chars": 28,
+      "target_chars": 12,
+      "flags": []
+    },
+    {
+      "id": "p143",
+      "kind": "paragraph",
+      "source_chars": 8,
+      "target_chars": 2,
+      "flags": []
+    },
+    {
+      "id": "p144",
+      "kind": "caption",
+      "source_chars": 60,
+      "target_chars": 20,
+      "flags": []
+    },
+    {
+      "id": "p145",
+      "kind": "heading",
+      "source_chars": 22,
+      "target_chars": 12,
+      "flags": []
+    },
+    {
+      "id": "p146",
+      "kind": "paragraph",
+      "source_chars": 388,
+      "target_chars": 132,
+      "flags": []
+    },
+    {
+      "id": "p147",
+      "kind": "paragraph",
+      "source_chars": 87,
+      "target_chars": 28,
+      "flags": []
+    },
+    {
+      "id": "p148",
+      "kind": "paragraph",
+      "source_chars": 20,
+      "target_chars": 20,
+      "flags": []
+    },
+    {
+      "id": "p153",
+      "kind": "paragraph",
+      "source_chars": 56,
+      "target_chars": 29,
+      "flags": []
+    },
+    {
+      "id": "p154",
+      "kind": "paragraph",
+      "source_chars": 4,
+      "target_chars": 4,
+      "flags": []
+    },
+    {
+      "id": "p155",
+      "kind": "paragraph",
+      "source_chars": 266,
+      "target_chars": 115,
+      "flags": []
+    },
+    {
+      "id": "p159",
+      "kind": "paragraph",
+      "source_chars": 837,
+      "target_chars": 320,
+      "flags": []
+    },
+    {
+      "id": "p170",
+      "kind": "paragraph",
+      "source_chars": 334,
+      "target_chars": 91,
+      "flags": []
+    },
+    {
+      "id": "p171",
+      "kind": "heading",
+      "source_chars": 27,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p172",
+      "kind": "heading",
+      "source_chars": 33,
+      "target_chars": 20,
+      "flags": []
+    },
+    {
+      "id": "p173",
+      "kind": "paragraph",
+      "source_chars": 204,
+      "target_chars": 79,
+      "flags": []
+    },
+    {
+      "id": "p176",
+      "kind": "paragraph",
+      "source_chars": 182,
+      "target_chars": 60,
+      "flags": []
+    },
+    {
+      "id": "p178",
+      "kind": "paragraph",
+      "source_chars": 59,
+      "target_chars": 16,
+      "flags": []
+    },
+    {
+      "id": "p180",
+      "kind": "paragraph",
+      "source_chars": 285,
+      "target_chars": 94,
+      "flags": []
+    },
+    {
+      "id": "p184",
+      "kind": "paragraph",
+      "source_chars": 145,
+      "target_chars": 65,
+      "flags": []
+    },
+    {
+      "id": "p186",
+      "kind": "paragraph",
+      "source_chars": 44,
+      "target_chars": 9,
+      "flags": []
+    },
+    {
+      "id": "p189",
+      "kind": "paragraph",
+      "source_chars": 84,
+      "target_chars": 46,
+      "flags": []
+    },
+    {
+      "id": "p190",
+      "kind": "paragraph",
+      "source_chars": 94,
+      "target_chars": 40,
+      "flags": []
+    },
+    {
+      "id": "p192",
+      "kind": "paragraph",
+      "source_chars": 89,
+      "target_chars": 29,
+      "flags": []
+    },
+    {
+      "id": "p195",
+      "kind": "paragraph",
+      "source_chars": 423,
+      "target_chars": 184,
+      "flags": []
+    },
+    {
+      "id": "p197",
+      "kind": "paragraph",
+      "source_chars": 92,
+      "target_chars": 38,
+      "flags": []
+    },
+    {
+      "id": "p199",
+      "kind": "paragraph",
+      "source_chars": 111,
+      "target_chars": 46,
+      "flags": []
+    },
+    {
+      "id": "p201",
+      "kind": "paragraph",
+      "source_chars": 102,
+      "target_chars": 45,
+      "flags": []
+    },
+    {
+      "id": "p204",
+      "kind": "paragraph",
+      "source_chars": 186,
+      "target_chars": 87,
+      "flags": []
+    },
+    {
+      "id": "p207",
+      "kind": "paragraph",
+      "source_chars": 65,
+      "target_chars": 30,
+      "flags": []
+    },
+    {
+      "id": "p210",
+      "kind": "heading",
+      "source_chars": 73,
+      "target_chars": 19,
+      "flags": []
+    },
+    {
+      "id": "p211",
+      "kind": "paragraph",
+      "source_chars": 42,
+      "target_chars": 5,
+      "flags": []
+    },
+    {
+      "id": "p212",
+      "kind": "paragraph",
+      "source_chars": 90,
+      "target_chars": 34,
+      "flags": []
+    },
+    {
+      "id": "p213",
+      "kind": "paragraph",
+      "source_chars": 15,
+      "target_chars": 21,
+      "flags": []
+    },
+    {
+      "id": "p214",
+      "kind": "paragraph",
+      "source_chars": 31,
+      "target_chars": 31,
+      "flags": []
+    },
+    {
+      "id": "p215",
+      "kind": "paragraph",
+      "source_chars": 31,
+      "target_chars": 31,
+      "flags": []
+    },
+    {
+      "id": "p216",
+      "kind": "paragraph",
+      "source_chars": 3,
+      "target_chars": 3,
+      "flags": []
+    },
+    {
+      "id": "p217",
+      "kind": "paragraph",
+      "source_chars": 11,
+      "target_chars": 11,
+      "flags": []
+    },
+    {
+      "id": "p231",
+      "kind": "paragraph",
+      "source_chars": 23,
+      "target_chars": 23,
+      "flags": []
+    },
+    {
+      "id": "p237",
+      "kind": "paragraph",
+      "source_chars": 36,
+      "target_chars": 23,
+      "flags": []
+    },
+    {
+      "id": "p238",
+      "kind": "caption",
+      "source_chars": 34,
+      "target_chars": 15,
+      "flags": []
+    },
+    {
+      "id": "p239",
+      "kind": "heading",
+      "source_chars": 29,
+      "target_chars": 16,
+      "flags": []
+    },
+    {
+      "id": "p240",
+      "kind": "paragraph",
+      "source_chars": 163,
+      "target_chars": 69,
+      "flags": []
+    },
+    {
+      "id": "p247",
+      "kind": "paragraph",
+      "source_chars": 89,
+      "target_chars": 60,
+      "flags": []
+    },
+    {
+      "id": "p249",
+      "kind": "paragraph",
+      "source_chars": 122,
+      "target_chars": 75,
+      "flags": []
+    },
+    {
+      "id": "p270",
+      "kind": "paragraph",
+      "source_chars": 108,
+      "target_chars": 60,
+      "flags": []
+    },
+    {
+      "id": "p271",
+      "kind": "heading",
+      "source_chars": 28,
+      "target_chars": 7,
+      "flags": []
+    },
+    {
+      "id": "p272",
+      "kind": "paragraph",
+      "source_chars": 567,
+      "target_chars": 271,
+      "flags": []
+    },
+    {
+      "id": "p273",
+      "kind": "caption",
+      "source_chars": 185,
+      "target_chars": 104,
+      "flags": []
+    },
+    {
+      "id": "p274",
+      "kind": "paragraph",
+      "source_chars": 10,
+      "target_chars": 7,
+      "flags": []
+    },
+    {
+      "id": "p275",
+      "kind": "paragraph",
+      "source_chars": 56,
+      "target_chars": 56,
+      "flags": []
+    },
+    {
+      "id": "p276",
+      "kind": "paragraph",
+      "source_chars": 159,
+      "target_chars": 71,
+      "flags": []
+    },
+    {
+      "id": "p277",
+      "kind": "heading",
+      "source_chars": 23,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p278",
+      "kind": "paragraph",
+      "source_chars": 100,
+      "target_chars": 34,
+      "flags": []
+    },
+    {
+      "id": "p279",
+      "kind": "heading",
+      "source_chars": 27,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p280",
+      "kind": "paragraph",
+      "source_chars": 214,
+      "target_chars": 113,
+      "flags": []
+    },
+    {
+      "id": "p281",
+      "kind": "heading",
+      "source_chars": 28,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p282",
+      "kind": "paragraph",
+      "source_chars": 893,
+      "target_chars": 387,
+      "flags": []
+    },
+    {
+      "id": "p283",
+      "kind": "heading",
+      "source_chars": 13,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p284",
+      "kind": "paragraph",
+      "source_chars": 194,
+      "target_chars": 85,
+      "flags": []
+    },
+    {
+      "id": "p285",
+      "kind": "heading",
+      "source_chars": 34,
+      "target_chars": 11,
+      "flags": []
+    },
+    {
+      "id": "p286",
+      "kind": "paragraph",
+      "source_chars": 239,
+      "target_chars": 68,
+      "flags": []
+    },
+    {
+      "id": "p287",
+      "kind": "heading",
+      "source_chars": 27,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p288",
+      "kind": "paragraph",
+      "source_chars": 461,
+      "target_chars": 253,
+      "flags": []
+    },
+    {
+      "id": "p289",
+      "kind": "heading",
+      "source_chars": 28,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p290",
+      "kind": "paragraph",
+      "source_chars": 373,
+      "target_chars": 167,
+      "flags": []
+    },
+    {
+      "id": "p291",
+      "kind": "heading",
+      "source_chars": 13,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p292",
+      "kind": "paragraph",
+      "source_chars": 143,
+      "target_chars": 53,
+      "flags": []
+    },
+    {
+      "id": "p293",
+      "kind": "paragraph",
+      "source_chars": 13,
+      "target_chars": 13,
+      "flags": []
+    },
+    {
+      "id": "p294",
+      "kind": "paragraph",
+      "source_chars": 38,
+      "target_chars": 38,
+      "flags": []
+    },
+    {
+      "id": "p295",
+      "kind": "paragraph",
+      "source_chars": 8,
+      "target_chars": 6,
+      "flags": []
+    },
+    {
+      "id": "p296",
+      "kind": "paragraph",
+      "source_chars": 7,
+      "target_chars": 5,
+      "flags": []
+    },
+    {
+      "id": "p299",
+      "kind": "caption",
+      "source_chars": 164,
+      "target_chars": 78,
+      "flags": []
+    },
+    {
+      "id": "p300",
+      "kind": "heading",
+      "source_chars": 29,
+      "target_chars": 17,
+      "flags": []
+    },
+    {
+      "id": "p301",
+      "kind": "paragraph",
+      "source_chars": 197,
+      "target_chars": 64,
+      "flags": []
+    },
+    {
+      "id": "p302",
+      "kind": "heading",
+      "source_chars": 27,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p303",
+      "kind": "paragraph",
+      "source_chars": 347,
+      "target_chars": 250,
+      "flags": []
+    },
+    {
+      "id": "p304",
+      "kind": "heading",
+      "source_chars": 28,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p305",
+      "kind": "paragraph",
+      "source_chars": 327,
+      "target_chars": 164,
+      "flags": []
+    },
+    {
+      "id": "p306",
+      "kind": "caption",
+      "source_chars": 77,
+      "target_chars": 39,
+      "flags": []
+    },
+    {
+      "id": "p309",
+      "kind": "heading",
+      "source_chars": 13,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p310",
+      "kind": "paragraph",
+      "source_chars": 202,
+      "target_chars": 63,
+      "flags": []
+    },
+    {
+      "id": "p311",
+      "kind": "heading",
+      "source_chars": 23,
+      "target_chars": 23,
+      "flags": []
+    },
+    {
+      "id": "p312",
+      "kind": "paragraph",
+      "source_chars": 478,
+      "target_chars": 179,
+      "flags": []
+    },
+    {
+      "id": "p313",
+      "kind": "heading",
+      "source_chars": 28,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p314",
+      "kind": "paragraph",
+      "source_chars": 515,
+      "target_chars": 212,
+      "flags": []
+    },
+    {
+      "id": "p315",
+      "kind": "heading",
+      "source_chars": 13,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p316",
+      "kind": "paragraph",
+      "source_chars": 247,
+      "target_chars": 89,
+      "flags": []
+    },
+    {
+      "id": "p317",
+      "kind": "heading",
+      "source_chars": 30,
+      "target_chars": 12,
+      "flags": []
+    },
+    {
+      "id": "p318",
+      "kind": "paragraph",
+      "source_chars": 220,
+      "target_chars": 76,
+      "flags": []
+    },
+    {
+      "id": "p319",
+      "kind": "heading",
+      "source_chars": 20,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p320",
+      "kind": "paragraph",
+      "source_chars": 391,
+      "target_chars": 190,
+      "flags": []
+    },
+    {
+      "id": "p321",
+      "kind": "caption",
+      "source_chars": 193,
+      "target_chars": 69,
+      "flags": []
+    },
+    {
+      "id": "p324",
+      "kind": "heading",
+      "source_chars": 18,
+      "target_chars": 9,
+      "flags": []
+    },
+    {
+      "id": "p325",
+      "kind": "paragraph",
+      "source_chars": 533,
+      "target_chars": 170,
+      "flags": []
+    },
+    {
+      "id": "p326",
+      "kind": "caption",
+      "source_chars": 234,
+      "target_chars": 72,
+      "flags": []
+    },
+    {
+      "id": "p329",
+      "kind": "heading",
+      "source_chars": 32,
+      "target_chars": 14,
+      "flags": []
+    },
+    {
+      "id": "p330",
+      "kind": "paragraph",
+      "source_chars": 714,
+      "target_chars": 295,
+      "flags": []
+    },
+    {
+      "id": "p331",
+      "kind": "heading",
+      "source_chars": 13,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p332",
+      "kind": "paragraph",
+      "source_chars": 471,
+      "target_chars": 199,
+      "flags": []
+    },
+    {
+      "id": "p333",
+      "kind": "caption",
+      "source_chars": 177,
+      "target_chars": 55,
+      "flags": []
+    },
+    {
+      "id": "p334",
+      "kind": "paragraph",
+      "source_chars": 21,
+      "target_chars": 10,
+      "flags": []
+    },
+    {
+      "id": "p336",
+      "kind": "heading",
+      "source_chars": 29,
+      "target_chars": 13,
+      "flags": []
+    },
+    {
+      "id": "p337",
+      "kind": "paragraph",
+      "source_chars": 134,
+      "target_chars": 38,
+      "flags": []
+    },
+    {
+      "id": "p338",
+      "kind": "paragraph",
+      "source_chars": 560,
+      "target_chars": 162,
+      "flags": []
+    },
+    {
+      "id": "p339",
+      "kind": "paragraph",
+      "source_chars": 133,
+      "target_chars": 57,
+      "flags": []
+    },
+    {
+      "id": "p340",
+      "kind": "heading",
+      "source_chars": 13,
+      "target_chars": 4,
+      "flags": []
+    },
+    {
+      "id": "p341",
+      "kind": "paragraph",
+      "source_chars": 778,
+      "target_chars": 241,
+      "flags": []
+    }
+  ],
+  "issues": [
+    {
+      "check": "number_mismatch",
+      "severity": "warning",
+      "segment": "p072",
+      "detail": "numeric tokens do not match the source",
+      "missing_in_target": [],
+      "extra_in_target": [
+        "2"
+      ],
+      "source_excerpt": "A comparison of the four variants of the relative position embeddings Radford and Narasimhan [2018] has shown that the variant similar to Equation (10) is the most efficient among "
+    }
+  ],
+  "glossary": {
+    "skill": "literature-bilingual-translation",
+    "tool": "glossary.py check",
+    "version": "1.0.0",
+    "status": "pass",
+    "locked": true,
+    "stats": {
+      "terms": 33,
+      "terms_with_coverage": 31,
+      "blockers": 0,
+      "warnings": 0,
+      "terminology_consistency": 1.0
+    },
+    "per_term": [
+      {
+        "en": "RoPE",
+        "zh": "RoPE",
+        "source_segments": 29,
+        "translated_with_term": 29,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "RoFormer",
+        "zh": "RoFormer",
+        "source_segments": 23,
+        "translated_with_term": 23,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "Rotary Position Embedding",
+        "zh": "旋转位置编码",
+        "source_segments": 6,
+        "translated_with_term": 6,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "position embedding",
+        "zh": "位置编码",
+        "source_segments": 14,
+        "translated_with_term": 14,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "self-attention",
+        "zh": "自注意力",
+        "source_segments": 17,
+        "translated_with_term": 17,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "attention",
+        "zh": "注意力",
+        "source_segments": 7,
+        "translated_with_term": 7,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "pre-training",
+        "zh": "预训练",
+        "source_segments": 16,
+        "translated_with_term": 16,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "fine-tuning",
+        "zh": "微调",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "rotation matrix",
+        "zh": "旋转矩阵",
+        "source_segments": 6,
+        "translated_with_term": 6,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "rotation",
+        "zh": "旋转",
+        "source_segments": 7,
+        "translated_with_term": 7,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "relative position",
+        "zh": "相对位置",
+        "source_segments": 19,
+        "translated_with_term": 19,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "absolute position",
+        "zh": "绝对位置",
+        "source_segments": 8,
+        "translated_with_term": 8,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "long-term decay",
+        "zh": "远程衰减",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "position-agnostic",
+        "zh": "位置无关",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "token",
+        "zh": "词元",
+        "source_segments": 8,
+        "translated_with_term": 8,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "sequence",
+        "zh": "序列",
+        "source_segments": 11,
+        "translated_with_term": 11,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "representation",
+        "zh": "表示",
+        "source_segments": 9,
+        "translated_with_term": 9,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "hidden state",
+        "zh": "隐状态",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "perplexity",
+        "zh": "困惑度",
+        "source_segments": 0,
+        "translated_with_term": 0,
+        "coverage": null,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "downstream task",
+        "zh": "下游任务",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "linear attention",
+        "zh": "线性注意力",
+        "source_segments": 4,
+        "translated_with_term": 4,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "flash attention",
+        "zh": "FlashAttention",
+        "source_segments": 0,
+        "translated_with_term": 0,
+        "coverage": null,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "BERT",
+        "zh": "BERT",
+        "source_segments": 10,
+        "translated_with_term": 10,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "GLUE",
+        "zh": "GLUE",
+        "source_segments": 4,
+        "translated_with_term": 4,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "NLP",
+        "zh": "NLP",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "BLEU",
+        "zh": "BLEU",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "CNNs",
+        "zh": "CNN",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "PerFormer",
+        "zh": "PerFormer",
+        "source_segments": 5,
+        "translated_with_term": 5,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "WoBERT",
+        "zh": "WoBERT",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "CAIL2019-SCM",
+        "zh": "CAIL2019-SCM",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "complexity",
+        "zh": "复杂度",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "convergence",
+        "zh": "收敛",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "generalization",
+        "zh": "泛化",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      }
+    ],
+    "issues": []
+  },
+  "next_actions": [
+    "no blocking defect found; review the warning list before delivery"
+  ]
+}

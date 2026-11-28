@@ -1,0 +1,90 @@
+{
+  "skill": "literature-bilingual-translation",
+  "tool": "verify.py",
+  "version": "1.0.0",
+  "status": "pass",
+  "case_id": "robust-contract-002",
+  "stats": {
+    "segments_translatable": 3,
+    "segments_translated": 3,
+    "segments_clean": 3,
+    "blockers": 0,
+    "warnings": 0,
+    "coverage": 1.0,
+    "segment_pass_rate": 1.0,
+    "terminology_consistency": 1.0,
+    "numbers_checked": 10,
+    "citations_checked": 2
+  },
+  "per_segment": [
+    {
+      "id": "p000",
+      "kind": "heading",
+      "source_chars": 39,
+      "target_chars": 12,
+      "flags": []
+    },
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "source_chars": 151,
+      "target_chars": 88,
+      "flags": []
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "source_chars": 191,
+      "target_chars": 85,
+      "flags": []
+    }
+  ],
+  "issues": [],
+  "glossary": {
+    "skill": "literature-bilingual-translation",
+    "tool": "glossary.py check",
+    "version": "1.0.0",
+    "status": "pass",
+    "locked": true,
+    "stats": {
+      "terms": 3,
+      "terms_with_coverage": 3,
+      "blockers": 0,
+      "warnings": 0,
+      "terminology_consistency": 1.0
+    },
+    "per_term": [
+      {
+        "en": "mobility",
+        "zh": "迁移率",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "annealing",
+        "zh": "退火",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "carrier",
+        "zh": "载流子",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      }
+    ],
+    "issues": []
+  },
+  "next_actions": [
+    "no blocking defect found; review the warning list before delivery"
+  ]
+}

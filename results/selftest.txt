@@ -1,0 +1,22 @@
+﻿PASS good_translation           status=pass     blockers=0
+      issues: none
+PASS dropped_decimal            status=fail     blockers=1
+      issues: number_mismatch
+PASS dropped_citation           status=fail     blockers=2
+      issues: citation_missing, number_mismatch
+PASS lost_negation              status=fail     blockers=1
+      issues: negation_lost
+PASS term_variant               status=fail     blockers=1
+      issues: glossary_term_missing, glossary_term_variant
+PASS untranslated_copy          status=fail     blockers=1
+      issues: glossary_term_missing, untranslated
+PASS missing_segment            status=fail     blockers=1
+      issues: coverage_missing
+PASS crossref_lost              status=fail     blockers=1
+      issues: crossref_missing, number_mismatch
+PASS lock_refuses_empty_zh      status=rejected blockers=1
+      issues: none
+PASS lock_refuses_collision     status=rejected blockers=1
+      issues: none
+
+10/10 guards behaved as expected

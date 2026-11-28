@@ -1,0 +1,163 @@
+{
+  "case_id": "robust-contract-002",
+  "skill": {
+    "name": "literature-bilingual-translation",
+    "version": "1.0.0"
+  },
+  "status": "success",
+  "status_reason": "",
+  "target_language": "zh",
+  "paragraphs": [
+    {
+      "id": "p000",
+      "kind": "heading",
+      "section": "Effect of annealing on carrier mobility",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "Effect of annealing on carrier mobility",
+      "target": "退火对载流子迁移率的影响",
+      "locator": "p000 · §Effect of annealing on carrier mobility · p.1"
+    },
+    {
+      "id": "p001",
+      "kind": "paragraph",
+      "section": "Effect of annealing on carrier mobility",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "We annealed the films at 450 °C for 30 min in N2 [3]. The mobility increased to 12.4 cm2/Vs, which is **not** observed below 300 °C (Liu et al., 2021).",
+      "target": "我们在 N2 中将薄膜在 450 °C 下退火 30 min [3]。迁移率提升至 12.4 cm2/Vs，而在 300 °C 以下并未观察到这一现象（Liu 等，2021）。",
+      "locator": "p001 · §Effect of annealing on carrier mobility · p.1"
+    },
+    {
+      "id": "p002",
+      "kind": "paragraph",
+      "section": "Effect of annealing on carrier mobility",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "The measured ${R}_{\\mathrm{sh}}$ follows Eq. (2), and Table 1 lists the fitted values. Annealing longer than 60 min did not improve the result further, so we only report the 30 min condition.",
+      "target": "测得的 ${R}_{\\mathrm{sh}}$ 符合式 (2)，表 1 列出了拟合值。退火时间超过 60 min 并未进一步改善结果，因此我们只报告 30 min 条件。",
+      "locator": "p002 · §Effect of annealing on carrier mobility · p.1"
+    },
+    {
+      "id": "p003",
+      "kind": "heading",
+      "section": "References",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "References",
+      "target": "",
+      "locator": "p003 · §References · p.1"
+    },
+    {
+      "id": "p004",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "[1] A. Author. Some title. J. Phys., 12(3):45-67, 2019.",
+      "target": "",
+      "locator": "p004 · §References · p.1"
+    }
+  ],
+  "target_text": "退火对载流子迁移率的影响\n\n我们在 N2 中将薄膜在 450 °C 下退火 30 min [3]。迁移率提升至 12.4 cm2/Vs，而在 300 °C 以下并未观察到这一现象（Liu 等，2021）。\n\n测得的 ${R}_{\\mathrm{sh}}$ 符合式 (2)，表 1 列出了拟合值。退火时间超过 60 min 并未进一步改善结果，因此我们只报告 30 min 条件。",
+  "checks": {
+    "status": "pass",
+    "stats": {
+      "segments_translatable": 3,
+      "segments_translated": 3,
+      "segments_clean": 3,
+      "blockers": 0,
+      "warnings": 0,
+      "coverage": 1.0,
+      "segment_pass_rate": 1.0,
+      "terminology_consistency": 1.0,
+      "numbers_checked": 10,
+      "citations_checked": 2
+    },
+    "issues": [],
+    "terminology_check": null
+  },
+  "notes": [
+    "术语一致性由脚本保证，译名是否最贴合领域习惯仍需人工判断"
+  ],
+  "sources": [
+    {
+      "kind": "text",
+      "path": null,
+      "name": "robust-contract-002.text",
+      "sha256": "a6f652a87f17592556ecbe677a2136821b61bf0e013e82cc6c9b7f87d69e8121",
+      "pages": 1
+    }
+  ],
+  "uncertainty": [
+    "术语一致性由脚本保证，译名是否最贴合领域习惯仍需人工判断"
+  ],
+  "change_records": [
+    {
+      "step": "segment",
+      "tool": "segment.py",
+      "detail": "5 segments, 3 translatable"
+    },
+    {
+      "step": "glossary",
+      "tool": "glossary.py",
+      "detail": "3 locked terms"
+    },
+    {
+      "step": "translate",
+      "tool": "model",
+      "detail": "3 segments translated"
+    },
+    {
+      "step": "verify",
+      "tool": "verify.py",
+      "detail": "status=pass"
+    },
+    {
+      "step": "assemble",
+      "tool": "assemble.py",
+      "detail": "bilingual.md + translation.md"
+    }
+  ],
+  "contract_mapping": [
+    {
+      "contract_key": "paragraphs",
+      "filled_from": "bilingual",
+      "note": "paragraphs"
+    },
+    {
+      "contract_key": "target_text",
+      "filled_from": "translation",
+      "note": "target_text"
+    },
+    {
+      "contract_key": "checks",
+      "filled_from": "verification",
+      "note": "checks"
+    },
+    {
+      "contract_key": "notes",
+      "filled_from": "uncertainty",
+      "note": "notes"
+    },
+    {
+      "contract_key": "status",
+      "filled_from": "status",
+      "note": "status"
+    }
+  ],
+  "unmapped_contract_keys": [],
+  "deliverables": {
+    "bilingual_md": "D:\\dsh work\\reading-03\\work\\robustness\\out\\bilingual.md",
+    "translation_md": "D:\\dsh work\\reading-03\\work\\robustness\\out\\translation.md",
+    "segments_json": "D:\\dsh work\\reading-03\\work\\robustness\\seg_md.json",
+    "verify_report": "D:\\dsh work\\reading-03\\work\\robustness\\verify.json",
+    "verify_md": "D:\\dsh work\\reading-03\\work\\robustness\\verify.md",
+    "terminology_md": "D:\\dsh work\\reading-03\\work\\robustness\\out\\terminology.md"
+  }
+}

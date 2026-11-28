@@ -1,0 +1,1297 @@
+{
+  "skill": "literature-bilingual-translation",
+  "tool": "verify.py",
+  "version": "1.0.0",
+  "status": "pass",
+  "case_id": null,
+  "stats": {
+    "segments_translatable": 115,
+    "segments_translated": 115,
+    "segments_clean": 115,
+    "blockers": 0,
+    "warnings": 0,
+    "coverage": 1.0,
+    "segment_pass_rate": 1.0,
+    "terminology_consistency": 1.0,
+    "numbers_checked": 190,
+    "citations_checked": 46
+  },
+  "per_segment": [
+    {
+      "id": "p000",
+      "kind": "title",
+      "source_chars": 25,
+      "target_chars": 12,
+      "flags": []
+    },
+    {
+      "id": "p012",
+      "kind": "heading",
+      "source_chars": 8,
+      "target_chars": 2,
+      "flags": []
+    },
+    {
+      "id": "p013",
+      "kind": "paragraph",
+      "source_chars": 1138,
+      "target_chars": 377,
+      "flags": []
+    },
+    {
+      "id": "p014",
+      "kind": "paragraph",
+      "source_chars": 905,
+      "target_chars": 340,
+      "flags": []
+    },
+    {
+      "id": "p015",
+      "kind": "paragraph",
+      "source_chars": 80,
+      "target_chars": 49,
+      "flags": []
+    },
+    {
+      "id": "p016",
+      "kind": "paragraph",
+      "source_chars": 90,
+      "target_chars": 40,
+      "flags": []
+    },
+    {
+      "id": "p017",
+      "kind": "heading",
+      "source_chars": 14,
+      "target_chars": 4,
+      "flags": []
+    },
+    {
+      "id": "p018",
+      "kind": "paragraph",
+      "source_chars": 416,
+      "target_chars": 126,
+      "flags": []
+    },
+    {
+      "id": "p019",
+      "kind": "paragraph",
+      "source_chars": 755,
+      "target_chars": 225,
+      "flags": []
+    },
+    {
+      "id": "p020",
+      "kind": "paragraph",
+      "source_chars": 346,
+      "target_chars": 110,
+      "flags": []
+    },
+    {
+      "id": "p021",
+      "kind": "paragraph",
+      "source_chars": 383,
+      "target_chars": 130,
+      "flags": []
+    },
+    {
+      "id": "p022",
+      "kind": "heading",
+      "source_chars": 12,
+      "target_chars": 4,
+      "flags": []
+    },
+    {
+      "id": "p023",
+      "kind": "paragraph",
+      "source_chars": 825,
+      "target_chars": 304,
+      "flags": []
+    },
+    {
+      "id": "p024",
+      "kind": "paragraph",
+      "source_chars": 393,
+      "target_chars": 119,
+      "flags": []
+    },
+    {
+      "id": "p025",
+      "kind": "paragraph",
+      "source_chars": 217,
+      "target_chars": 58,
+      "flags": []
+    },
+    {
+      "id": "p026",
+      "kind": "paragraph",
+      "source_chars": 373,
+      "target_chars": 136,
+      "flags": []
+    },
+    {
+      "id": "p027",
+      "kind": "heading",
+      "source_chars": 20,
+      "target_chars": 6,
+      "flags": []
+    },
+    {
+      "id": "p028",
+      "kind": "paragraph",
+      "source_chars": 482,
+      "target_chars": 195,
+      "flags": []
+    },
+    {
+      "id": "p029",
+      "kind": "caption",
+      "source_chars": 47,
+      "target_chars": 23,
+      "flags": []
+    },
+    {
+      "id": "p030",
+      "kind": "paragraph",
+      "source_chars": 213,
+      "target_chars": 71,
+      "flags": []
+    },
+    {
+      "id": "p031",
+      "kind": "heading",
+      "source_chars": 30,
+      "target_chars": 13,
+      "flags": []
+    },
+    {
+      "id": "p032",
+      "kind": "paragraph",
+      "source_chars": 628,
+      "target_chars": 224,
+      "flags": []
+    },
+    {
+      "id": "p033",
+      "kind": "paragraph",
+      "source_chars": 685,
+      "target_chars": 197,
+      "flags": []
+    },
+    {
+      "id": "p034",
+      "kind": "heading",
+      "source_chars": 13,
+      "target_chars": 7,
+      "flags": []
+    },
+    {
+      "id": "p035",
+      "kind": "paragraph",
+      "source_chars": 200,
+      "target_chars": 64,
+      "flags": []
+    },
+    {
+      "id": "p036",
+      "kind": "paragraph",
+      "source_chars": 28,
+      "target_chars": 7,
+      "flags": []
+    },
+    {
+      "id": "p037",
+      "kind": "paragraph",
+      "source_chars": 20,
+      "target_chars": 5,
+      "flags": []
+    },
+    {
+      "id": "p038",
+      "kind": "caption",
+      "source_chars": 133,
+      "target_chars": 38,
+      "flags": []
+    },
+    {
+      "id": "p039",
+      "kind": "paragraph",
+      "source_chars": 135,
+      "target_chars": 29,
+      "flags": []
+    },
+    {
+      "id": "p040",
+      "kind": "heading",
+      "source_chars": 34,
+      "target_chars": 13,
+      "flags": []
+    },
+    {
+      "id": "p041",
+      "kind": "paragraph",
+      "source_chars": 301,
+      "target_chars": 114,
+      "flags": []
+    },
+    {
+      "id": "p042",
+      "kind": "paragraph",
+      "source_chars": 221,
+      "target_chars": 73,
+      "flags": []
+    },
+    {
+      "id": "p046",
+      "kind": "paragraph",
+      "source_chars": 531,
+      "target_chars": 149,
+      "flags": []
+    },
+    {
+      "id": "p047",
+      "kind": "paragraph",
+      "source_chars": 394,
+      "target_chars": 142,
+      "flags": []
+    },
+    {
+      "id": "p048",
+      "kind": "heading",
+      "source_chars": 26,
+      "target_chars": 11,
+      "flags": []
+    },
+    {
+      "id": "p049",
+      "kind": "paragraph",
+      "source_chars": 625,
+      "target_chars": 219,
+      "flags": []
+    },
+    {
+      "id": "p050",
+      "kind": "paragraph",
+      "source_chars": 119,
+      "target_chars": 37,
+      "flags": []
+    },
+    {
+      "id": "p051",
+      "kind": "paragraph",
+      "source_chars": 189,
+      "target_chars": 53,
+      "flags": []
+    },
+    {
+      "id": "p052",
+      "kind": "paragraph",
+      "source_chars": 50,
+      "target_chars": 50,
+      "flags": []
+    },
+    {
+      "id": "p053",
+      "kind": "paragraph",
+      "source_chars": 28,
+      "target_chars": 25,
+      "flags": []
+    },
+    {
+      "id": "p054",
+      "kind": "paragraph",
+      "source_chars": 8,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p055",
+      "kind": "paragraph",
+      "source_chars": 9,
+      "target_chars": 9,
+      "flags": []
+    },
+    {
+      "id": "p056",
+      "kind": "paragraph",
+      "source_chars": 3,
+      "target_chars": 3,
+      "flags": []
+    },
+    {
+      "id": "p057",
+      "kind": "paragraph",
+      "source_chars": 48,
+      "target_chars": 15,
+      "flags": []
+    },
+    {
+      "id": "p058",
+      "kind": "paragraph",
+      "source_chars": 35,
+      "target_chars": 34,
+      "flags": []
+    },
+    {
+      "id": "p059",
+      "kind": "paragraph",
+      "source_chars": 18,
+      "target_chars": 18,
+      "flags": []
+    },
+    {
+      "id": "p060",
+      "kind": "paragraph",
+      "source_chars": 18,
+      "target_chars": 18,
+      "flags": []
+    },
+    {
+      "id": "p061",
+      "kind": "paragraph",
+      "source_chars": 257,
+      "target_chars": 99,
+      "flags": []
+    },
+    {
+      "id": "p062",
+      "kind": "heading",
+      "source_chars": 44,
+      "target_chars": 18,
+      "flags": []
+    },
+    {
+      "id": "p063",
+      "kind": "paragraph",
+      "source_chars": 66,
+      "target_chars": 28,
+      "flags": []
+    },
+    {
+      "id": "p064",
+      "kind": "paragraph",
+      "source_chars": 364,
+      "target_chars": 117,
+      "flags": []
+    },
+    {
+      "id": "p065",
+      "kind": "paragraph",
+      "source_chars": 291,
+      "target_chars": 76,
+      "flags": []
+    },
+    {
+      "id": "p066",
+      "kind": "paragraph",
+      "source_chars": 445,
+      "target_chars": 135,
+      "flags": []
+    },
+    {
+      "id": "p067",
+      "kind": "heading",
+      "source_chars": 39,
+      "target_chars": 11,
+      "flags": []
+    },
+    {
+      "id": "p068",
+      "kind": "paragraph",
+      "source_chars": 272,
+      "target_chars": 85,
+      "flags": []
+    },
+    {
+      "id": "p070",
+      "kind": "paragraph",
+      "source_chars": 305,
+      "target_chars": 104,
+      "flags": []
+    },
+    {
+      "id": "p071",
+      "kind": "heading",
+      "source_chars": 26,
+      "target_chars": 15,
+      "flags": []
+    },
+    {
+      "id": "p072",
+      "kind": "paragraph",
+      "source_chars": 496,
+      "target_chars": 175,
+      "flags": []
+    },
+    {
+      "id": "p073",
+      "kind": "caption",
+      "source_chars": 285,
+      "target_chars": 74,
+      "flags": []
+    },
+    {
+      "id": "p075",
+      "kind": "heading",
+      "source_chars": 23,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p076",
+      "kind": "paragraph",
+      "source_chars": 520,
+      "target_chars": 159,
+      "flags": []
+    },
+    {
+      "id": "p077",
+      "kind": "paragraph",
+      "source_chars": 72,
+      "target_chars": 25,
+      "flags": []
+    },
+    {
+      "id": "p080",
+      "kind": "paragraph",
+      "source_chars": 404,
+      "target_chars": 147,
+      "flags": []
+    },
+    {
+      "id": "p081",
+      "kind": "paragraph",
+      "source_chars": 311,
+      "target_chars": 96,
+      "flags": []
+    },
+    {
+      "id": "p082",
+      "kind": "heading",
+      "source_chars": 20,
+      "target_chars": 11,
+      "flags": []
+    },
+    {
+      "id": "p083",
+      "kind": "paragraph",
+      "source_chars": 417,
+      "target_chars": 147,
+      "flags": []
+    },
+    {
+      "id": "p084",
+      "kind": "paragraph",
+      "source_chars": 184,
+      "target_chars": 40,
+      "flags": []
+    },
+    {
+      "id": "p085",
+      "kind": "paragraph",
+      "source_chars": 610,
+      "target_chars": 171,
+      "flags": []
+    },
+    {
+      "id": "p086",
+      "kind": "paragraph",
+      "source_chars": 882,
+      "target_chars": 254,
+      "flags": []
+    },
+    {
+      "id": "p087",
+      "kind": "paragraph",
+      "source_chars": 729,
+      "target_chars": 244,
+      "flags": []
+    },
+    {
+      "id": "p088",
+      "kind": "paragraph",
+      "source_chars": 350,
+      "target_chars": 108,
+      "flags": []
+    },
+    {
+      "id": "p089",
+      "kind": "heading",
+      "source_chars": 10,
+      "target_chars": 4,
+      "flags": []
+    },
+    {
+      "id": "p090",
+      "kind": "paragraph",
+      "source_chars": 58,
+      "target_chars": 14,
+      "flags": []
+    },
+    {
+      "id": "p091",
+      "kind": "heading",
+      "source_chars": 30,
+      "target_chars": 11,
+      "flags": []
+    },
+    {
+      "id": "p092",
+      "kind": "paragraph",
+      "source_chars": 589,
+      "target_chars": 270,
+      "flags": []
+    },
+    {
+      "id": "p093",
+      "kind": "heading",
+      "source_chars": 25,
+      "target_chars": 11,
+      "flags": []
+    },
+    {
+      "id": "p094",
+      "kind": "paragraph",
+      "source_chars": 398,
+      "target_chars": 168,
+      "flags": []
+    },
+    {
+      "id": "p095",
+      "kind": "heading",
+      "source_chars": 13,
+      "target_chars": 7,
+      "flags": []
+    },
+    {
+      "id": "p096",
+      "kind": "paragraph",
+      "source_chars": 153,
+      "target_chars": 71,
+      "flags": []
+    },
+    {
+      "id": "p098",
+      "kind": "paragraph",
+      "source_chars": 58,
+      "target_chars": 58,
+      "flags": []
+    },
+    {
+      "id": "p099",
+      "kind": "paragraph",
+      "source_chars": 220,
+      "target_chars": 81,
+      "flags": []
+    },
+    {
+      "id": "p100",
+      "kind": "heading",
+      "source_chars": 18,
+      "target_chars": 7,
+      "flags": []
+    },
+    {
+      "id": "p101",
+      "kind": "paragraph",
+      "source_chars": 56,
+      "target_chars": 20,
+      "flags": []
+    },
+    {
+      "id": "p102",
+      "kind": "caption",
+      "source_chars": 192,
+      "target_chars": 80,
+      "flags": []
+    },
+    {
+      "id": "p103",
+      "kind": "paragraph",
+      "source_chars": 26,
+      "target_chars": 17,
+      "flags": []
+    },
+    {
+      "id": "p104",
+      "kind": "paragraph",
+      "source_chars": 5,
+      "target_chars": 2,
+      "flags": []
+    },
+    {
+      "id": "p114",
+      "kind": "paragraph",
+      "source_chars": 308,
+      "target_chars": 122,
+      "flags": []
+    },
+    {
+      "id": "p115",
+      "kind": "paragraph",
+      "source_chars": 185,
+      "target_chars": 79,
+      "flags": []
+    },
+    {
+      "id": "p116",
+      "kind": "heading",
+      "source_chars": 9,
+      "target_chars": 4,
+      "flags": []
+    },
+    {
+      "id": "p117",
+      "kind": "heading",
+      "source_chars": 23,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p118",
+      "kind": "paragraph",
+      "source_chars": 515,
+      "target_chars": 212,
+      "flags": []
+    },
+    {
+      "id": "p119",
+      "kind": "paragraph",
+      "source_chars": 337,
+      "target_chars": 143,
+      "flags": []
+    },
+    {
+      "id": "p120",
+      "kind": "paragraph",
+      "source_chars": 456,
+      "target_chars": 175,
+      "flags": []
+    },
+    {
+      "id": "p121",
+      "kind": "paragraph",
+      "source_chars": 358,
+      "target_chars": 111,
+      "flags": []
+    },
+    {
+      "id": "p122",
+      "kind": "heading",
+      "source_chars": 20,
+      "target_chars": 8,
+      "flags": []
+    },
+    {
+      "id": "p123",
+      "kind": "paragraph",
+      "source_chars": 280,
+      "target_chars": 116,
+      "flags": []
+    },
+    {
+      "id": "p124",
+      "kind": "caption",
+      "source_chars": 323,
+      "target_chars": 125,
+      "flags": []
+    },
+    {
+      "id": "p128",
+      "kind": "paragraph",
+      "source_chars": 3,
+      "target_chars": 3,
+      "flags": []
+    },
+    {
+      "id": "p131",
+      "kind": "paragraph",
+      "source_chars": 290,
+      "target_chars": 96,
+      "flags": []
+    },
+    {
+      "id": "p132",
+      "kind": "paragraph",
+      "source_chars": 529,
+      "target_chars": 194,
+      "flags": []
+    },
+    {
+      "id": "p133",
+      "kind": "heading",
+      "source_chars": 32,
+      "target_chars": 12,
+      "flags": []
+    },
+    {
+      "id": "p134",
+      "kind": "paragraph",
+      "source_chars": 384,
+      "target_chars": 111,
+      "flags": []
+    },
+    {
+      "id": "p135",
+      "kind": "paragraph",
+      "source_chars": 425,
+      "target_chars": 240,
+      "flags": []
+    },
+    {
+      "id": "p137",
+      "kind": "caption",
+      "source_chars": 108,
+      "target_chars": 49,
+      "flags": []
+    },
+    {
+      "id": "p139",
+      "kind": "paragraph",
+      "source_chars": 235,
+      "target_chars": 73,
+      "flags": []
+    },
+    {
+      "id": "p140",
+      "kind": "paragraph",
+      "source_chars": 172,
+      "target_chars": 82,
+      "flags": []
+    },
+    {
+      "id": "p141",
+      "kind": "heading",
+      "source_chars": 12,
+      "target_chars": 4,
+      "flags": []
+    },
+    {
+      "id": "p142",
+      "kind": "paragraph",
+      "source_chars": 227,
+      "target_chars": 73,
+      "flags": []
+    },
+    {
+      "id": "p143",
+      "kind": "paragraph",
+      "source_chars": 343,
+      "target_chars": 119,
+      "flags": []
+    },
+    {
+      "id": "p144",
+      "kind": "paragraph",
+      "source_chars": 403,
+      "target_chars": 132,
+      "flags": []
+    },
+    {
+      "id": "p145",
+      "kind": "paragraph",
+      "source_chars": 128,
+      "target_chars": 55,
+      "flags": []
+    },
+    {
+      "id": "p184",
+      "kind": "heading",
+      "source_chars": 24,
+      "target_chars": 6,
+      "flags": []
+    },
+    {
+      "id": "p225",
+      "kind": "caption",
+      "source_chars": 377,
+      "target_chars": 156,
+      "flags": []
+    },
+    {
+      "id": "p226",
+      "kind": "caption",
+      "source_chars": 266,
+      "target_chars": 104,
+      "flags": []
+    },
+    {
+      "id": "p227",
+      "kind": "caption",
+      "source_chars": 269,
+      "target_chars": 86,
+      "flags": []
+    }
+  ],
+  "issues": [],
+  "glossary": {
+    "skill": "literature-bilingual-translation",
+    "tool": "glossary.py check",
+    "version": "1.0.0",
+    "status": "pass",
+    "locked": true,
+    "stats": {
+      "terms": 50,
+      "terms_with_coverage": 47,
+      "blockers": 0,
+      "warnings": 0,
+      "terminology_consistency": 1.0
+    },
+    "per_term": [
+      {
+        "en": "attention",
+        "zh": "注意力",
+        "source_segments": 28,
+        "translated_with_term": 28,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "self-attention",
+        "zh": "自注意力",
+        "source_segments": 15,
+        "translated_with_term": 15,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "attention mechanism",
+        "zh": "注意力机制",
+        "source_segments": 5,
+        "translated_with_term": 5,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "multi-head",
+        "zh": "多头",
+        "source_segments": 5,
+        "translated_with_term": 5,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "scaled dot-product attention",
+        "zh": "缩放点积注意力",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "dot-product attention",
+        "zh": "点积注意力",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "intra-attention",
+        "zh": "内部注意力",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "attention head",
+        "zh": "注意力头",
+        "source_segments": 6,
+        "translated_with_term": 6,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "encoder",
+        "zh": "编码器",
+        "source_segments": 13,
+        "translated_with_term": 13,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "decoder",
+        "zh": "解码器",
+        "source_segments": 11,
+        "translated_with_term": 11,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "encoder-decoder",
+        "zh": "编码器-解码器",
+        "source_segments": 4,
+        "translated_with_term": 4,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "sub-layer",
+        "zh": "子层",
+        "source_segments": 4,
+        "translated_with_term": 4,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "layer normalization",
+        "zh": "层归一化",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "normalization",
+        "zh": "归一化",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "positional encoding",
+        "zh": "位置编码",
+        "source_segments": 4,
+        "translated_with_term": 4,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "position-wise feed-forward network",
+        "zh": "逐位置前馈网络",
+        "source_segments": 0,
+        "translated_with_term": 0,
+        "coverage": null,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "feed-forward network",
+        "zh": "前馈网络",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "feed-forward",
+        "zh": "前馈",
+        "source_segments": 4,
+        "translated_with_term": 4,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "residual connection",
+        "zh": "残差连接",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "embedding",
+        "zh": "嵌入",
+        "source_segments": 7,
+        "translated_with_term": 7,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "sequence",
+        "zh": "序列",
+        "source_segments": 16,
+        "translated_with_term": 16,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "sequence-to-sequence",
+        "zh": "序列到序列",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "transduction",
+        "zh": "转导",
+        "source_segments": 9,
+        "translated_with_term": 9,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "recurrence",
+        "zh": "循环",
+        "source_segments": 4,
+        "translated_with_term": 4,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "convolution",
+        "zh": "卷积",
+        "source_segments": 6,
+        "translated_with_term": 6,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "representation",
+        "zh": "表示",
+        "source_segments": 9,
+        "translated_with_term": 9,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "auto-regressive",
+        "zh": "自回归",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "long-range dependencies",
+        "zh": "长距离依赖",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "single-precision",
+        "zh": "单精度",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "over-fitting",
+        "zh": "过拟合",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "label smoothing",
+        "zh": "标签平滑",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "beam search",
+        "zh": "束搜索",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "warmup",
+        "zh": "预热",
+        "source_segments": 0,
+        "translated_with_term": 0,
+        "coverage": null,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "learning rate",
+        "zh": "学习率",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "batch",
+        "zh": "批",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "batch size",
+        "zh": "批量大小",
+        "source_segments": 0,
+        "translated_with_term": 0,
+        "coverage": null,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "checkpoint",
+        "zh": "检查点",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "parallelization",
+        "zh": "并行化",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "complexity",
+        "zh": "复杂度",
+        "source_segments": 5,
+        "translated_with_term": 5,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "dimension",
+        "zh": "维度",
+        "source_segments": 11,
+        "translated_with_term": 11,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "inference",
+        "zh": "推理",
+        "source_segments": 2,
+        "translated_with_term": 2,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "generalization",
+        "zh": "泛化",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "BLEU",
+        "zh": "BLEU",
+        "source_segments": 7,
+        "translated_with_term": 7,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "WMT",
+        "zh": "WMT",
+        "source_segments": 5,
+        "translated_with_term": 5,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "GPU",
+        "zh": "GPU",
+        "source_segments": 6,
+        "translated_with_term": 6,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "RNN",
+        "zh": "RNN",
+        "source_segments": 4,
+        "translated_with_term": 4,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "WSJ",
+        "zh": "WSJ",
+        "source_segments": 3,
+        "translated_with_term": 3,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "ConvS2S",
+        "zh": "ConvS2S",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "ByteNet",
+        "zh": "ByteNet",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      },
+      {
+        "en": "FLOPs",
+        "zh": "FLOPs",
+        "source_segments": 1,
+        "translated_with_term": 1,
+        "coverage": 1.0,
+        "missing_segments": [],
+        "forbidden_variant_hits": []
+      }
+    ],
+    "issues": []
+  },
+  "next_actions": [
+    "no blocking defect found; review the warning list before delivery"
+  ]
+}

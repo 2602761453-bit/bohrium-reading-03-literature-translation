@@ -1,0 +1,4356 @@
+{
+  "case_id": "roformer-2104.09864",
+  "skill": {
+    "name": "literature-bilingual-translation",
+    "version": "1.0.0"
+  },
+  "status": "success",
+  "status_reason": "",
+  "target_language": "zh",
+  "paragraphs": [
+    {
+      "id": "p000",
+      "kind": "title",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "ROFORMER: ENHANCED TRANSFORMER WITH ROTARY",
+      "target": "ROFORMER：带有旋转的增强型 TRANSFORMER",
+      "locator": "p000 · §- · p.1"
+    },
+    {
+      "id": "p001",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "POSITION EMBEDDING",
+      "target": "",
+      "locator": "p001 · §- · p.1"
+    },
+    {
+      "id": "p002",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Jianlin Su Zhuiyi Technology Co., Ltd.",
+      "target": "",
+      "locator": "p002 · §- · p.1"
+    },
+    {
+      "id": "p003",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Yu Lu Zhuiyi Technology Co., Ltd.",
+      "target": "",
+      "locator": "p003 · §- · p.1"
+    },
+    {
+      "id": "p004",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Shengfeng Pan Zhuiyi Technology Co., Ltd.",
+      "target": "",
+      "locator": "p004 · §- · p.1"
+    },
+    {
+      "id": "p005",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Shenzhen bojonesu@wezhuiyi.com",
+      "target": "",
+      "locator": "p005 · §- · p.1"
+    },
+    {
+      "id": "p006",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Shenzhen julianlu@wezhuiyi.com",
+      "target": "",
+      "locator": "p006 · §- · p.1"
+    },
+    {
+      "id": "p007",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Shenzhen nickpan@wezhuiyi.com",
+      "target": "",
+      "locator": "p007 · §- · p.1"
+    },
+    {
+      "id": "p008",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Ahmed Murtadha Zhuiyi Technology Co., Ltd.",
+      "target": "",
+      "locator": "p008 · §- · p.1"
+    },
+    {
+      "id": "p009",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Bo Wen Zhuiyi Technology Co., Ltd.",
+      "target": "",
+      "locator": "p009 · §- · p.1"
+    },
+    {
+      "id": "p010",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Yunfeng Liu Zhuiyi Technology Co., Ltd.",
+      "target": "",
+      "locator": "p010 · §- · p.1"
+    },
+    {
+      "id": "p011",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Shenzhen mengjiayi@wezhuiyi.com",
+      "target": "",
+      "locator": "p011 · §- · p.1"
+    },
+    {
+      "id": "p012",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Shenzhen brucewen@wezhuiyi.com",
+      "target": "",
+      "locator": "p012 · §- · p.1"
+    },
+    {
+      "id": "p013",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "Shenzhen glenliu@wezhuiyi.com",
+      "target": "",
+      "locator": "p013 · §- · p.1"
+    },
+    {
+      "id": "p014",
+      "kind": "front_matter",
+      "section": "",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": false,
+      "source": "November 9, 2023",
+      "target": "",
+      "locator": "p014 · §- · p.1"
+    },
+    {
+      "id": "p015",
+      "kind": "heading",
+      "section": "ABSTRACT",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "ABSTRACT",
+      "target": "摘要",
+      "locator": "p015 · §ABSTRACT · p.1"
+    },
+    {
+      "id": "p016",
+      "kind": "paragraph",
+      "section": "ABSTRACT",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "Position encoding recently has shown effective in the transformer architecture. It enables valuable supervision for dependency modeling between elements at different positions of the sequence. In this paper, we first investigate various methods to integrate positional information into the learning process of transformer-based language models. Then, we propose a novel method named Rotary Position Embedding(RoPE) to effectively leverage the positional information. Specifically, the proposed RoPE encodes the absolute position with a rotation matrix and meanwhile incorporates the explicit relative position dependency in self-attention formulation. Notably, RoPE enables valuable properties, including the flexibility of sequence length, decaying inter-token dependency with increasing relative distances, and the capability of equipping the linear self-attention with relative position encoding. Finally, we evaluate the enhanced transformer with rotary position embedding, also called RoFormer, on various long text classification benchmark datasets. Our experiments show that it consistently overcomes its alternatives. Furthermore, we provide a theoretical analysis to explain some experimental results. RoFormer is already integrated into Huggingface: https://huggingface.co/docs/transformers/model_doc/roformer.",
+      "target": "位置编码近期在 Transformer 架构中已被证明是有效的。它能够为序列中不同位置元素之间的依赖建模提供有价值的监督。在本文中，我们首先研究了将位置信息整合到基于 Transformer 的语言模型学习过程中的各种方法。然后，我们提出了一种名为旋转位置编码（RoPE）的新方法，以有效利用位置信息。具体而言，所提出的 RoPE 用旋转矩阵编码绝对位置，同时将显式的相对位置依赖纳入自注意力公式中。值得注意的是，RoPE 带来了若干有价值的性质，包括序列长度的灵活性、词元间依赖随相对距离增大而衰减，以及使线性自注意力具备相对位置编码的能力。最后，我们在多个长文本分类基准数据集上评估了带有旋转位置编码的增强型 Transformer，也称为 RoFormer。我们的实验表明，它始终优于其替代方法。此外，我们提供了理论分析来解释一些实验结果。RoFormer 已被集成到 Huggingface 中：https://huggingface.co/docs/transformers/model_doc/roformer。",
+      "locator": "p016 · §ABSTRACT · p.1"
+    },
+    {
+      "id": "p017",
+      "kind": "paragraph",
+      "section": "ABSTRACT",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "Keywords Pre-trained Language Models · Position Information Encoding · Pre-training · Natural Language Processing.",
+      "target": "关键词 预训练语言模型 · 位置信息编码 · 预训练 · 自然语言处理",
+      "locator": "p017 · §ABSTRACT · p.1"
+    },
+    {
+      "id": "p018",
+      "kind": "heading",
+      "section": "1 Introduction",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "1 Introduction",
+      "target": "1 引言",
+      "locator": "p018 · §1 Introduction · p.1"
+    },
+    {
+      "id": "p019",
+      "kind": "paragraph",
+      "section": "1 Introduction",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "The sequential order of words is of great value to natural language understanding. Recurrent neural networks (RRNs) based models encode tokens' order by recursively computing a hidden state along the time dimension. Convolution neural networks (CNNs) based models (CNNs) Gehring et al. [2017] were typically considered position-agnostic, but recent work Islam et al. [2020] has shown that the commonly used padding operation can implicitly learn position information. Recently, the pre-trained language models (PLMs), which were built upon the transformer Vaswani et al. [2017], have achieved the state-of-the-art performance of various natural language processing (NLP) tasks, including context representation learning Devlin et al. [2019], machine translation Vaswani et al. [2017], and language modeling Radford et al. [2019], to name a few. Unlike, RRNs and CNNs-based models, PLMs utilize the self-attention mechanism to semantically capture the contextual representation of a given corpus. As a consequence, PLMs achieve a significant improvement in terms of parallelization over RNNs and improve the modeling ability of longer intra-token relations compared to CNNs1.",
+      "target": "词的序列顺序对自然语言理解具有重要价值。基于循环神经网络（RRNs）的模型通过沿时间维度递归计算隐状态来编码词元的顺序。基于卷积神经网络（CNNs）的模型 (CNNs) Gehring et al. [2017] 通常被认为是位置无关的，但近期的工作 Islam et al. [2020] 表明，常用的填充操作可以隐式地学习位置信息。近期，建立在 Transformer Vaswani et al. [2017] 之上的预训练语言模型（PLMs）在各类自然语言处理（NLP）任务上取得了最先进的性能，包括上下文表示学习 Devlin et al. [2019]、机器翻译 Vaswani et al. [2017] 以及语言建模 Radford et al. [2019] 等。与基于 RRNs 和 CNNs 的模型不同，PLMs 利用自注意力机制从语义上捕获给定语料的上下文表示。因此，PLMs 相比 RNNs 在并行化方面取得了显著提升，并且与 CNNs1 相比提升了更长的词元内部关系的建模能力。",
+      "locator": "p019 · §1 Introduction · p.1"
+    },
+    {
+      "id": "p020",
+      "kind": "paragraph",
+      "section": "1 Introduction",
+      "page_start": 1,
+      "page_end": 1,
+      "translated": true,
+      "source": "1A stack of multiple CNN layers can also capture longer intra-token relation, here we only consider single layer setting.",
+      "target": "1多层 CNN 堆叠也能捕获更长的词元内部关系，此处我们仅考虑单层设置。",
+      "locator": "p020 · §1 Introduction · p.1"
+    },
+    {
+      "id": "p021",
+      "kind": "paragraph",
+      "section": "1 Introduction",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "It is noteworthy that the self-attention architecture of the current PLMs has shown to be position-agnostic Yun et al. [2020]. Following this claim, various approaches have been proposed to encode the position information into the learning process. On one side, generated absolute position encoding through a pre-defined function Vaswani et al. [2017] was added to the contextual representations, while a trainable absolute position encoding Gehring et al. [2017], Devlin et al. [2019], Lan et al. [2020], Clark et al. [2020], Radford et al. [2019], Radford and Narasimhan [2018]. On the other side, the previous work Parikh et al. [2016], Shaw et al. [2018], Huang et al. [2018], Dai et al. [2019], Yang et al. [2019], Raffel et al. [2020], Ke et al. [2020], He et al. [2020], Huang et al. [2020] focuses on relative position encoding, which typically encodes the relative position information into the attention mechanism. In addition to these approaches, the authors of Liu et al. [2020] have proposed to model the dependency of position encoding from the perspective of Neural ODE Chen et al. [2018a], and the authors of Wang et al. [2020] have proposed to model the position information in complex space. Despite the effectiveness of these approaches, they commonly add the position information to the context representation and thus render them unsuitable for the linear self-attention architecture.",
+      "target": "值得注意的是，当前 PLMs 的自注意力架构已被证明是位置无关的 Yun et al. [2020]。遵循这一论断，已有多种方法被提出以将位置信息编码到学习过程中。一方面，通过预定义函数生成的绝对位置编码 Vaswani et al. [2017] 被加到上下文表示中，而可训练的绝对位置编码则见 Gehring et al. [2017], Devlin et al. [2019], Lan et al. [2020], Clark et al. [2020], Radford et al. [2019], Radford and Narasimhan [2018]。另一方面，先前的工作 Parikh et al. [2016], Shaw et al. [2018], Huang et al. [2018], Dai et al. [2019], Yang et al. [2019], Raffel et al. [2020], Ke et al. [2020], He et al. [2020], Huang et al. [2020] 则关注相对位置编码，这类方法通常将相对位置信息编码到注意力机制中。除这些方法之外，Liu et al. [2020] 的作者提出从 Neural ODE Chen et al. [2018a] 的视角对位置编码的依赖性进行建模，Wang et al. [2020] 的作者则提出在复空间中建模位置信息。尽管这些方法有效，但它们通常将位置信息加到上下文表示中，因而使其不适用于线性自注意力架构。",
+      "locator": "p021 · §1 Introduction · p.2"
+    },
+    {
+      "id": "p022",
+      "kind": "paragraph",
+      "section": "1 Introduction",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "In this paper, we introduce a novel method, namely Rotary Position Embedding(RoPE), to leverage the positional information into the learning process of PLMS. Specifically, RoPE encodes the absolute position with a rotation matrix and meanwhile incorporates the explicit relative position dependency in self-attention formulation. Note that the proposed RoPE is prioritized over the existing methods through valuable properties, including the sequence length flexibility, decaying inter-token dependency with increasing relative distances, and the capability of equipping the linear self-attention with relative position encoding. Experimental results on various long text classification benchmark datasets show that the enhanced transformer with rotary position embedding, namely RoFormer, can give better performance compared to baseline alternatives and thus demonstrates the efficacy of the proposed RoPE.",
+      "target": "本文提出一种新颖的方法，即旋转位置编码（RoPE），用以将位置信息引入 PLMS 的学习过程。具体而言，RoPE 通过旋转矩阵对绝对位置进行编码，同时将显式的相对位置依赖融入自注意力公式。值得注意的是，所提出的 RoPE 凭借诸多有价值的性质而优于现有方法，这些性质包括序列长度的灵活性、词元间依赖随相对距离增大而衰减，以及使线性自注意力具备相对位置编码的能力。在各种长文本分类基准数据集上的实验结果表明，采用旋转位置编码的增强 Transformer，即 RoFormer，与基线替代方案相比能够取得更好的性能，从而证明了所提出 RoPE 的有效性。",
+      "locator": "p022 · §1 Introduction · p.2"
+    },
+    {
+      "id": "p023",
+      "kind": "paragraph",
+      "section": "1 Introduction",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "In brief, our contributions are three-folds as follows:",
+      "target": "简而言之，我们的贡献有三方面，如下所示：",
+      "locator": "p023 · §1 Introduction · p.2"
+    },
+    {
+      "id": "p024",
+      "kind": "paragraph",
+      "section": "1 Introduction",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "• We investigated the existing approaches to the relative position encoding and found that they are mostly built based on the idea of the decomposition of adding position encoding to the context representations. We introduce a novel method, namely Rotary Position Embedding(RoPE), to leverage the positional information into the learning process of PLMS. The key idea is to encode relative position by multiplying the context representations with a rotation matrix with a clear theoretical interpretation.",
+      "target": "• 我们考察了相对位置编码的现有方法，发现它们大多是基于将位置编码加到上下文表示的分解这一思想构建的。我们提出一种新颖的方法，即旋转位置编码（RoPE），以将位置信息引入 PLMS 的学习过程。其核心思想是通过将上下文表示与具有清晰理论解释的旋转矩阵相乘来编码相对位置。",
+      "locator": "p024 · §1 Introduction · p.2"
+    },
+    {
+      "id": "p025",
+      "kind": "paragraph",
+      "section": "1 Introduction",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "• We study the properties of RoPE and show that it decays with the relative distance increased, which is desired for natural language encoding. We kindly argue that previous relative position encoding-based approaches are not compatible with linear self-attention.",
+      "target": "• 我们研究了 RoPE 的性质，并表明它随相对距离的增大而衰减，这正是自然语言编码所期望的。我们在此指出，以往基于相对位置编码的方法与线性自注意力并不兼容。",
+      "locator": "p025 · §1 Introduction · p.2"
+    },
+    {
+      "id": "p026",
+      "kind": "paragraph",
+      "section": "1 Introduction",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "• We evaluate the proposed RoFormer on various long text benchmark datasets. Our experiments show that it consistently achieves better performance compared to its alternatives. Some experiments with pre-trained language models are available on GitHub: https://github.com/ZhuiyiTechnology/roformer.",
+      "target": "• 我们在各种长文本基准数据集上评估了所提出的 RoFormer。实验表明，与同类替代方案相比，它始终能取得更好的性能。部分使用预训练语言模型的实验可在 GitHub 上获取：https://github.com/ZhuiyiTechnology/roformer。",
+      "locator": "p026 · §1 Introduction · p.2"
+    },
+    {
+      "id": "p027",
+      "kind": "paragraph",
+      "section": "1 Introduction",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "The remaining of the paper is organized as follows. We establish a formal description of the position encoding problem in self-attention architecture and revisit previous works in Section (2). We then describe the rotary position encoding (RoPE) and study its properties in Section (3). We report experiments in Section (4). Finally, we conclude this paper in Section (5).",
+      "target": "本文其余部分组织如下。我们在自注意力架构中建立位置编码问题的形式化描述，并在第（2）节回顾前人工作。随后在第（3）节描述旋转位置编码（RoPE）并研究其性质。我们在第（4）节报告实验。最后，我们在第（5）节对本文进行总结。",
+      "locator": "p027 · §1 Introduction · p.2"
+    },
+    {
+      "id": "p028",
+      "kind": "heading",
+      "section": "2 Background and Related Work",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "2 Background and Related Work",
+      "target": "2 背景与相关工作",
+      "locator": "p028 · §2 Background and Related Work · p.2"
+    },
+    {
+      "id": "p029",
+      "kind": "heading",
+      "section": "2.1 Preliminary",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "2.1 Preliminary",
+      "target": "2.1 预备知识",
+      "locator": "p029 · §2.1 Preliminary · p.2"
+    },
+    {
+      "id": "p030",
+      "kind": "paragraph",
+      "section": "2.1 Preliminary",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "i=1 be a sequence of N input tokens with wi being the ith element. The corresponding word embedding of SN is denoted as EN = {xi}N",
+      "target": "i=1 是由 N 个输入词元构成的序列，其中 wi 为第 i 个元素。SN 对应的词嵌入记为 EN = {xi}N",
+      "locator": "p030 · §2.1 Preliminary · p.2"
+    },
+    {
+      "id": "p031",
+      "kind": "equation",
+      "section": "2.1 Preliminary",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": false,
+      "source": "Let SN = {wi}N",
+      "target": "",
+      "locator": "p031 · §2.1 Preliminary · p.2"
+    },
+    {
+      "id": "p032",
+      "kind": "paragraph",
+      "section": "2.1 Preliminary",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": true,
+      "source": "i=1, where xi ∈Rd is the d-dimensional word embedding vector of token wi without position information. The self-attention first incorporates position information to the word embeddings and transforms them into queries, keys, and value representations.",
+      "target": "i=1，其中 xi ∈Rd 是词元 wi 的 d 维词嵌入向量，不含位置信息。自注意力首先将位置信息融入词嵌入，并将其变换为查询、键和值的表示。",
+      "locator": "p032 · §2.1 Preliminary · p.2"
+    },
+    {
+      "id": "p033",
+      "kind": "equation",
+      "section": "2.1 Preliminary",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": false,
+      "source": "qm = fq(xm, m)",
+      "target": "",
+      "locator": "p033 · §2.1 Preliminary · p.2"
+    },
+    {
+      "id": "p034",
+      "kind": "equation",
+      "section": "2.1 Preliminary",
+      "page_start": 2,
+      "page_end": 2,
+      "translated": false,
+      "source": "kn = fk(xn, n) vn = fv(xn, n),",
+      "target": "",
+      "locator": "p034 · §2.1 Preliminary · p.2"
+    },
+    {
+      "id": "p035",
+      "kind": "paragraph",
+      "section": "2.1 Preliminary",
+      "page_start": 2,
+      "page_end": 3,
+      "translated": true,
+      "source": "where qm, kn and vn incorporate the mth and nth positions through fq, fk and fv, respectively. The query and key values are then used to compute the attention weights, while the output is computed as the weighted sum over the value representation.",
+      "target": "其中 qm、kn 和 vn 分别通过 fq、fk 和 fv 融入第 m 个和第 n 个位置。随后利用查询和键的值计算注意力权重，而输出则计算为对值表示的加权和。",
+      "locator": "p035 · §2.1 Preliminary · p.2-3"
+    },
+    {
+      "id": "p036",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "exp( q⊺",
+      "target": "",
+      "locator": "p036 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p037",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "mkn √",
+      "target": "",
+      "locator": "p037 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p038",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "d ) PN",
+      "target": "",
+      "locator": "p038 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p039",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "am,n =",
+      "target": "",
+      "locator": "p039 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p040",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "j=1 exp( q⊺",
+      "target": "",
+      "locator": "p040 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p041",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "mkj √",
+      "target": "",
+      "locator": "p041 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p042",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "d )",
+      "target": "",
+      "locator": "p042 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p043",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "N X",
+      "target": "",
+      "locator": "p043 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p044",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "om =",
+      "target": "",
+      "locator": "p044 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p045",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "am,nvn",
+      "target": "",
+      "locator": "p045 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p046",
+      "kind": "figure_text",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "n=1",
+      "target": "",
+      "locator": "p046 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p047",
+      "kind": "paragraph",
+      "section": "2.1 Preliminary",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "The existing approaches of transformer-based position encoding mainly focus on choosing a suitable function to form Equation (1).",
+      "target": "基于 Transformer 的现有位置编码方法主要关注选择合适的函数来构成式 (1)。",
+      "locator": "p047 · §2.1 Preliminary · p.3"
+    },
+    {
+      "id": "p048",
+      "kind": "heading",
+      "section": "2.2 Absolute position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "2.2 Absolute position embedding",
+      "target": "2.2 绝对位置编码",
+      "locator": "p048 · §2.2 Absolute position embedding · p.3"
+    },
+    {
+      "id": "p049",
+      "kind": "paragraph",
+      "section": "2.2 Absolute position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "A typical choice of Equation (1) is",
+      "target": "式 (1) 的一个典型选择为",
+      "locator": "p049 · §2.2 Absolute position embedding · p.3"
+    },
+    {
+      "id": "p050",
+      "kind": "equation",
+      "section": "2.2 Absolute position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "ft:t∈{q,k,v}(xi, i) := W t:t∈{q,k,v}(xi + pi), (3)",
+      "target": "",
+      "locator": "p050 · §2.2 Absolute position embedding · p.3"
+    },
+    {
+      "id": "p051",
+      "kind": "paragraph",
+      "section": "2.2 Absolute position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "where pi ∈Rd is a d-dimensional vector depending of the position of token xi. Previous work Devlin et al. [2019], Lan et al. [2020], Clark et al. [2020], Radford et al. [2019], Radford and Narasimhan [2018] introduced the use of a set of trainable vectors pi ∈{pt}L t=1, where L is the maximum sequence length. The authors of Vaswani et al. [2017] have proposed to generate pi using the sinusoidal function.",
+      "target": "其中 pi ∈Rd 是依赖于词元 xi 位置的 d 维向量。已有工作 Devlin et al. [2019]、Lan et al. [2020]、Clark et al. [2020]、Radford et al. [2019]、Radford and Narasimhan [2018] 引入了使用一组可训练向量 pi ∈{pt}L t=1 的做法，其中 L 为最大序列长度。Vaswani et al. [2017] 的作者提出使用正弦函数生成 pi。",
+      "locator": "p051 · §2.2 Absolute position embedding · p.3"
+    },
+    {
+      "id": "p052",
+      "kind": "equation",
+      "section": "2.2 Absolute position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "\u001api,2t = sin(k/100002t/d) pi,2t+1 = cos(k/100002t/d) (4)",
+      "target": "",
+      "locator": "p052 · §2.2 Absolute position embedding · p.3"
+    },
+    {
+      "id": "p053",
+      "kind": "paragraph",
+      "section": "2.2 Absolute position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "in which pi,2t is the 2tth element of the d-dimensional vector pi. In the next section, we show that our proposed RoPE is related to this intuition from the sinusoidal function perspective. However, instead of directly adding the position to the context representation, RoPE proposes to incorporate the relative position information by multiplying with the sinusoidal functions.",
+      "target": "其中 pi,2t 是 d 维向量 pi 的第 2t 个元素。在下一节中，我们将表明所提出的 RoPE 从正弦函数的角度与这一直觉相关。然而，RoPE 并非将位置直接加到上下文表示上，而是提出通过与正弦函数相乘来融入相对位置信息。",
+      "locator": "p053 · §2.2 Absolute position embedding · p.3"
+    },
+    {
+      "id": "p054",
+      "kind": "heading",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "2.3 Relative position embedding",
+      "target": "2.3 相对位置编码",
+      "locator": "p054 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p055",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "The authors of Shaw et al. [2018] applied different settings of Equation (1) as following:",
+      "target": "Shaw et al. [2018] 的作者对式 (1) 采用了如下不同的设置：",
+      "locator": "p055 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p056",
+      "kind": "equation",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "fq(xm) := W qxm fk(xn, n) := W k(xn + ˜pk",
+      "target": "",
+      "locator": "p056 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p057",
+      "kind": "equation",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "r) fv(xn, n) := W v(xn + ˜pv",
+      "target": "",
+      "locator": "p057 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p058",
+      "kind": "equation",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": false,
+      "source": "r)",
+      "target": "",
+      "locator": "p058 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p059",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "r ∈Rd are trainable relative position embeddings. Note that r = clip(m −n, rmin, rmax) represents the relative distance between position m and n. They clipped the relative distance with the hypothesis that precise relative position information is not useful beyond a certain distance. Keeping the form of Equation (3), the authors Dai et al. [2019] have proposed to decompose q⊺ r, ˜pv where ˜pk mkn of Equation (2) as qW kxn + p⊺ qW kpn + p⊺ qW kpn, (6) the key idea is to replace the absolute position embedding pn with its sinusoid-encoded relative counterpart ˜pm−n, while the absolute position pm in the third and fourth term with two trainable vectors u and v independent of the query positions. Further, W k is distinguished for the content-based and location-based key vectors xn and pn, denoted as W k and f W k, resulting in:",
+      "target": "r ∈Rd 是可训练的相对位置编码。注意 r = clip(m −n, rmin, rmax) 表示位置 m 与 n 之间的相对距离。他们对该相对距离进行了截断，其假设是：超过一定距离之后，精确的相对位置信息并不有用。沿用式 (3) 的形式，Dai et al. [2019] 的作者提出将式 (2) 中的 q⊺ r, ˜pv 其中 ˜pk mkn 分解为 qW kxn + p⊺ qW kpn + p⊺ qW kpn, (6)，其核心思想是用经正弦编码的相对对应项 ˜pm−n 替换绝对位置编码 pn，同时用两个与查询位置无关的可训练向量 u 和 v 替换第三、四项中的绝对位置 pm。此外，对基于内容的键向量 xn 与基于位置的键向量 pn 所使用的 W k 加以区分，分别记作 W k 和 f W k，由此得到：",
+      "locator": "p059 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p060",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "q f W k˜pm−n + u⊺W ⊺",
+      "target": "q f W k˜pm−n + u⊺W ⊺",
+      "locator": "p060 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p061",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "qW kxn + v⊺W ⊺",
+      "target": "qW kxn + v⊺W ⊺",
+      "locator": "p061 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p062",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "q f W k˜pm−n (7)",
+      "target": "q f W k˜pm−n (7)",
+      "locator": "p062 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p063",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "It is noteworthy that the position information in the value term is removed by setting fv(xj) := W vxj. Later work Raffel et al. [2020], He et al. [2020], Ke et al. [2020], Huang et al. [2020] followed these settings by only encoding the relative position information into the attention weights. However, the authors of Raffel et al. [2020] reformed Equation (6) as:",
+      "target": "值得注意的是，通过设置 fv(xj) := W vxj，值项中的位置信息被移除。后续工作 Raffel et al. [2020]、He et al. [2020]、Ke et al. [2020]、Huang et al. [2020] 沿用了这些设置，仅将相对位置信息编码进注意力权重。然而，Raffel et al. [2020] 的作者将式 (6) 改写为：",
+      "locator": "p063 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p064",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "qW kxn + bi,j (8) where bi,j is a trainable bias. The authors of Ke et al. [2020] investigated the middle two terms of Equation (6) and found little correlations between absolute positions and words. The authors of Raffel et al. [2020] proposed to model a pair of words or positions using different projection matrices.",
+      "target": "qW kxn + bi,j (8) 其中 bi,j 是可训练的偏置。Ke et al. [2020] 的作者研究了式 (6) 的中间两项，发现绝对位置与词之间几乎没有相关性。Raffel et al. [2020] 的作者提出使用不同的投影矩阵对一对词或位置进行建模。",
+      "locator": "p064 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p065",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "qW kxn + p⊺",
+      "target": "qW kxn + p⊺",
+      "locator": "p065 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p066",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "mU⊺",
+      "target": "mU⊺",
+      "locator": "p066 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p067",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 3,
+      "page_end": 3,
+      "translated": true,
+      "source": "qUkpn + bi,j (9)",
+      "target": "qUkpn + bi,j (9)",
+      "locator": "p067 · §2.3 Relative position embedding · p.3"
+    },
+    {
+      "id": "p068",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "The authors of He et al. [2020] argued that the relative positions of two tokens could only be fully modeled using the middle two terms of Equation (6). As a consequence, the absolute position embeddings pm and pn were simply replaced with the relative position embeddings ˜pm−n:",
+      "target": "He et al. [2020] 的作者认为，两个词元的相对位置只能利用式 (6) 的中间两项才能被完整建模。因此，绝对位置编码 pm 和 pn 被简单地替换为相对位置编码 ˜pm−n：",
+      "locator": "p068 · §2.3 Relative position embedding · p.4"
+    },
+    {
+      "id": "p069",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "qW k˜pm−n + ˜p⊺",
+      "target": "qW k˜pm−n + ˜p⊺",
+      "locator": "p069 · §2.3 Relative position embedding · p.4"
+    },
+    {
+      "id": "p070",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "m−nW ⊺",
+      "target": "m−nW ⊺",
+      "locator": "p070 · §2.3 Relative position embedding · p.4"
+    },
+    {
+      "id": "p071",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "qW kxn (10)",
+      "target": "qW kxn (10)",
+      "locator": "p071 · §2.3 Relative position embedding · p.4"
+    },
+    {
+      "id": "p072",
+      "kind": "paragraph",
+      "section": "2.3 Relative position embedding",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "A comparison of the four variants of the relative position embeddings Radford and Narasimhan [2018] has shown that the variant similar to Equation (10) is the most efficient among the other three. Generally speaking, all these approaches attempt to modify Equation (6) based on the decomposition of Equation (3) under the self-attention settings in Equation (2), which was originally proposed in Vaswani et al. [2017]. They commonly introduced to directly add the position information to the context representations. Unlikely, our approach aims to derive the relative position encoding from Equation (1) under some constraints. Next, we show that the derived approach is more interpretable by incorporating relative position information with the rotation of context representations.",
+      "target": "Radford and Narasimhan [2018] 对相对位置编码的四种变体所做的比较表明，与式 (10) 相似的变体在其余三种中最为高效。总体而言，所有这些方法都试图在式 (2) 的自注意力设置下、基于式 (3) 的分解来修改式 (6)，而式 (2) 最初由 Vaswani et al. [2017] 提出。它们通常引入的做法是直接将位置信息加到上下文表示之上。与此不同，我们的方法旨在某些约束下从式 (1) 推导出相对位置编码。接下来我们将展示，通过把相对位置信息与上下文表示的旋转相结合，所推导出的方法具有更强的可解释性。",
+      "locator": "p072 · §2.3 Relative position embedding · p.4"
+    },
+    {
+      "id": "p073",
+      "kind": "heading",
+      "section": "3 Proposed approach",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "3 Proposed approach",
+      "target": "3 提出的方法",
+      "locator": "p073 · §3 Proposed approach · p.4"
+    },
+    {
+      "id": "p074",
+      "kind": "paragraph",
+      "section": "3 Proposed approach",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "In this section, we discuss the proposed rotary position embedding (RoPE). We first formulate the relative position encoding problem in Section (3.1), we then derive the RoPE in Section (3.2) and investigate its properties in Section (3.3).",
+      "target": "本节讨论我们所提出的旋转位置编码 (RoPE)。我们首先在第 3.1 节中表述相对位置编码问题，然后在第 3.2 节中推导 RoPE，并在第 3.3 节中研究其性质。",
+      "locator": "p074 · §3 Proposed approach · p.4"
+    },
+    {
+      "id": "p075",
+      "kind": "heading",
+      "section": "3.1 Formulation",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "3.1 Formulation",
+      "target": "3.1 问题表述",
+      "locator": "p075 · §3.1 Formulation · p.4"
+    },
+    {
+      "id": "p076",
+      "kind": "paragraph",
+      "section": "3.1 Formulation",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "Transformer-based language modeling usually leverages the position information of individual tokens through a selfattention mechanism. As can be observed in Equation (2), q⊺ mkn typically enables knowledge conveyance between tokens at different positions. In order to incorporate relative position information, we require the inner product of query qm and key kn to be formulated by a function g, which takes only the word embeddings xm, xn, and their relative position m −n as input variables. In other words, we hope that the inner product encodes position information only in the relative form:",
+      "target": "基于 Transformer 的语言建模通常通过自注意力机制利用各个词元的位置信息。如式 (2) 所示，q⊺ mkn 通常能在不同位置的词元之间传递知识。为了引入相对位置信息，我们要求查询 qm 与键 kn 的内积由函数 g 来表述，而 g 仅以词嵌入 xm、xn 及其相对位置 m −n 作为输入变量。换言之，我们希望内积仅以相对形式来编码位置信息：",
+      "locator": "p076 · §3.1 Formulation · p.4"
+    },
+    {
+      "id": "p077",
+      "kind": "equation",
+      "section": "3.1 Formulation",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "⟨fq(xm, m), fk(xn, n)⟩= g(xm, xn, m −n). (11)",
+      "target": "",
+      "locator": "p077 · §3.1 Formulation · p.4"
+    },
+    {
+      "id": "p078",
+      "kind": "paragraph",
+      "section": "3.1 Formulation",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "The ultimate goal is to find an equivalent encoding mechanism to solve the functions fq(xm, m) and fk(xn, n) to conform the aforementioned relation.",
+      "target": "最终目标是找到一种等价的编码机制，以求解函数 fq(xm, m) 与 fk(xn, n)，从而符合上述关系。",
+      "locator": "p078 · §3.1 Formulation · p.4"
+    },
+    {
+      "id": "p079",
+      "kind": "heading",
+      "section": "3.2 Rotary position embedding",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "3.2 Rotary position embedding",
+      "target": "3.2 旋转位置编码",
+      "locator": "p079 · §3.2 Rotary position embedding · p.4"
+    },
+    {
+      "id": "p080",
+      "kind": "heading",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "3.2.1 A 2D case",
+      "target": "3.2.1 二维情形",
+      "locator": "p080 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p081",
+      "kind": "paragraph",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "We begin with a simple case with a dimension d = 2. Under these settings, we make use of the geometric property of vectors on a 2D plane and its complex form to prove (refer Section (3.4.1) for more details) that a solution to our formulation Equation (11) is:",
+      "target": "我们从一个维度 d = 2 的简单情形开始。在此设置下，我们利用二维平面上向量的几何性质及其复数形式来证明（更多细节参见第 3.4.1 节）：我们的表述式 (11) 的一个解为：",
+      "locator": "p081 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p082",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "fq(xm, m) = (W qxm)eimθ",
+      "target": "",
+      "locator": "p082 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p083",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "fk(xn, n) = (W kxn)einθ",
+      "target": "",
+      "locator": "p083 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p084",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "g(xm, xn, m −n) = Re[(W qxm)(W kxn)∗ei(m−n)θ]",
+      "target": "",
+      "locator": "p084 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p085",
+      "kind": "paragraph",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "where Re[·] is the real part of a complex number and (W kxn)∗represents the conjugate complex number of (W kxn). θ ∈R is a preset non-zero constant. We can further write f{q,k} in a multiplication matrix:",
+      "target": "其中 Re[·] 表示复数的实部，(W kxn)∗ 表示 (W kxn) 的共轭复数。θ ∈R 是预设的非零常数。我们还可以将 f{q,k} 写成矩阵相乘的形式：",
+      "locator": "p085 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p086",
+      "kind": "paragraph",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "{q,k} W (12)",
+      "target": "{q,k} W (12)",
+      "locator": "p086 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p087",
+      "kind": "paragraph",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "W (11)",
+      "target": "W (11)",
+      "locator": "p087 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p088",
+      "kind": "paragraph",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "!",
+      "target": "!",
+      "locator": "p088 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p089",
+      "kind": "paragraph",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "!",
+      "target": "!",
+      "locator": "p089 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p090",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "\u0013",
+      "target": "",
+      "locator": "p090 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p091",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "x(1)",
+      "target": "",
+      "locator": "p091 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p092",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "\u0012",
+      "target": "",
+      "locator": "p092 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p093",
+      "kind": "paragraph",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "cos mθ −sin mθ sin mθ cos mθ",
+      "target": "cos mθ −sin mθ sin mθ cos mθ",
+      "locator": "p093 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p094",
+      "kind": "paragraph",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "m x(2)",
+      "target": "m x(2)",
+      "locator": "p094 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p095",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "{q,k} W (21)",
+      "target": "",
+      "locator": "p095 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p096",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "f{q,k}(xm, m) =",
+      "target": "",
+      "locator": "p096 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p097",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "{q,k} W (22)",
+      "target": "",
+      "locator": "p097 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p098",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "m",
+      "target": "",
+      "locator": "p098 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p099",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "{q,k}",
+      "target": "",
+      "locator": "p099 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p100",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "where (x(1)",
+      "target": "",
+      "locator": "p100 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p101",
+      "kind": "equation",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": false,
+      "source": "m , x(2)",
+      "target": "",
+      "locator": "p101 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p102",
+      "kind": "paragraph",
+      "section": "3.2.1 A 2D case",
+      "page_start": 4,
+      "page_end": 4,
+      "translated": true,
+      "source": "m ) is xm expressed in the 2D coordinates. Similarly, g can be viewed as a matrix and thus enables the solution of formulation in Section (3.1) under the 2D case. Specifically, incorporating the relative position embedding is straightforward: simply rotate the affine-transformed word embedding vector by amount of angle multiples of its position index and thus interprets the intuition behind Rotary Position Embedding.",
+      "target": "m) 即为在二维坐标下表示的 xm。类似地，g 可被视为一个矩阵，因而使第 3.1 节中的形式化在二维情形下得以求解。具体而言，引入相对位置编码是直接的：只需将经过仿射变换的词嵌入向量按其位置索引的倍数角度进行旋转，从而解释了旋转位置编码背后的直观含义。",
+      "locator": "p102 · §3.2.1 A 2D case · p.4"
+    },
+    {
+      "id": "p103",
+      "kind": "heading",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "3.2.2 General form",
+      "target": "3.2.2 一般形式",
+      "locator": "p103 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p104",
+      "kind": "paragraph",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "In order to generalize our results in 2D to any xi ∈Rd where d is even, we divide the d-dimension space into d/2 sub-spaces and combine them in the merit of the linearity of the inner product, turning f{q,k} into:",
+      "target": "为了将我们在二维情形下的结果推广到任意 xi ∈Rd，其中 d 为偶数，我们将 d 维空间划分为 d/2 个子空间，并借助内积的线性性质将它们组合起来，从而将 f{q,k} 转化为：",
+      "locator": "p104 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p105",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "f{q,k}(xm, m) = Rd",
+      "target": "",
+      "locator": "p105 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p106",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Θ,mW {q,k}xm (14)",
+      "target": "",
+      "locator": "p106 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p107",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "where",
+      "target": "",
+      "locator": "p107 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p108",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "cos mθ1 −sin mθ1 0 0 · · · 0 0 sin mθ1 cos mθ1 0 0 · · · 0 0 0 0 cos mθ2 −sin mθ2 · · · 0 0 0 0 sin mθ2 cos mθ2 · · · 0 0 ... ... ... ... ... ... ... 0 0 0 0 · · · cos mθd/2 −sin mθd/2 0 0 0 0 · · · sin mθd/2 cos mθd/2",
+      "target": "",
+      "locator": "p108 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p109",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p109 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p110",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p110 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p111",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Θ,m =",
+      "target": "",
+      "locator": "p111 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p112",
+      "kind": "paragraph",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "is the rotary matrix with pre-defined parameters Θ = {θi = 10000−2(i−1)/d, i ∈[1, 2, ..., d/2]}. A graphic illustration of RoPE is shown in Figure (1). Applying our RoPE to self-attention in Equation (2), we obtain:",
+      "target": "是旋转矩阵，其预定义参数为 Θ = {θi = 10000−2(i−1)/d, i ∈[1, 2, ..., d/2]}。RoPE 的图示见图 1。将我们的 RoPE 应用于式 (2) 中的自注意力，可得：",
+      "locator": "p112 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p113",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Θ,mW qxm)⊺(Rd",
+      "target": "",
+      "locator": "p113 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p114",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Θ,nW kxn) = x⊺W qRd",
+      "target": "",
+      "locator": "p114 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p115",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "mkn = (Rd",
+      "target": "",
+      "locator": "p115 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p116",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Θ,n−mW kxn (16)",
+      "target": "",
+      "locator": "p116 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p117",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Θ,m)⊺Rd",
+      "target": "",
+      "locator": "p117 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p118",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Θ,n−m = (Rd",
+      "target": "",
+      "locator": "p118 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p119",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "where Rd",
+      "target": "",
+      "locator": "p119 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p120",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Θ,n. Note that Rd",
+      "target": "",
+      "locator": "p120 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p121",
+      "kind": "paragraph",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "Θ is an orthogonal matrix, which ensures stability during the process of encoding position information. In addition, due to the sparsity of Rd",
+      "target": "Θ 是正交矩阵，这保证了编码位置信息过程中的稳定性。此外，由于 Rd 的稀疏性",
+      "locator": "p121 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p122",
+      "kind": "paragraph",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "Θ, applying matrix multiplication directly as in Equation (16) is not computationally efficient; we provide another realization in theoretical explanation.",
+      "target": "Θ，如式 (16) 那样直接进行矩阵乘法在计算上并不高效；我们在理论解释中给出了另一种实现方式。",
+      "locator": "p122 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p123",
+      "kind": "paragraph",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "In contrast to the additive nature of position embedding method adopted in the previous works, i.e., Equations (3) to (10), our approach is multiplicative. Moreover, RoPE naturally incorporates relative position information through rotation matrix product instead of altering terms in the expanded formulation of additive position encoding when applied with self-attention.",
+      "target": "先前工作所采用的位置编码方法是加性的，即式 (3) 至式 (10)；与之相对，我们的方法是乘性的。此外，当应用于自注意力时，RoPE 通过旋转矩阵乘积自然地引入相对位置信息，而不是在加性位置编码的展开式中修改各项。",
+      "locator": "p123 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p124",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "θ1 Constant",
+      "target": "",
+      "locator": "p124 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p125",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "mθ1",
+      "target": "",
+      "locator": "p125 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p126",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "x'2",
+      "target": "",
+      "locator": "p126 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p127",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "x2 (x1, x2)",
+      "target": "",
+      "locator": "p127 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p128",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "(x'1, x'2)",
+      "target": "",
+      "locator": "p128 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p129",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "x'1",
+      "target": "",
+      "locator": "p129 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p130",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Query / Key",
+      "target": "",
+      "locator": "p130 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p131",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Position Encoded Query / Key",
+      "target": "",
+      "locator": "p131 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p132",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "m Position",
+      "target": "",
+      "locator": "p132 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p133",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "d=2",
+      "target": "",
+      "locator": "p133 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p134",
+      "kind": "equation",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "θ1 θ2 θd/2-1 θd/2",
+      "target": "",
+      "locator": "p134 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p135",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Enhanced",
+      "target": "",
+      "locator": "p135 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p136",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Transformer",
+      "target": "",
+      "locator": "p136 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p137",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "with",
+      "target": "",
+      "locator": "p137 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p138",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Rotary",
+      "target": "",
+      "locator": "p138 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p139",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Position",
+      "target": "",
+      "locator": "p139 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p140",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Embedding",
+      "target": "",
+      "locator": "p140 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p141",
+      "kind": "figure_text",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": false,
+      "source": "Query / Key",
+      "target": "",
+      "locator": "p141 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p142",
+      "kind": "paragraph",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "Position Encoded Query / Key",
+      "target": "位置编码后的查询 / 键",
+      "locator": "p142 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p143",
+      "kind": "paragraph",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "Position",
+      "target": "位置",
+      "locator": "p143 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p144",
+      "kind": "caption",
+      "section": "3.2.2 General form",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "Figure 1: Implementation of Rotary Position Embedding(RoPE).",
+      "target": "图 1：旋转位置编码(RoPE)的实现。",
+      "locator": "p144 · §3.2.2 General form · p.5"
+    },
+    {
+      "id": "p145",
+      "kind": "heading",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "3.3 Properties of RoPE",
+      "target": "3.3 RoPE 的性质",
+      "locator": "p145 · §3.3 Properties of RoPE · p.5"
+    },
+    {
+      "id": "p146",
+      "kind": "paragraph",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "Long-term decay: Following Vaswani et al. [2017], we set θi = 10000−2i/d. One can prove that this setting provides a long-term decay property (refer to Section (3.4.3) for more details), which means the inner-product will decay when the relative position increase. This property coincides with the intuition that a pair of tokens with a long relative distance should have less connection.",
+      "target": "远程衰减：遵循 Vaswani 等 [2017] 的做法，我们设定 θi = 10000−2i/d。可以证明，该设定具有远程衰减性质（详情参见第 3.4.3 节），即当相对位置增大时，内积将会衰减。该性质与如下直觉相符：相对距离较长的一对词元之间应具有较弱的联系。",
+      "locator": "p146 · §3.3 Properties of RoPE · p.5"
+    },
+    {
+      "id": "p147",
+      "kind": "paragraph",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 5,
+      "page_end": 5,
+      "translated": true,
+      "source": "RoPE with linear attention: The self-attention can be rewritten in a more general form.",
+      "target": "RoPE 与线性注意力：自注意力可以改写为更一般的形式。",
+      "locator": "p147 · §3.3 Properties of RoPE · p.5"
+    },
+    {
+      "id": "p148",
+      "kind": "paragraph",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "n=1 sim(qm, kn)vn PN",
+      "target": "n=1 sim(qm, kn)vn PN",
+      "locator": "p148 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p149",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "Attention(Q, K, V)m =",
+      "target": "",
+      "locator": "p149 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p150",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": ". (17)",
+      "target": "",
+      "locator": "p150 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p151",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "n=1 sim(qm, kn)",
+      "target": "",
+      "locator": "p151 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p152",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "√",
+      "target": "",
+      "locator": "p152 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p153",
+      "kind": "paragraph",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "The original self-attention chooses sim(qm, kn) = exp(q⊺",
+      "target": "原始自注意力选择 sim(qm, kn) = exp(q⊺",
+      "locator": "p153 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p154",
+      "kind": "paragraph",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "mkn/",
+      "target": "mkn/",
+      "locator": "p154 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p155",
+      "kind": "paragraph",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "d). Note that the original self-attention should compute the inner product of query and key for every pair of tokens, which has a quadratic complexity O(N 2). Follow Katharopoulos et al. [2020], the linear attentions reformulate Equation (17) as n=1 ϕ(qm)⊺φ(kn)vn PN",
+      "target": "d)。注意，原始自注意力需要为每一对词元计算查询与键的内积，其具有二次复杂度 O(N 2)。遵循 Katharopoulos 等 [2020] 的做法，线性注意力将式 (17) 重新表述为 n=1 ϕ(qm)⊺φ(kn)vn PN",
+      "locator": "p155 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p156",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": ", (18)",
+      "target": "",
+      "locator": "p156 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p157",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "Attention(Q, K, V )m =",
+      "target": "",
+      "locator": "p157 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p158",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "n=1 ϕ(qm)⊺φ(kn)",
+      "target": "",
+      "locator": "p158 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p159",
+      "kind": "paragraph",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "where ϕ(·), φ(·) are usually non-negative functions. The authors of Katharopoulos et al. [2020] have proposed ϕ(x) = φ(x) = elu(x)+1 and first computed the multiplication between keys and values using the associative property of matrix multiplication. A softmax function is used in Shen et al. [2021] to normalize queries and keys separately before the inner product, which is equivalent to ϕ(qi) = softmax(qi) and ϕ(kj) = exp(kj). For more details about linear attention, we encourage readers to refer to original papers. In this section, we focus on discussing incorporating RoPE with Equation (18). Since RoPE injects position information by rotation, which keeps the norm of hidden representations unchanged, we can combine RoPE with linear attention by multiplying the rotation matrix with the outputs of the non-negative functions.",
+      "target": "其中 ϕ(·)、φ(·) 通常是非负函数。Katharopoulos 等 [2020] 的作者提出了 ϕ(x) = φ(x) = elu(x)+1，并首先利用矩阵乘法的结合性质计算键与值之间的乘积。Shen 等 [2021] 使用 softmax 函数，在内积之前分别对查询和键进行归一化，这等价于 ϕ(qi) = softmax(qi) 与 ϕ(kj) = exp(kj)。关于线性注意力的更多细节，我们建议读者参阅原始论文。在本节中，我们着重讨论将 RoPE 与式 (18) 相结合。由于 RoPE 通过旋转注入位置信息，而旋转保持隐藏表示的范数不变，因此我们可以通过将旋转矩阵与非负函数的输出相乘，把 RoPE 与线性注意力结合起来。",
+      "locator": "p159 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p160",
+      "kind": "figure_text",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "\u0001⊺\u0000",
+      "target": "",
+      "locator": "p160 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p161",
+      "kind": "figure_text",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "\u0001",
+      "target": "",
+      "locator": "p161 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p162",
+      "kind": "figure_text",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "\u0000",
+      "target": "",
+      "locator": "p162 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p163",
+      "kind": "figure_text",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "vn PN",
+      "target": "",
+      "locator": "p163 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p164",
+      "kind": "figure_text",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "Θ,nφ(kn)",
+      "target": "",
+      "locator": "p164 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p165",
+      "kind": "figure_text",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "Θ,mϕ(qm)",
+      "target": "",
+      "locator": "p165 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p166",
+      "kind": "figure_text",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "n=1",
+      "target": "",
+      "locator": "p166 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p167",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "Attention(Q, K, V)m =",
+      "target": "",
+      "locator": "p167 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p168",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": ". (19)",
+      "target": "",
+      "locator": "p168 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p169",
+      "kind": "equation",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "n=1 ϕ(qm)⊺φ(kn)",
+      "target": "",
+      "locator": "p169 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p170",
+      "kind": "paragraph",
+      "section": "3.3 Properties of RoPE",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "It is noteworthy that we keep the denominator unchanged to avoid the risk of dividing zero, and the summation in the numerator could contain negative terms. Although the weights for each value vi in Equation (19) are not strictly probabilistic normalized, we kindly argue that the computation can still model the importance of values.",
+      "target": "值得注意的是，我们保持分母不变，以避免除零的风险，而分子中的求和可能包含负项。尽管式 (19) 中每个值 vi 的权重并未严格按照概率归一化，但我们认为该计算仍然能够刻画值的重要性。",
+      "locator": "p170 · §3.3 Properties of RoPE · p.6"
+    },
+    {
+      "id": "p171",
+      "kind": "heading",
+      "section": "3.4 Theoretical Explanation",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "3.4 Theoretical Explanation",
+      "target": "3.4 理论解释",
+      "locator": "p171 · §3.4 Theoretical Explanation · p.6"
+    },
+    {
+      "id": "p172",
+      "kind": "heading",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "3.4.1 Derivation of RoPE under 2D",
+      "target": "3.4.1 二维情形下 RoPE 的推导",
+      "locator": "p172 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p173",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "Under the case of d = 2, we consider two-word embedding vectors xq, xk corresponds to query and key and their position m and n, respectively. According to eq. (1), their position-encoded counterparts are:",
+      "target": "在 d = 2 的情形下，我们考虑两个词嵌入向量 xq 与 xk，它们分别对应查询与键，位置分别为 m 与 n。根据式 (1)，它们经位置编码后的对应向量为：",
+      "locator": "p173 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p174",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "qm = fq(xq, m),",
+      "target": "",
+      "locator": "p174 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p175",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "kn = fk(xk, n), (20)",
+      "target": "",
+      "locator": "p175 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p176",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "where the subscripts of qm and kn indicate the encoded positions information. Assume that there exists a function g that defines the inner product between vectors produced by f{q,k}:",
+      "target": "其中 qm 与 kn 的下标表示已编码的位置信息。假设存在一个函数 g，它定义了由 f{q,k} 所生成向量之间的内积：",
+      "locator": "p176 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p177",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "mkn = ⟨fq(xm, m), fk(xn, n)⟩= g(xm, xn, n −m), (21)",
+      "target": "",
+      "locator": "p177 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p178",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "we further require below initial condition to be satisfied:",
+      "target": "我们进一步要求满足以下初始条件：",
+      "locator": "p178 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p179",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "q = fq(xq, 0), k = fk(xk, 0), (22)",
+      "target": "",
+      "locator": "p179 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p180",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "which can be read as the vectors with empty position information encoded. Given these settings, we attempt to find a solution of fq, fk. First, we take advantage of the geometric meaning of vector in 2D and its complex counter part, decompose functions in Equations (20) and (21) into:",
+      "target": "该式可被理解为编码了空位置信息的向量。给定这些设定，我们尝试求出 fq、fk 的一个解。首先，我们利用二维中向量的几何意义及其复数对应形式，将式 (20) 与式 (21) 中的函数分解为：",
+      "locator": "p180 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p181",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "fq(xq, m) = Rq(xq, m)eiΘq(xq,m),",
+      "target": "",
+      "locator": "p181 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p182",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "fk(xk, n) = Rk(xk, n)eiΘk(xk,n),",
+      "target": "",
+      "locator": "p182 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p183",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "g(xq, xk, n −m) = Rg(xq, xk, n −m)eiΘg(xq,xk,n−m),",
+      "target": "",
+      "locator": "p183 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p184",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": true,
+      "source": "where Rf, Rg and Θf, Θg are the radical and angular components for f{q,k} and g, respectively. Plug them into Equation (21), we get the relation:",
+      "target": "其中 Rf、Rg 以及 Θf、Θg 分别是 f{q,k} 与 g 的径向分量和角向分量。将它们代入式 (21)，我们得到如下关系：",
+      "locator": "p184 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p185",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 6,
+      "page_end": 6,
+      "translated": false,
+      "source": "Rq(xq, m)Rk(xk, n) = Rg(xq, xk, n −m), Θk(xk, n) −Θq(xq, m) = Θg(xq, xk, n −m), (24)",
+      "target": "",
+      "locator": "p185 · §3.4.1 Derivation of RoPE under 2D · p.6"
+    },
+    {
+      "id": "p186",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "with the corresponding initial condition as:",
+      "target": "相应的初始条件为：",
+      "locator": "p186 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p187",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "q = ∥q∥eiθq = Rq(xq, 0)eiΘq(xq,0),",
+      "target": "",
+      "locator": "p187 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p188",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "k = ∥k∥eiθk = Rk(xk, 0)eiΘk(xk,0),",
+      "target": "",
+      "locator": "p188 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p189",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "where ∥q∥, ∥k∥and θq, θk are the radial and angular part of q and k on the 2D plane.",
+      "target": "其中 ∥q∥、∥k∥ 与 θq、θk 分别是 q 和 k 在二维平面上的径向部分与角向部分。",
+      "locator": "p189 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p190",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "Next, we set m = n in Equation (24) and take into account initial conditions in Equation (25):",
+      "target": "接下来，我们在式 (24) 中令 m = n，并考虑式 (25) 中的初始条件：",
+      "locator": "p190 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p191",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "Rq(xq, m)Rk(xk, m) = Rg(xq, xk, 0) = Rq(xq, 0)Rk(xk, 0) = ∥q∥∥k∥, (26a) Θk(xk, m) −Θq(xq, m) = Θg(xq, xk, 0) = Θk(xk, 0) −Θq(xq, 0) = θk −θq. (26b)",
+      "target": "",
+      "locator": "p191 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p192",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "On one hand, from, a straightforward solution of Rf could be formed from Equation (26a) :",
+      "target": "一方面，由式 (26a) 可以构造出 Rf 的一个直接解：",
+      "locator": "p192 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p193",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "Rq(xq, m) = Rq(xq, 0) = ∥q∥",
+      "target": "",
+      "locator": "p193 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p194",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "Rk(xk, n) = Rk(xk, 0) = ∥k∥ Rg(xq, xk, n −m) = Rg(xq, xk, 0) = ∥q∥∥k∥",
+      "target": "",
+      "locator": "p194 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p195",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "which interprets the radial functions Rq, Rk and Rg are independent from the position information. On the other hand, as can be noticed in Equation (26b), Θq(xq, m) −θq = Θk(xk, m) −θk indicates that the angular functions does not dependent on query and key, we set them to Θf := Θq = Θk and term Θf(x{q,k}, m) −θ{q,k} is a function of position m and is independent of word embedding x{q,k}, we denote it as ϕ(m), yielding:",
+      "target": "这表明径向函数 Rq、Rk 与 Rg 与位置信息无关。另一方面，正如在式 (26b) 中所注意到的，Θq(xq, m) −θq = Θk(xk, m) −θk 表明角向函数并不依赖于查询和键，我们令它们为 Θf := Θq = Θk，而项 Θf(x{q,k}, m) −θ{q,k} 是位置 m 的函数且与词嵌入 x{q,k} 无关，我们将其记为 ϕ(m)，从而得到：",
+      "locator": "p195 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p196",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "Θf(x{q,k}, m) = ϕ(m) + θ{q,k}, (28)",
+      "target": "",
+      "locator": "p196 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p197",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "Further, by plugging n = m + 1 to Equation (24) and consider the above equation, we can get:",
+      "target": "进一步，将 n = m + 1 代入式 (24) 并结合上式，我们可以得到：",
+      "locator": "p197 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p198",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "ϕ(m + 1) −ϕ(m) = Θg(xq, xk, 1) + θq −θk, (29)",
+      "target": "",
+      "locator": "p198 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p199",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "Since RHS is a constant irrelevant to m, ϕ(m) with continuous integer inputs produce an arithmetic progression:",
+      "target": "由于 RHS 是一个与 m 无关的常数，因此以连续整数为输入的 ϕ(m) 构成一个等差数列：",
+      "locator": "p199 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p200",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "ϕ(m) = mθ + γ, (30)",
+      "target": "",
+      "locator": "p200 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p201",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "where θ, γ ∈R are constants and θ is non-zero. To summarize our solutions from Equations (27) to (30):",
+      "target": "其中 θ, γ ∈R 为常数且 θ 非零。为总结我们从式 (27) 到式 (30) 的解：",
+      "locator": "p201 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p202",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "fq(xq, m) = ∥q∥eiθq+mθ+γ = qei(mθ+γ),",
+      "target": "",
+      "locator": "p202 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p203",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "fk(xk, n) = ∥k∥eiθk+nθ+γ = kei(nθ+γ).",
+      "target": "",
+      "locator": "p203 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p204",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "Note that we do not apply any constrains to fq and fk of Equation (22), thus fq(xm, 0) and fk(xn, 0) are left to choose freely. To make our results comparable to Equation (3), we define:",
+      "target": "注意，我们并未对式 (22) 中的 fq 和 fk 施加任何约束，因此 fq(xm, 0) 与 fk(xn, 0) 可以自由选择。为使我们的结果与式 (3) 可比，我们定义：",
+      "locator": "p204 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p205",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "q = fq(xm, 0) = W qxn,",
+      "target": "",
+      "locator": "p205 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p206",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "k = fk(xn, 0) = W kxn. (32)",
+      "target": "",
+      "locator": "p206 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p207",
+      "kind": "paragraph",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "Then, we simply set γ = 0 in Equation (31) of the final solution:",
+      "target": "然后，我们简单地将最终解的式 (31) 中的 γ 设为 0：",
+      "locator": "p207 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p208",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "fq(xm, m) = (W qxm)eimθ,",
+      "target": "",
+      "locator": "p208 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p209",
+      "kind": "equation",
+      "section": "3.4.1 Derivation of RoPE under 2D",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "fk(xn, n) = (W kxn)einθ.",
+      "target": "",
+      "locator": "p209 · §3.4.1 Derivation of RoPE under 2D · p.7"
+    },
+    {
+      "id": "p210",
+      "kind": "heading",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "target": "3.4.2 旋转矩阵乘法的计算高效实现",
+      "locator": "p210 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p211",
+      "kind": "paragraph",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "Taking the advantage of the sparsity of Rd",
+      "target": "利用 Rd",
+      "locator": "p211 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p212",
+      "kind": "paragraph",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "Θ,m in Equation (15), a more computational efficient realization of a multiplication of Rd",
+      "target": "Θ,m 在式 (15) 中的稀疏性，可以得到一种计算效率更高的 Rd",
+      "locator": "p212 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p213",
+      "kind": "paragraph",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "Θ and x ∈Rd is:",
+      "target": "Θ 与 x ∈Rd 之乘法的实现，具体为：",
+      "locator": "p213 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p214",
+      "kind": "paragraph",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "sin mθ1 sin mθ1 sin mθ2 sin mθ2",
+      "target": "sin mθ1 sin mθ1 sin mθ2 sin mθ2",
+      "locator": "p214 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p215",
+      "kind": "paragraph",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "cos mθ1 cos mθ1 cos mθ2 cos mθ2",
+      "target": "cos mθ1 cos mθ1 cos mθ2 cos mθ2",
+      "locator": "p215 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p216",
+      "kind": "paragraph",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "−x2",
+      "target": "−x2",
+      "locator": "p216 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p217",
+      "kind": "paragraph",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "x1 x2 x3 x4",
+      "target": "x1 x2 x3 x4",
+      "locator": "p217 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p218",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "x1 −x4",
+      "target": "",
+      "locator": "p218 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p219",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p219 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p220",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p220 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p221",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p221 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p222",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p222 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p223",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p223 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p224",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p224 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p225",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p225 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p226",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "        ",
+      "target": "",
+      "locator": "p226 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p227",
+      "kind": "figure_text",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "⊗",
+      "target": "",
+      "locator": "p227 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p228",
+      "kind": "figure_text",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "⊗",
+      "target": "",
+      "locator": "p228 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p229",
+      "kind": "figure_text",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "+",
+      "target": "",
+      "locator": "p229 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p230",
+      "kind": "figure_text",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "Θ,mx =",
+      "target": "",
+      "locator": "p230 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p231",
+      "kind": "paragraph",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": true,
+      "source": "... sin mθd/2 sin mθd/2",
+      "target": "... sin mθd/2 sin mθd/2",
+      "locator": "p231 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p232",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "... cos mθd/2 cos mθd/2",
+      "target": "",
+      "locator": "p232 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p233",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "... −xd xd−1",
+      "target": "",
+      "locator": "p233 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p234",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "... xd−1",
+      "target": "",
+      "locator": "p234 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p235",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 7,
+      "page_end": 7,
+      "translated": false,
+      "source": "xd",
+      "target": "",
+      "locator": "p235 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.7"
+    },
+    {
+      "id": "p236",
+      "kind": "equation",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "relative upper bound",
+      "target": "",
+      "locator": "p236 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.8"
+    },
+    {
+      "id": "p237",
+      "kind": "paragraph",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": true,
+      "source": "50 100 150 200 250 relative distance",
+      "target": "50 100 150 200 250 相对距离",
+      "locator": "p237 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.8"
+    },
+    {
+      "id": "p238",
+      "kind": "caption",
+      "section": "3.4.2 Computational efficient realization of rotary matrix multiplication",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": true,
+      "source": "Figure 2: Long-term decay of RoPE.",
+      "target": "图 2：RoPE 的远程衰减。",
+      "locator": "p238 · §3.4.2 Computational efficient realization of rotary matrix multiplication · p.8"
+    },
+    {
+      "id": "p239",
+      "kind": "heading",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": true,
+      "source": "3.4.3 Long-term decay of RoPE",
+      "target": "3.4.3 RoPE 的远程衰减",
+      "locator": "p239 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p240",
+      "kind": "paragraph",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": true,
+      "source": "We can group entries of vectors q = W qxm and k = W kxn in pairs, and the inner product of RoPE in Equation (16) can be written as a complex number multiplication.",
+      "target": "我们可以将向量 q = W qxm 与 k = W kxn 的分量成对分组，于是式 (16) 中 RoPE 的内积可以写成复数乘法的形式。",
+      "locator": "p240 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p241",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "\u0014 d/2−1 X",
+      "target": "",
+      "locator": "p241 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p242",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "\u0015",
+      "target": "",
+      "locator": "p242 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p243",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "Θ,mW qxm)⊺(Rd",
+      "target": "",
+      "locator": "p243 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p244",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "(Rd",
+      "target": "",
+      "locator": "p244 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p245",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "[2i:2i+1]ei(m−n)θi",
+      "target": "",
+      "locator": "p245 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p246",
+      "kind": "equation",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "Θ,nW kxn) = Re",
+      "target": "",
+      "locator": "p246 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p247",
+      "kind": "paragraph",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": true,
+      "source": "where q[2i:2i+1] represents the 2ith to (2i + 1)th entries of q. Denote hi = q[2i:2i+1]k∗",
+      "target": "其中 q[2i:2i+1] 表示 q 的第 2i 到第 (2i + 1) 个分量。记 hi = q[2i:2i+1]k∗",
+      "locator": "p247 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p248",
+      "kind": "equation",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "[2i:2i+1] and Sj = Pj−1",
+      "target": "",
+      "locator": "p248 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p249",
+      "kind": "paragraph",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": true,
+      "source": "i=0 ei(m−n)θi, and let hd/2 = 0 and S0 = 0, we can rewrite the summation using Abel transformation d/2−1 X d/2−1 X d/2−1 X",
+      "target": "i=0 ei(m−n)θi，并令 hd/2 = 0、S0 = 0，则可利用 Abel 变换重写该求和式 d/2−1 X d/2−1 X d/2−1 X",
+      "locator": "p249 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p250",
+      "kind": "equation",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "[2i:2i+1]ei(m−n)θi =",
+      "target": "",
+      "locator": "p250 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p251",
+      "kind": "equation",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "Si+1(hi+1 −hi). (36)",
+      "target": "",
+      "locator": "p251 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p252",
+      "kind": "equation",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "hi(Si+1 −Si) = −",
+      "target": "",
+      "locator": "p252 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p253",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "Thus,",
+      "target": "",
+      "locator": "p253 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p254",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "d/2−1 X",
+      "target": "",
+      "locator": "p254 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p255",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "d/2−1 X",
+      "target": "",
+      "locator": "p255 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p256",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "=",
+      "target": "",
+      "locator": "p256 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p257",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "[2i:2i+1]ei(m−n)θi",
+      "target": "",
+      "locator": "p257 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p258",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "Si+1(hi+1 −hi)",
+      "target": "",
+      "locator": "p258 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p259",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "d/2−1 X",
+      "target": "",
+      "locator": "p259 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p260",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "≤",
+      "target": "",
+      "locator": "p260 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p261",
+      "kind": "equation",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "|Si+1||(hi+1 −hi)|",
+      "target": "",
+      "locator": "p261 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p262",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "\u0001 d/2−1 X",
+      "target": "",
+      "locator": "p262 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p263",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "\u0000",
+      "target": "",
+      "locator": "p263 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p264",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "≤",
+      "target": "",
+      "locator": "p264 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p265",
+      "kind": "equation",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "|Si+1|",
+      "target": "",
+      "locator": "p265 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p266",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "i |hi+1 −hi|",
+      "target": "",
+      "locator": "p266 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p267",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "max",
+      "target": "",
+      "locator": "p267 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p268",
+      "kind": "figure_text",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "Pd/2",
+      "target": "",
+      "locator": "p268 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p269",
+      "kind": "table_row",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": false,
+      "source": "Note that the value of 1 d/2",
+      "target": "",
+      "locator": "p269 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p270",
+      "kind": "paragraph",
+      "section": "3.4.3 Long-term decay of RoPE",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": true,
+      "source": "i=1 |Si| decay with the relative distance m −n increases by setting θi = 10000−2i/d, as shown in Figure (2).",
+      "target": "i=1 |Si| 会随着相对距离 m −n 的增大而衰减，只需设置 θi = 10000−2i/d，如图 (2) 所示。",
+      "locator": "p270 · §3.4.3 Long-term decay of RoPE · p.8"
+    },
+    {
+      "id": "p271",
+      "kind": "heading",
+      "section": "4 Experiments and Evaluation",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": true,
+      "source": "4 Experiments and Evaluation",
+      "target": "4 实验与评估",
+      "locator": "p271 · §4 Experiments and Evaluation · p.8"
+    },
+    {
+      "id": "p272",
+      "kind": "paragraph",
+      "section": "4 Experiments and Evaluation",
+      "page_start": 8,
+      "page_end": 8,
+      "translated": true,
+      "source": "We evaluate the proposed RoFormer on various NLP tasks as follows. We validate the performance of the proposed solution on machine translation task Section (4.1). Then, we compare our RoPE implementation with BERTDevlin et al. [2019] during the pre-training stage in Section (4.2). Based on the pre-trained model, in Section (4.3), we further carry out evaluations across different downstream tasks from GLUE benchmarksSingh et al. [2018]. In Addition, we conduct experiments using the proposed RoPE with the linear attention of PerFormer Choromanski et al. [2020] in",
+      "target": "我们按如下方式在各种 NLP 任务上评估所提出的 RoFormer。我们在机器翻译任务第 (4.1) 节上验证所提解决方案的性能。然后，我们在预训练阶段将我们的 RoPE 实现与 BERTDevlin et al. [2019] 进行比较，见第 (4.2) 节。基于该预训练模型，在第 (4.3) 节中，我们进一步在来自 GLUE 基准Singh et al. [2018] 的不同下游任务上开展评估。此外，我们还使用 PerFormer Choromanski et al. [2020] 的线性注意力配合所提出的 RoPE 进行实验，详见",
+      "locator": "p272 · §4 Experiments and Evaluation · p.8"
+    },
+    {
+      "id": "p273",
+      "kind": "caption",
+      "section": "4 Experiments and Evaluation",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "Table 1: The proposed RoFormer gives better BLEU scores compared to its baseline alternative Vaswani et al. [2017] on the WMT 2014 English-to-German translation taskBojar et al. [2014].",
+      "target": "表 1：在 WMT 2014 英德翻译任务Bojar et al. [2014] 上，所提出的 RoFormer 相比其基线替代方案 Vaswani et al. [2017] 取得了更好的 BLEU 分数。",
+      "locator": "p273 · §4 Experiments and Evaluation · p.9"
+    },
+    {
+      "id": "p274",
+      "kind": "paragraph",
+      "section": "4 Experiments and Evaluation",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "Model BLEU",
+      "target": "模型 BLEU",
+      "locator": "p274 · §4 Experiments and Evaluation · p.9"
+    },
+    {
+      "id": "p275",
+      "kind": "paragraph",
+      "section": "4 Experiments and Evaluation",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "Transformer-baseVaswani et al. [2017] 27.3 RoFormer 27.5",
+      "target": "Transformer-baseVaswani et al. [2017] 27.3 RoFormer 27.5",
+      "locator": "p275 · §4 Experiments and Evaluation · p.9"
+    },
+    {
+      "id": "p276",
+      "kind": "paragraph",
+      "section": "4 Experiments and Evaluation",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "Section (4.4). By the end, additional tests on Chinese data are included in Section (4.5). All the experiments were run on two cloud severs with 4 x V100 GPUs.",
+      "target": "第 (4.4) 节。最后，在中文数据上的额外测试包含在第 (4.5) 节中。所有实验均在两台配备 4 x V100 GPU 的云服务器上运行。",
+      "locator": "p276 · §4 Experiments and Evaluation · p.9"
+    },
+    {
+      "id": "p277",
+      "kind": "heading",
+      "section": "4.1 Machine Translation",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "4.1 Machine Translation",
+      "target": "4.1 机器翻译",
+      "locator": "p277 · §4.1 Machine Translation · p.9"
+    },
+    {
+      "id": "p278",
+      "kind": "paragraph",
+      "section": "4.1 Machine Translation",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "We first demonstrate the performance of RoFormer on sequence-to-sequence language translation tasks.",
+      "target": "我们首先在序列到序列的语言翻译任务上展示 RoFormer 的性能。",
+      "locator": "p278 · §4.1 Machine Translation · p.9"
+    },
+    {
+      "id": "p279",
+      "kind": "heading",
+      "section": "4.1.1 Experimental Settings",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "4.1.1 Experimental Settings",
+      "target": "4.1.1 实验设置",
+      "locator": "p279 · §4.1.1 Experimental Settings · p.9"
+    },
+    {
+      "id": "p280",
+      "kind": "paragraph",
+      "section": "4.1.1 Experimental Settings",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "We choose the standard WMT 2014 English-German datasetBojar et al. [2014], which consists of approximately 4.5 million sentence pairs. We compare to the transformer-based baseline alternative Vaswani et al. [2017].",
+      "target": "我们选用标准的 WMT 2014 英德数据集 Bojar et al. [2014]，该数据集由约 4.5 百万个句对组成。我们与基于 transformer 的基线方案 Vaswani et al. [2017] 进行比较。",
+      "locator": "p280 · §4.1.1 Experimental Settings · p.9"
+    },
+    {
+      "id": "p281",
+      "kind": "heading",
+      "section": "4.1.2 Implementation details",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "4.1.2 Implementation details",
+      "target": "4.1.2 实现细节",
+      "locator": "p281 · §4.1.2 Implementation details · p.9"
+    },
+    {
+      "id": "p282",
+      "kind": "paragraph",
+      "section": "4.1.2 Implementation details",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "We carry out some modifications on self-attention layer of the baseline model Vaswani et al. [2017] to enable RoPE to its learning process. We replicate the setup for English-to-German translation with a vocabulary of 37k based on a joint source and target byte pair encoding(BPE)Sennrich et al. [2015]. During the evaluation, a single model is obtained by averaging the last 5 checkpoints. The result uses beam search with a beam size of 4 and length penalty 0.6. We implement the experiment in PyTorch in the fairseq toolkit (MIT License)Ott et al. [2019]. Our model is optimized with the Adam optimizer using β1 = 0.9, β2 = 0.98, learning rate is increased linearly from 1e −7 to 5e −4 and then decayed proportionally to the inverse square root of the step number. Label smoothing with 0.1 is also adopted. We report the BLEUPapineni et al. [2002] score on the test set as the final metric.",
+      "target": "我们对基线模型 Vaswani et al. [2017] 的自注意力层进行了一些修改，使其学习过程能够使用 RoPE。我们复现了英德翻译的设置，基于联合源端与目标端的字节对编码（BPE）Sennrich et al. [2015]，词表规模为 37k。在评估过程中，对最后 5 个检查点取平均得到一个单一模型。结果使用束搜索，束大小为 4，长度惩罚为 0.6。我们在 fairseq 工具包（MIT License）Ott et al. [2019] 中用 PyTorch 实现该实验。我们的模型使用 Adam 优化器进行优化，β1 = 0.9，β2 = 0.98，学习率从 1e −7 线性增加到 5e −4，然后按步数平方根的倒数成比例衰减。同时采用了 0.1 的标签平滑。我们在测试集上报告 BLEU Papineni et al. [2002] 分数作为最终指标。",
+      "locator": "p282 · §4.1.2 Implementation details · p.9"
+    },
+    {
+      "id": "p283",
+      "kind": "heading",
+      "section": "4.1.3 Results",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "4.1.3 Results",
+      "target": "4.1.3 结果",
+      "locator": "p283 · §4.1.3 Results · p.9"
+    },
+    {
+      "id": "p284",
+      "kind": "paragraph",
+      "section": "4.1.3 Results",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "We train the baseline model and our RoFormer under the same settings and report the results in Table (1). As can be seen, our model gives better BLEU scores compared to the baseline Transformer.",
+      "target": "我们在相同的设置下训练基线模型和我们的 RoFormer，并在表 1 中报告结果。可以看出，与基线 Transformer 相比，我们的模型给出了更好的 BLEU 分数。",
+      "locator": "p284 · §4.1.3 Results · p.9"
+    },
+    {
+      "id": "p285",
+      "kind": "heading",
+      "section": "4.2 Pre-training Language Modeling",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "4.2 Pre-training Language Modeling",
+      "target": "4.2 预训练语言建模",
+      "locator": "p285 · §4.2 Pre-training Language Modeling · p.9"
+    },
+    {
+      "id": "p286",
+      "kind": "paragraph",
+      "section": "4.2 Pre-training Language Modeling",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "The second experiment is to validate the performance of our proposal in terms of learning contextual representations. To achieve this, we replace the original sinusoidal position encoding of BERT with our RoPE during the pre-training step.",
+      "target": "第二个实验旨在验证我们的方案在学习上下文表示方面的性能。为此，我们在预训练步骤中用我们的 RoPE 替换 BERT 原有的正弦位置编码。",
+      "locator": "p286 · §4.2 Pre-training Language Modeling · p.9"
+    },
+    {
+      "id": "p287",
+      "kind": "heading",
+      "section": "4.2.1 Experimental Settings",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "4.2.1 Experimental Settings",
+      "target": "4.2.1 实验设置",
+      "locator": "p287 · §4.2.1 Experimental Settings · p.9"
+    },
+    {
+      "id": "p288",
+      "kind": "paragraph",
+      "section": "4.2.1 Experimental Settings",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "We use the BookCorpus Zhu et al. [2015] and the Wikipedia Corpus Foundation [2021] from Huggingface Datasets library (Apache License 2.0) for pre-training. The corpus is further split into train and validation sets at 8:2 ratio. We use the masked language-modeling (MLM) loss values of the training process as an evaluation metric. The well-known BERT Devlin et al. [2019] is adopted as our baseline model. Note that we use bert-base-uncased in our experiments.",
+      "target": "我们使用 Huggingface Datasets 库（Apache License 2.0）中的 BookCorpus Zhu et al. [2015] 和 Wikipedia Corpus Foundation [2021] 进行预训练。语料进一步按 8:2 的比例划分为训练集和验证集。我们使用训练过程中的掩码语言建模（MLM）损失值作为评估指标。我们采用广为人知的 BERT Devlin et al. [2019] 作为基线模型。注意，我们在实验中使用的是 bert-base-uncased。",
+      "locator": "p288 · §4.2.1 Experimental Settings · p.9"
+    },
+    {
+      "id": "p289",
+      "kind": "heading",
+      "section": "4.2.2 Implementation details",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "4.2.2 Implementation details",
+      "target": "4.2.2 实现细节",
+      "locator": "p289 · §4.2.2 Implementation details · p.9"
+    },
+    {
+      "id": "p290",
+      "kind": "paragraph",
+      "section": "4.2.2 Implementation details",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "For RoFormer, we replace the sinusoidal position encoding in the self-attention block of the baseline model with our proposed RoPE and realizes self-attention according to Equation (16). We train both BERT and RoFormer with batch size 64 and maximum sequence length of 512 for 100k steps. AdamW Loshchilov and Hutter [2017] is used as the optimizer with learning rate 1e-5.",
+      "target": "对于 RoFormer，我们将基线模型自注意力模块中的正弦位置编码替换为我们提出的 RoPE，并按照式 (16) 实现自注意力。我们以批大小 64、最大序列长度 512 训练 BERT 和 RoFormer 各 100k 步。使用 AdamW Loshchilov and Hutter [2017] 作为优化器，学习率为 1e-5。",
+      "locator": "p290 · §4.2.2 Implementation details · p.9"
+    },
+    {
+      "id": "p291",
+      "kind": "heading",
+      "section": "4.2.3 Results",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "4.2.3 Results",
+      "target": "4.2.3 结果",
+      "locator": "p291 · §4.2.3 Results · p.9"
+    },
+    {
+      "id": "p292",
+      "kind": "paragraph",
+      "section": "4.2.3 Results",
+      "page_start": 9,
+      "page_end": 9,
+      "translated": true,
+      "source": "The MLM loss during pre-training is shown on the left plot of Figure (3). Compare to the vanilla BERT, RoFormer experiences faster convergence.",
+      "target": "预训练过程中的 MLM 损失展示在图 3 的左图中。与原始 BERT 相比，RoFormer 的收敛更快。",
+      "locator": "p292 · §4.2.3 Results · p.9"
+    },
+    {
+      "id": "p293",
+      "kind": "paragraph",
+      "section": "4.2.3 Results",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "RoFormer BERT",
+      "target": "RoFormer BERT",
+      "locator": "p293 · §4.2.3 Results · p.10"
+    },
+    {
+      "id": "p294",
+      "kind": "paragraph",
+      "section": "4.2.3 Results",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "PerFormer w/. RoPE PerFormer w/o. RoPE",
+      "target": "PerFormer w/. RoPE PerFormer w/o. RoPE",
+      "locator": "p294 · §4.2.3 Results · p.10"
+    },
+    {
+      "id": "p295",
+      "kind": "paragraph",
+      "section": "4.2.3 Results",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "MLM Loss",
+      "target": "MLM 损失",
+      "locator": "p295 · §4.2.3 Results · p.10"
+    },
+    {
+      "id": "p296",
+      "kind": "paragraph",
+      "section": "4.2.3 Results",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "LM Loss",
+      "target": "LM 损失",
+      "locator": "p296 · §4.2.3 Results · p.10"
+    },
+    {
+      "id": "p297",
+      "kind": "table_row",
+      "section": "4.2.3 Results",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": false,
+      "source": "0 50 100 150 200 250 Train Steps (K)",
+      "target": "",
+      "locator": "p297 · §4.2.3 Results · p.10"
+    },
+    {
+      "id": "p298",
+      "kind": "table_row",
+      "section": "4.2.3 Results",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": false,
+      "source": "0 20 40 60 80 100 Train Steps (K)",
+      "target": "",
+      "locator": "p298 · §4.2.3 Results · p.10"
+    },
+    {
+      "id": "p299",
+      "kind": "caption",
+      "section": "4.2.3 Results",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "Figure 3: Evaluation of RoPE in language modeling pre-training. Left: training loss for BERT and RoFormer. Right: training loss for PerFormer with and without RoPE.",
+      "target": "图 3：RoPE 在语言建模预训练中的评估。左：BERT 与 RoFormer 的训练损失。右：PerFormer 在使用与不使用 RoPE 时的训练损失。",
+      "locator": "p299 · §4.2.3 Results · p.10"
+    },
+    {
+      "id": "p300",
+      "kind": "heading",
+      "section": "4.3 Fine-tuning on GLUE tasks",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "4.3 Fine-tuning on GLUE tasks",
+      "target": "4.3 在 GLUE 任务上的微调",
+      "locator": "p300 · §4.3 Fine-tuning on GLUE tasks · p.10"
+    },
+    {
+      "id": "p301",
+      "kind": "paragraph",
+      "section": "4.3 Fine-tuning on GLUE tasks",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "Consistent with the previous experiments, we fine-tune the weights of our pre-trained RoFormer across various GLUE tasks in order to evaluate its generalization ability on the downstream NLP tasks.",
+      "target": "与前文实验一致，我们在各种 GLUE 任务上微调预训练好的 RoFormer 的权重，以评估其在下游 NLP 任务上的泛化能力。",
+      "locator": "p301 · §4.3 Fine-tuning on GLUE tasks · p.10"
+    },
+    {
+      "id": "p302",
+      "kind": "heading",
+      "section": "4.3.1 Experimental Settings",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "4.3.1 Experimental Settings",
+      "target": "4.3.1 实验设置",
+      "locator": "p302 · §4.3.1 Experimental Settings · p.10"
+    },
+    {
+      "id": "p303",
+      "kind": "paragraph",
+      "section": "4.3.1 Experimental Settings",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "We look at several datasets from GLUE, i.e. MRPC Dolan and Brockett [2005], SST-2 Socher et al. [2013], QNLI Rajpurkar et al. [2016], STS-B Al-Natsheh [2017], QQP Chen et al. [2018b] and MNLI Williams et al. [2018]. We use F1-score for MRPC and QQP dataset, spearman correlation for STS-B, and accuracy for the remaining as the evaluation metrics.",
+      "target": "我们考察了 GLUE 中的若干数据集，即 MRPC Dolan and Brockett [2005]、SST-2 Socher et al. [2013]、QNLI Rajpurkar et al. [2016]、STS-B Al-Natsheh [2017]、QQP Chen et al. [2018b] 和 MNLI Williams et al. [2018]。我们对 MRPC 和 QQP 数据集使用 F1 分数，对 STS-B 使用斯皮尔曼相关系数，对剩余数据集使用准确率作为评估指标。",
+      "locator": "p303 · §4.3.1 Experimental Settings · p.10"
+    },
+    {
+      "id": "p304",
+      "kind": "heading",
+      "section": "4.3.2 Implementation details",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "4.3.2 Implementation details",
+      "target": "4.3.2 实现细节",
+      "locator": "p304 · §4.3.2 Implementation details · p.10"
+    },
+    {
+      "id": "p305",
+      "kind": "paragraph",
+      "section": "4.3.2 Implementation details",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "We use Huggingface Transformers library (Apache License 2.0)Wolf et al. [2020] to fine-tune each of the aforementioned downstream tasks for 3 epochs, with a maximum sequence length of 512, batch size of 32 and learning rates 2,3,4,5e-5. Following Devlin et al. [2019], we report the best-averaged results on the validation set.",
+      "target": "我们使用 Huggingface Transformers 库（Apache License 2.0）Wolf et al. [2020] 对上述每个下游任务微调 3 个轮次，最大序列长度为 512，批大小为 32，学习率为 2,3,4,5e-5。遵循 Devlin et al. [2019]，我们报告验证集上的最佳平均结果。",
+      "locator": "p305 · §4.3.2 Implementation details · p.10"
+    },
+    {
+      "id": "p306",
+      "kind": "caption",
+      "section": "4.3.2 Implementation details",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "Table 2: Comparing RoFormer and BERT by fine tuning on downstream GLEU tasks.",
+      "target": "表 2：在下游 GLEU 任务上通过微调比较 RoFormer 与 BERT。",
+      "locator": "p306 · §4.3.2 Implementation details · p.10"
+    },
+    {
+      "id": "p307",
+      "kind": "table_row",
+      "section": "4.3.2 Implementation details",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": false,
+      "source": "Model MRPC SST-2 QNLI STS-B QQP MNLI(m/mm)",
+      "target": "",
+      "locator": "p307 · §4.3.2 Implementation details · p.10"
+    },
+    {
+      "id": "p308",
+      "kind": "table_row",
+      "section": "4.3.2 Implementation details",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": false,
+      "source": "BERTDevlin et al. [2019] 88.9 93.5 90.5 85.8 71.2 84.6/83.4 RoFormer 89.5 90.7 88.0 87.0 86.4 80.2/79.8",
+      "target": "",
+      "locator": "p308 · §4.3.2 Implementation details · p.10"
+    },
+    {
+      "id": "p309",
+      "kind": "heading",
+      "section": "4.3.3 Results",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "4.3.3 Results",
+      "target": "4.3.3 结果",
+      "locator": "p309 · §4.3.3 Results · p.10"
+    },
+    {
+      "id": "p310",
+      "kind": "paragraph",
+      "section": "4.3.3 Results",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "The evaluation results of the fine-tuning tasks are reported in Table (2). As can be seen, RoFormer can significantly outperform BERT in three out of six datasets, and the improvements are considerable.",
+      "target": "微调任务的评估结果报告在表 2 中。可以看出，RoFormer 在六个数据集中的三个上能够显著优于 BERT，且提升幅度可观。",
+      "locator": "p310 · §4.3.3 Results · p.10"
+    },
+    {
+      "id": "p311",
+      "kind": "heading",
+      "section": "4.4 Performer with RoPE",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "4.4 Performer with RoPE",
+      "target": "4.4 带有 RoPE 的 PerFormer",
+      "locator": "p311 · §4.4 Performer with RoPE · p.10"
+    },
+    {
+      "id": "p312",
+      "kind": "paragraph",
+      "section": "4.4 Performer with RoPE",
+      "page_start": 10,
+      "page_end": 10,
+      "translated": true,
+      "source": "Performer Choromanski et al. [2020] introduces an alternative attention mechanism, linear attention, which is designed to avoid quadratic computation cost that scales with input sequence length. As discussed in Section (3.3), the proposed RoPE can be easily implemented in the PerFormer model to realize the relative position encoding while keeping its linearly scaled complexity in self-attention. We demonstrate its performance with the pre-training task of language modeling.",
+      "target": "PerFormer Choromanski et al. [2020] 引入了一种替代的注意力机制，即线性注意力，其设计目的是避免随输入序列长度增长的二次计算开销。如第 3.3 节所述，所提出的 RoPE 可以很容易地在 PerFormer 模型中实现，从而在自注意力中实现相对位置编码，同时保持其线性伸缩的复杂度。我们通过语言建模的预训练任务展示了其性能。",
+      "locator": "p312 · §4.4 Performer with RoPE · p.10"
+    },
+    {
+      "id": "p313",
+      "kind": "heading",
+      "section": "4.4.1 Implementation details",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "4.4.1 Implementation details",
+      "target": "4.4.1 实现细节",
+      "locator": "p313 · §4.4.1 Implementation details · p.11"
+    },
+    {
+      "id": "p314",
+      "kind": "paragraph",
+      "section": "4.4.1 Implementation details",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "We carry out tests on the Enwik8 dataset Mahoney [2006], which is from English Wikipedia that includes markup, special characters and text in other languages in addition to English text. We incorporate RoPE into the 12 layer char-based PerFormer with 768 dimensions and 12 heads2. To better illustrate the efficacy of RoPE, we report the loss curves of the pre-training process with and without RoPE under the same settings, i.e., learning rate 1e-4, batch size 128 and a fixed maximum sequence length of 1024, etc.",
+      "target": "我们在 Enwik8 数据集 Mahoney [2006] 上进行测试，该数据集来自英文维基百科，除英文文本外，还包含标记、特殊字符以及其他语言的文本。我们将 RoPE 引入 768 维、12 个头的 12 层基于字符的 PerFormer。为更好地说明 RoPE 的有效性，我们报告了在相同设置（即学习率 1e-4、批大小 128 以及固定的最大序列长度 1024 等）下，使用和不使用 RoPE 的预训练过程的损失曲线。",
+      "locator": "p314 · §4.4.1 Implementation details · p.11"
+    },
+    {
+      "id": "p315",
+      "kind": "heading",
+      "section": "4.4.2 Results",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "4.4.2 Results",
+      "target": "4.4.2 结果",
+      "locator": "p315 · §4.4.2 Results · p.11"
+    },
+    {
+      "id": "p316",
+      "kind": "paragraph",
+      "section": "4.4.2 Results",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "As shown on the right plot of Figure (3), substituting RoPE into Performer leads to rapid convergence and lower loss under the same amount of training steps. These improvements, in addition to the linear complexity, make Performer more attractive.",
+      "target": "如图 3 右侧的图所示，在相同训练步数下，将 RoPE 替换进 Performer 会带来更快的收敛和更低的损失。这些改进连同线性复杂度一起，使 Performer 更具吸引力。",
+      "locator": "p316 · §4.4.2 Results · p.11"
+    },
+    {
+      "id": "p317",
+      "kind": "heading",
+      "section": "4.5 Evaluation on Chinese Data",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "4.5 Evaluation on Chinese Data",
+      "target": "4.5 中文数据上的评估",
+      "locator": "p317 · §4.5 Evaluation on Chinese Data · p.11"
+    },
+    {
+      "id": "p318",
+      "kind": "paragraph",
+      "section": "4.5 Evaluation on Chinese Data",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "In addition to experiments on English data, we show additional results on Chinese data. To validate the performance of RoFormer on long texts, we conduct experiments on long documents whose length exceeds 512 characters.",
+      "target": "除英文数据上的实验之外，我们还给出了中文数据上的额外结果。为验证 RoFormer 在长文本上的性能，我们在长度超过 512 个字符的长文档上开展实验。",
+      "locator": "p318 · §4.5 Evaluation on Chinese Data · p.11"
+    },
+    {
+      "id": "p319",
+      "kind": "heading",
+      "section": "4.5.1 Implementation",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "4.5.1 Implementation",
+      "target": "4.5.1 实现",
+      "locator": "p319 · §4.5.1 Implementation · p.11"
+    },
+    {
+      "id": "p320",
+      "kind": "paragraph",
+      "section": "4.5.1 Implementation",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "In these experiments, we carried out some modifications on WoBERT Su [2020] by replacing the absolute position embedding with our proposed RoPE. As a cross-comparison with other pre-trained Transformer-based models in Chinese, i.e. BERT Devlin et al. [2019], WoBERT Su [2020], and NEZHA Wei et al. [2019], we tabulate their tokenization level and position embedding information in Table (3).",
+      "target": "在这些实验中，我们对 WoBERT Su [2020] 作了一些修改，将绝对位置编码替换为我们提出的 RoPE。为与中文领域其他基于 Transformer 的预训练模型进行交叉比较，即 BERT Devlin et al. [2019]、WoBERT Su [2020] 和 NEZHA Wei et al. [2019]，我们在表 3 中列出了它们的词元化粒度与位置编码信息。",
+      "locator": "p320 · §4.5.1 Implementation · p.11"
+    },
+    {
+      "id": "p321",
+      "kind": "caption",
+      "section": "4.5.1 Implementation",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "Table 3: Cross-comparison between our RoFormer and other pre-trained models on Chinese data. 'abs' and 'rel' annotates absolute position embedding and relative position embedding, respectively.",
+      "target": "表 3：我们的 RoFormer 与其他预训练模型在中文数据上的交叉比较。'abs' 与 'rel' 分别表示绝对位置编码和相对位置编码。",
+      "locator": "p321 · §4.5.1 Implementation · p.11"
+    },
+    {
+      "id": "p322",
+      "kind": "table_row",
+      "section": "4.5.1 Implementation",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": false,
+      "source": "Model BERTDevlin et al. [2019] WoBERTSu [2020] NEZHAWei et al. [2019] RoFormer",
+      "target": "",
+      "locator": "p322 · §4.5.1 Implementation · p.11"
+    },
+    {
+      "id": "p323",
+      "kind": "table_row",
+      "section": "4.5.1 Implementation",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": false,
+      "source": "Tokenization level char word char word Position embedding abs. abs. rel. RoPE",
+      "target": "",
+      "locator": "p323 · §4.5.1 Implementation · p.11"
+    },
+    {
+      "id": "p324",
+      "kind": "heading",
+      "section": "4.5.2 Pre-training",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "4.5.2 Pre-training",
+      "target": "4.5.2 预训练",
+      "locator": "p324 · §4.5.2 Pre-training · p.11"
+    },
+    {
+      "id": "p325",
+      "kind": "paragraph",
+      "section": "4.5.2 Pre-training",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "We pre-train RoFormer on approximately 34GB of data collected from Chinese Wikipedia, news and forums. The pre-training is carried out in multiple stages with changing batch size and maximum input sequence length in order to adapt the model to various scenarios. As shown in Table (4), the accuracy of RoFormer elevates with an increasing upper bound of sequence length, which demonstrates the ability of RoFormer in dealing with long texts. We claim that this is the attribute to the excellent generalizability of the proposed RoPE.",
+      "target": "我们在从中文维基百科、新闻和论坛收集的约 34GB 数据上预训练 RoFormer。预训练分多个阶段进行，各阶段的批大小和最大输入序列长度会发生变化，以使模型适应各种场景。如表 4 所示，RoFormer 的准确率随序列长度上限的增加而提升，这证明了 RoFormer 处理长文本的能力。我们认为这归因于所提出的 RoPE 优异的泛化能力。",
+      "locator": "p325 · §4.5.2 Pre-training · p.11"
+    },
+    {
+      "id": "p326",
+      "kind": "caption",
+      "section": "4.5.2 Pre-training",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "Table 4: Pre-training strategy of RoFormer on Chinese dataset. The training procedure is divided into various consecutive stages. In each stage, we train the model with a specific combination of maximum sequence length and batch size.",
+      "target": "表 4：RoFormer 在中文数据集上的预训练策略。训练过程被划分为多个连续阶段。在每个阶段，我们以特定的最大序列长度与批大小的组合训练模型。",
+      "locator": "p326 · §4.5.2 Pre-training · p.11"
+    },
+    {
+      "id": "p327",
+      "kind": "table_row",
+      "section": "4.5.2 Pre-training",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": false,
+      "source": "Stage Max seq length Batch size Training steps Loss Accuracy",
+      "target": "",
+      "locator": "p327 · §4.5.2 Pre-training · p.11"
+    },
+    {
+      "id": "p328",
+      "kind": "table_row",
+      "section": "4.5.2 Pre-training",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": false,
+      "source": "1 512 256 200k 1.73 65.0% 2 1536 256 12.5k 1.61 66.8% 3 256 256 120k 1.75 64.6% 4 128 512 80k 1.83 63.4% 5 1536 256 10k 1.58 67.4% 6 512 512 30k 1.66 66.2%",
+      "target": "",
+      "locator": "p328 · §4.5.2 Pre-training · p.11"
+    },
+    {
+      "id": "p329",
+      "kind": "heading",
+      "section": "4.5.3 Downstream Tasks & Dataset",
+      "page_start": 11,
+      "page_end": 11,
+      "translated": true,
+      "source": "4.5.3 Downstream Tasks & Dataset",
+      "target": "4.5.3 下游任务与数据集",
+      "locator": "p329 · §4.5.3 Downstream Tasks & Dataset · p.11"
+    },
+    {
+      "id": "p330",
+      "kind": "paragraph",
+      "section": "4.5.3 Downstream Tasks & Dataset",
+      "page_start": 11,
+      "page_end": 12,
+      "translated": true,
+      "source": "We choose Chinese AI and Law 2019 Similar Case Matching (CAIL2019-SCM)Xiao et al. [2019] dataset to illustrate the ability of RoFormer in dealing with long texts, i.e., semantic text matching. CAIL2019-SCM contains 8964 triplets of cases published by the Supreme People's Court of China. The input triplet, denoted as (A, B and C), are fact descriptions of three cases. The task is to predict whether the pair (A, B) is closer than (A, C) under a predefined similarity measure. Note that existing methods mostly cannot perform significantly on CAIL2019-SCM dataset due to the length of documents (i.e., mostly more than 512 characters). We split train, validation and test sets based on the well-known ratio 6:2:2.",
+      "target": "我们选择中国人工智能与法律 2019 相似案例匹配（CAIL2019-SCM）Xiao et al. [2019] 数据集来展示 RoFormer 处理长文本的能力，即语义文本匹配。CAIL2019-SCM 包含中国最高人民法院公布的 8964 组案件三元组。输入三元组记为 (A, B 和 C)，是三个案件的事实描述。任务是预测在预定义的相似度度量下，(A, B) 是否比 (A, C) 更接近。需要注意的是，由于文档长度（即大多超过 512 个字符），现有方法大多无法在 CAIL2019-SCM 数据集上取得显著的表现。我们按照广为人知的 6:2:2 比例划分训练集、验证集和测试集。",
+      "locator": "p330 · §4.5.3 Downstream Tasks & Dataset · p.11-12"
+    },
+    {
+      "id": "p331",
+      "kind": "heading",
+      "section": "4.5.4 Results",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "4.5.4 Results",
+      "target": "4.5.4 结果",
+      "locator": "p331 · §4.5.4 Results · p.12"
+    },
+    {
+      "id": "p332",
+      "kind": "paragraph",
+      "section": "4.5.4 Results",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "We apply the pre-trained RoFormer model to CAIL2019-SCM with different input lengths. The model is compared with the pre-trained BERT and WoBERT model on the same pre-training data, as shown in Table (5). With short text cut-offs, i.e., 512, the result from RoFormer is comparable to WoBERT and is slightly better than the BERT implementation. However, when increasing the maximum input text length to 1024, RoFormer outperforms WoBERT by an absolute improvement of 1.5%.",
+      "target": "我们将预训练的 RoFormer 模型应用于不同输入长度的 CAIL2019-SCM。该模型与在相同预训练数据上预训练的 BERT 和 WoBERT 模型进行比较，如表 5 所示。在短文本截断的情况下，即 512，RoFormer 的结果与 WoBERT 相当，并略优于 BERT 实现。然而，当把最大输入文本长度增加到 1024 时，RoFormer 以 1.5% 的绝对提升优于 WoBERT。",
+      "locator": "p332 · §4.5.4 Results · p.12"
+    },
+    {
+      "id": "p333",
+      "kind": "caption",
+      "section": "4.5.4 Results",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "Table 5: Experiment results on CAIL2019-SCM task. Numbers in the first column denote the maximum cut-off sequence length. The results are presented in terms of percent accuracy.",
+      "target": "表 5：CAIL2019-SCM 任务上的实验结果。第一列的数字表示最大截断序列长度。结果以准确率百分比表示。",
+      "locator": "p333 · §4.5.4 Results · p.12"
+    },
+    {
+      "id": "p334",
+      "kind": "paragraph",
+      "section": "4.5.4 Results",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "Model Validation Test",
+      "target": "模型 验证集 测试集",
+      "locator": "p334 · §4.5.4 Results · p.12"
+    },
+    {
+      "id": "p335",
+      "kind": "table_row",
+      "section": "4.5.4 Results",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": false,
+      "source": "BERT-512 64.13% 67.77% WoBERT-512 64.07% 68.10% RoFormer-512 64.13% 68.29% RoFormer-1024 66.07% 69.79%",
+      "target": "",
+      "locator": "p335 · §4.5.4 Results · p.12"
+    },
+    {
+      "id": "p336",
+      "kind": "heading",
+      "section": "4.5.5 Limitations of the work",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "4.5.5 Limitations of the work",
+      "target": "4.5.5 本工作的局限性",
+      "locator": "p336 · §4.5.5 Limitations of the work · p.12"
+    },
+    {
+      "id": "p337",
+      "kind": "paragraph",
+      "section": "4.5.5 Limitations of the work",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "Although we provide theoretical groundings as well as promising experimental justifications, our method is limited by following facts:",
+      "target": "尽管我们提供了理论依据以及有前景的实验验证，但我们的方法受到以下事实的限制：",
+      "locator": "p337 · §4.5.5 Limitations of the work · p.12"
+    },
+    {
+      "id": "p338",
+      "kind": "paragraph",
+      "section": "4.5.5 Limitations of the work",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "• Despite the fact that we mathematically format the relative position relations as rotations under 2D sub-spaces, there lacks of thorough explanations on why it converges faster than baseline models that incorporates other position encoding strategies. • Although we have proved that our model has favourable property of long-term decay for intern-token products, Section (3.3), which is similar to the existing position encoding mechanisms, our model shows superior performance on long texts than peer models, we have not come up with a faithful explanation.",
+      "target": "• 尽管我们在数学上将相对位置关系表述为二维子空间下的旋转，但对于它为何比采用其他位置编码策略的基线模型收敛得更快，仍缺乏充分的解释。 • 尽管我们已证明我们的模型在词元间乘积上具有良好的远程衰减性质，第 3.3 节，这与现有的位置编码机制相似，且我们的模型在长文本上表现出优于同类模型的性能，但我们尚未提出一个忠实的解释。",
+      "locator": "p338 · §4.5.5 Limitations of the work · p.12"
+    },
+    {
+      "id": "p339",
+      "kind": "paragraph",
+      "section": "4.5.5 Limitations of the work",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "Our proposed RoFormer is built upon the Transformer-based infrastructure, which requires hardware resources for pre-training purpose.",
+      "target": "我们提出的 RoFormer 构建于基于 Transformer 的基础架构之上，这需要用于预训练目的的硬件资源。",
+      "locator": "p339 · §4.5.5 Limitations of the work · p.12"
+    },
+    {
+      "id": "p340",
+      "kind": "heading",
+      "section": "5 Conclusions",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "5 Conclusions",
+      "target": "5 结论",
+      "locator": "p340 · §5 Conclusions · p.12"
+    },
+    {
+      "id": "p341",
+      "kind": "paragraph",
+      "section": "5 Conclusions",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": true,
+      "source": "In this work, we proposed a new position embedding method that incorporates explicit relative position dependency in self-attention to enhance the performance of transformer architectures. Our theoretical analysis indicates that relative position can be naturally formulated using vector production in self-attention, with absolution position information being encoded through a rotation matrix. In addition, we mathematically illustrated the advantageous properties of the proposed method when applied to the Transformer. Finally, experiments on both English and Chinese benchmark datasets demonstrate that our method encourages faster convergence in pre-training. The experimental results also show that our proposed RoFormer can achieve better performance on long texts task.",
+      "target": "在本工作中，我们提出了一种新的位置编码方法，该方法将显式的相对位置依赖融入自注意力，以提升 Transformer 架构的性能。我们的理论分析表明，相对位置可以自然地借助自注意力中的向量乘积来表述，而绝对位置信息则通过旋转矩阵进行编码。此外，我们从数学上说明了所提方法在应用于 Transformer 时所具有的优势特性。最后，在英文与中文基准数据集上的实验表明，我们的方法能够促进预训练中更快的收敛。实验结果还表明，我们提出的 RoFormer 在长文本任务上能够取得更好的性能。",
+      "locator": "p341 · §5 Conclusions · p.12"
+    },
+    {
+      "id": "p342",
+      "kind": "heading",
+      "section": "References",
+      "page_start": 12,
+      "page_end": 12,
+      "translated": false,
+      "source": "References",
+      "target": "",
+      "locator": "p342 · §References · p.12"
+    },
+    {
+      "id": "p343",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 12,
+      "page_end": 13,
+      "translated": false,
+      "source": "Jonas Gehring, Michael Auli, David Grangier, Denis Yarats, and Yann N Dauphin. Convolutional sequence to sequence learning. In International Conference on Machine Learning, pages 1243–1252. PMLR, 2017. Md. Amirul Islam, Sen Jia, and Neil D. B. Bruce. How much position information do convolutional neural networks encode? ArXiv, abs/2001.08248, 2020. Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N Gomez, L ukasz Kaiser, and Illia Polosukhin. Attention is all you need. In I. Guyon, U. V. Luxburg, S. Bengio, H. Wallach, R. Fergus, S. Vishwanathan, and R. Garnett, editors, Advances in Neural Information Processing Systems, volume 30. Curran Associates, Inc., 2017. URL https://proceedings.neurips.cc/paper/2017/file/ 3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf. J. Devlin, Ming-Wei Chang, Kenton Lee, and Kristina Toutanova. Bert: Pre-training of deep bidirectional transformers for language understanding. In NAACL-HLT, 2019. A. Radford, Jeffrey Wu, R. Child, David Luan, Dario Amodei, and Ilya Sutskever. Language models are unsupervised multitask learners. 2019. Chulhee Yun, Srinadh Bhojanapalli, Ankit Singh Rawat, Sashank Reddi, and Sanjiv Kumar. Are transformers universal approximators of sequence-to-sequence functions? In International Conference on Learning Representations, 2020. URL https://openreview.net/forum?id=ByxRM0Ntvr. Zhenzhong Lan, Mingda Chen, Sebastian Goodman, Kevin Gimpel, Piyush Sharma, and Radu Soricut. Albert:",
+      "target": "",
+      "locator": "p343 · §References · p.12-13"
+    },
+    {
+      "id": "p344",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 13,
+      "page_end": 13,
+      "translated": false,
+      "source": "A lite bert for self-supervised learning of language representations. In International Conference on Learning Representations, 2020. URL https://openreview.net/forum?id=H1eA7AEtvS. Kevin Clark, Minh-Thang Luong, Quoc V. Le, and Christopher D. Manning. ELECTRA: Pre-training text encoders as discriminators rather than generators. In ICLR, 2020. URL https://openreview.net/pdf?id=r1xMH1BtvB. A. Radford and Karthik Narasimhan. Improving language understanding by generative pre-training. 2018. Ankur P. Parikh, Oscar Täckström, Dipanjan Das, and Jakob Uszkoreit. A decomposable attention model for natural language inference. In EMNLP, 2016. Peter Shaw, Jakob Uszkoreit, and Ashish Vaswani. Self-attention with relative position representations. In NAACL-HLT,",
+      "target": "",
+      "locator": "p344 · §References · p.13"
+    },
+    {
+      "id": "p345",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 13,
+      "page_end": 13,
+      "translated": false,
+      "source": "2018. Cheng-Zhi Anna Huang, Ashish Vaswani, Jakob Uszkoreit, Noam Shazeer, I. Simon, C. Hawthorne, Andrew M. Dai, M. Hoffman, M. Dinculescu, and D. Eck. Music transformer. arXiv: Learning, 2018. Zihang Dai, Z. Yang, Yiming Yang, J. Carbonell, Quoc V. Le, and R. Salakhutdinov. Transformer-xl: Attentive language models beyond a fixed-length context. In ACL, 2019. Z. Yang, Zihang Dai, Yiming Yang, J. Carbonell, R. Salakhutdinov, and Quoc V. Le. Xlnet: Generalized autoregressive pretraining for language understanding. In NeurIPS, 2019. Colin Raffel, Noam Shazeer, Adam Roberts, Katherine Lee, Sharan Narang, Michael Matena, Yanqi Zhou, W. Li, and Peter J. Liu. Exploring the limits of transfer learning with a unified text-to-text transformer. J. Mach. Learn. Res., 21: 140:1–140:67, 2020. Guolin Ke, Di He, and T. Liu. Rethinking positional encoding in language pre-training. ArXiv, abs/2006.15595, 2020. Pengcheng He, Xiaodong Liu, Jianfeng Gao, and Weizhu Chen. Deberta: Decoding-enhanced bert with disentangled attention. ArXiv, abs/2006.03654, 2020. Zhiheng Huang, Davis Liang, Peng Xu, and Bing Xiang. Improve transformer models with better relative position embeddings. In Findings of the Association for Computational Linguistics: EMNLP 2020, pages 3327–3335, Online, November 2020. Association for Computational Linguistics. doi:10.18653/v1/2020.findings-emnlp.298. URL https://www.aclweb.org/anthology/2020.findings-emnlp.298. Xuanqing Liu, Hsiang-Fu Yu, Inderjit S. Dhillon, and Cho-Jui Hsieh. Learning to encode position for transformer with continuous dynamical model. In Proceedings of the 37th International Conference on Machine Learning, ICML 2020, 13-18 July 2020, Virtual Event, volume 119 of Proceedings of Machine Learning Research, pages 6327–6335. PMLR, 2020. URL http://proceedings.mlr.press/v119/liu20n.html. Tian Qi Chen, Yulia Rubanova, Jesse Bettencourt, and David Duvenaud. Neural ordinary differential equations. In Samy Bengio, Hanna M. Wallach, Hugo Larochelle, Kristen Grauman, Nicolò Cesa-Bianchi, and Roman Garnett, editors, Advances in Neural Information Processing Systems 31: Annual Conference on Neural Information Processing Systems 2018, NeurIPS 2018, December 3-8, 2018, Montréal, Canada, pages 6572–6583, 2018a. URL https: //proceedings.neurips.cc/paper/2018/hash/69386f6bb1dfed68692a24c8686939b9-Abstract.html. Benyou Wang, Donghao Zhao, Christina Lioma, Qiuchi Li, Peng Zhang, and Jakob Grue Simonsen. Encoding word order in complex embeddings. In International Conference on Learning Representations, 2020.",
+      "target": "",
+      "locator": "p345 · §References · p.13"
+    },
+    {
+      "id": "p346",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 13,
+      "page_end": 13,
+      "translated": false,
+      "source": "URL https://openreview.net/forum?id=Hke-WTVtwr. Angelos Katharopoulos, Apoorv Vyas, Nikolaos Pappas, and François Fleuret. Transformers are rnns: Fast autoregressive transformers with linear attention. In International Conference on Machine Learning, pages 5156–5165. PMLR, 2020. Zhuoran Shen, Mingyuan Zhang, Haiyu Zhao, Shuai Yi, and Hongsheng Li. Efficient attention: Attention with linear complexities. In Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision, pages 3531–3539, 2021.",
+      "target": "",
+      "locator": "p346 · §References · p.13"
+    },
+    {
+      "id": "p347",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 14,
+      "page_end": 14,
+      "translated": false,
+      "source": "Amapreet Singh, Julian Michael, Felix Hill, Omer Levy, and Samuel Bowman. Glue: A multi-task benchmark and analysis platform for natural language understanding. 04 2018. Krzysztof Choromanski, Valerii Likhosherstov, David Dohan, Xingyou Song, A. Gane, Tamás Sarlós, Peter Hawkins, J. Davis, Afroz Mohiuddin, Lukasz Kaiser, David Belanger, Lucy J. Colwell, and Adrian Weller. Rethinking attention with performers. ArXiv, abs/2009.14794, 2020.",
+      "target": "",
+      "locator": "p347 · §References · p.14"
+    },
+    {
+      "id": "p348",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 14,
+      "page_end": 14,
+      "translated": false,
+      "source": "Ondrej Bojar, Christian Buck, Christian Federmann, Barry Haddow, Philipp Koehn, Johannes Leveling, Christof Monz, Pavel Pecina, Matt Post, Herve Saint-Amand, Radu Soricut, Lucia Specia, and Alevs Tamchyna. Findings of the 2014 workshop on statistical machine translation. pages 12–58, 06 2014. doi:10.3115/v1/W14-3302.",
+      "target": "",
+      "locator": "p348 · §References · p.14"
+    },
+    {
+      "id": "p349",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 14,
+      "page_end": 14,
+      "translated": false,
+      "source": "Rico Sennrich, Barry Haddow, and Alexandra Birch. Neural machine translation of rare words with subword units. 08",
+      "target": "",
+      "locator": "p349 · §References · p.14"
+    },
+    {
+      "id": "p350",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 14,
+      "page_end": 14,
+      "translated": false,
+      "source": "2015. Myle Ott, Sergey Edunov, Alexei Baevski, Angela Fan, Sam Gross, Nathan Ng, David Grangier, and Michael Auli.",
+      "target": "",
+      "locator": "p350 · §References · p.14"
+    },
+    {
+      "id": "p351",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 14,
+      "page_end": 14,
+      "translated": false,
+      "source": "fairseq: A fast, extensible toolkit for sequence modeling. pages 48–53, 01 2019. doi:10.18653/v1/N19-4009. Kishore Papineni, Salim Roukos, Todd Ward, and Wei Jing Zhu. Bleu: a method for automatic evaluation of machine translation. 10 2002. doi:10.3115/1073083.1073135. Yukun Zhu, Ryan Kiros, Richard Zemel, Ruslan Salakhutdinov, Raquel Urtasun, Antonio Torralba, and Sanja Fidler.",
+      "target": "",
+      "locator": "p351 · §References · p.14"
+    },
+    {
+      "id": "p352",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 14,
+      "page_end": 14,
+      "translated": false,
+      "source": "Aligning books and movies: Towards story-like visual explanations by watching movies and reading books. In arXiv preprint arXiv:1506.06724, 2015. Wikimedia Foundation. Wikimedia downloads, https://dumps.wikimedia.org, 2021. Ilya Loshchilov and Frank Hutter. Decoupled Weight Decay Regularization. arXiv e-prints, art. arXiv:1711.05101, November 2017. William B. Dolan and Chris Brockett. Automatically constructing a corpus of sentential paraphrases. In Proceedings of the Third International Workshop on Paraphrasing (IWP2005), 2005. URL https://www.aclweb.org/ anthology/I05-5002. Richard Socher, A. Perelygin, J.Y. Wu, J. Chuang, C.D. Manning, A.Y. Ng, and C. Potts. Recursive deep models for semantic compositionality over a sentiment treebank. EMNLP, 1631:1631–1642, 01 2013. Pranav Rajpurkar, Jian Zhang, Konstantin Lopyrev, and Percy Liang. Squad: 100,000+ questions for machine Hussein Al-Natsheh. Udl at semeval-2017 task 1: Semantic textual similarity estimation of english sentence pairs using regression model over pairwise features. 08 2017. Z. Chen, H. Zhang, and L. Zhang, X.and Zhao. Quora question pairs., 2018b. URL https://www.kaggle.com/c/ quora-question-pairs.",
+      "target": "",
+      "locator": "p352 · §References · p.14"
+    },
+    {
+      "id": "p353",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 14,
+      "page_end": 14,
+      "translated": false,
+      "source": "Adina Williams, Nikita Nangia, and Samuel Bowman. A broad-coverage challenge corpus for sentence understanding through inference. pages 1112–1122, 01 2018. doi:10.18653/v1/N18-1101. Thomas Wolf, Lysandre Debut, Victor Sanh, Julien Chaumond, Clement Delangue, Anthony Moi, Pierric Cistac, Tim Rault, Rémi Louf, Morgan Funtowicz, Joe Davison, Sam Shleifer, Patrick von Platen, Clara Ma, Yacine Jernite, Julien Plu, Canwen Xu, Teven Le Scao, Sylvain Gugger, Mariama Drame, Quentin Lhoest, and Alexander M. Rush. Transformers: State-of-the-art natural language processing. In Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing: System Demonstrations, pages 38–45, Online, October 2020. Association for Computational Linguistics. URL https://www.aclweb.org/anthology/2020.emnlp-demos.6. Matt Mahoney. Large text compression benchmark, http://www.mattmahoney.net/dc/text.html, 2006. Jianlin Su. Wobert: Word-based chinese bert model - zhuiyiai. Technical report, 2020. URL https://github.com/ ZhuiyiTechnology/WoBERT.",
+      "target": "",
+      "locator": "p353 · §References · p.14"
+    },
+    {
+      "id": "p354",
+      "kind": "reference",
+      "section": "References",
+      "page_start": 14,
+      "page_end": 14,
+      "translated": false,
+      "source": "Victor Junqiu Wei, Xiaozhe Ren, Xiaoguang Li, Wenyong Huang, Yi Liao, Yasheng Wang, Jiashu Lin, Xin Jiang, Xiao Chen, and Qun Liu. Nezha: Neural contextualized representation for chinese language understanding. 08 2019. Chaojun Xiao, Haoxi Zhong, Zhipeng Guo, Cunchao Tu, Zhiyuan Liu, Maosong Sun, Tianyang Zhang, Xianpei Han, Zhen hu, Heng Wang, and Jianfeng Xu. Cail2019-scm: A dataset of similar case matching in legal domain. 11 2019.",
+      "target": "",
+      "locator": "p354 · §References · p.14"
+    }
+  ],
+  "target_text": "ROFORMER：带有旋转的增强型 TRANSFORMER\n\n摘要\n\n位置编码近期在 Transformer 架构中已被证明是有效的。它能够为序列中不同位置元素之间的依赖建模提供有价值的监督。在本文中，我们首先研究了将位置信息整合到基于 Transformer 的语言模型学习过程中的各种方法。然后，我们提出了一种名为旋转位置编码（RoPE）的新方法，以有效利用位置信息。具体而言，所提出的 RoPE 用旋转矩阵编码绝对位置，同时将显式的相对位置依赖纳入自注意力公式中。值得注意的是，RoPE 带来了若干有价值的性质，包括序列长度的灵活性、词元间依赖随相对距离增大而衰减，以及使线性自注意力具备相对位置编码的能力。最后，我们在多个长文本分类基准数据集上评估了带有旋转位置编码的增强型 Transformer，也称为 RoFormer。我们的实验表明，它始终优于其替代方法。此外，我们提供了理论分析来解释一些实验结果。RoFormer 已被集成到 Huggingface 中：https://huggingface.co/docs/transformers/model_doc/roformer。\n\n关键词 预训练语言模型 · 位置信息编码 · 预训练 · 自然语言处理\n\n1 引言\n\n词的序列顺序对自然语言理解具有重要价值。基于循环神经网络（RRNs）的模型通过沿时间维度递归计算隐状态来编码词元的顺序。基于卷积神经网络（CNNs）的模型 (CNNs) Gehring et al. [2017] 通常被认为是位置无关的，但近期的工作 Islam et al. [2020] 表明，常用的填充操作可以隐式地学习位置信息。近期，建立在 Transformer Vaswani et al. [2017] 之上的预训练语言模型（PLMs）在各类自然语言处理（NLP）任务上取得了最先进的性能，包括上下文表示学习 Devlin et al. [2019]、机器翻译 Vaswani et al. [2017] 以及语言建模 Radford et al. [2019] 等。与基于 RRNs 和 CNNs 的模型不同，PLMs 利用自注意力机制从语义上捕获给定语料的上下文表示。因此，PLMs 相比 RNNs 在并行化方面取得了显著提升，并且与 CNNs1 相比提升了更长的词元内部关系的建模能力。\n\n1多层 CNN 堆叠也能捕获更长的词元内部关系，此处我们仅考虑单层设置。\n\n值得注意的是，当前 PLMs 的自注意力架构已被证明是位置无关的 Yun et al. [2020]。遵循这一论断，已有多种方法被提出以将位置信息编码到学习过程中。一方面，通过预定义函数生成的绝对位置编码 Vaswani et al. [2017] 被加到上下文表示中，而可训练的绝对位置编码则见 Gehring et al. [2017], Devlin et al. [2019], Lan et al. [2020], Clark et al. [2020], Radford et al. [2019], Radford and Narasimhan [2018]。另一方面，先前的工作 Parikh et al. [2016], Shaw et al. [2018], Huang et al. [2018], Dai et al. [2019], Yang et al. [2019], Raffel et al. [2020], Ke et al. [2020], He et al. [2020], Huang et al. [2020] 则关注相对位置编码，这类方法通常将相对位置信息编码到注意力机制中。除这些方法之外，Liu et al. [2020] 的作者提出从 Neural ODE Chen et al. [2018a] 的视角对位置编码的依赖性进行建模，Wang et al. [2020] 的作者则提出在复空间中建模位置信息。尽管这些方法有效，但它们通常将位置信息加到上下文表示中，因而使其不适用于线性自注意力架构。\n\n本文提出一种新颖的方法，即旋转位置编码（RoPE），用以将位置信息引入 PLMS 的学习过程。具体而言，RoPE 通过旋转矩阵对绝对位置进行编码，同时将显式的相对位置依赖融入自注意力公式。值得注意的是，所提出的 RoPE 凭借诸多有价值的性质而优于现有方法，这些性质包括序列长度的灵活性、词元间依赖随相对距离增大而衰减，以及使线性自注意力具备相对位置编码的能力。在各种长文本分类基准数据集上的实验结果表明，采用旋转位置编码的增强 Transformer，即 RoFormer，与基线替代方案相比能够取得更好的性能，从而证明了所提出 RoPE 的有效性。\n\n简而言之，我们的贡献有三方面，如下所示：\n\n• 我们考察了相对位置编码的现有方法，发现它们大多是基于将位置编码加到上下文表示的分解这一思想构建的。我们提出一种新颖的方法，即旋转位置编码（RoPE），以将位置信息引入 PLMS 的学习过程。其核心思想是通过将上下文表示与具有清晰理论解释的旋转矩阵相乘来编码相对位置。\n\n• 我们研究了 RoPE 的性质，并表明它随相对距离的增大而衰减，这正是自然语言编码所期望的。我们在此指出，以往基于相对位置编码的方法与线性自注意力并不兼容。\n\n• 我们在各种长文本基准数据集上评估了所提出的 RoFormer。实验表明，与同类替代方案相比，它始终能取得更好的性能。部分使用预训练语言模型的实验可在 GitHub 上获取：https://github.com/ZhuiyiTechnology/roformer。\n\n本文其余部分组织如下。我们在自注意力架构中建立位置编码问题的形式化描述，并在第（2）节回顾前人工作。随后在第（3）节描述旋转位置编码（RoPE）并研究其性质。我们在第（4）节报告实验。最后，我们在第（5）节对本文进行总结。\n\n2 背景与相关工作\n\n2.1 预备知识\n\ni=1 是由 N 个输入词元构成的序列，其中 wi 为第 i 个元素。SN 对应的词嵌入记为 EN = {xi}N\n\ni=1，其中 xi ∈Rd 是词元 wi 的 d 维词嵌入向量，不含位置信息。自注意力首先将位置信息融入词嵌入，并将其变换为查询、键和值的表示。\n\n其中 qm、kn 和 vn 分别通过 fq、fk 和 fv 融入第 m 个和第 n 个位置。随后利用查询和键的值计算注意力权重，而输出则计算为对值表示的加权和。\n\n基于 Transformer 的现有位置编码方法主要关注选择合适的函数来构成式 (1)。\n\n2.2 绝对位置编码\n\n式 (1) 的一个典型选择为\n\n其中 pi ∈Rd 是依赖于词元 xi 位置的 d 维向量。已有工作 Devlin et al. [2019]、Lan et al. [2020]、Clark et al. [2020]、Radford et al. [2019]、Radford and Narasimhan [2018] 引入了使用一组可训练向量 pi ∈{pt}L t=1 的做法，其中 L 为最大序列长度。Vaswani et al. [2017] 的作者提出使用正弦函数生成 pi。\n\n其中 pi,2t 是 d 维向量 pi 的第 2t 个元素。在下一节中，我们将表明所提出的 RoPE 从正弦函数的角度与这一直觉相关。然而，RoPE 并非将位置直接加到上下文表示上，而是提出通过与正弦函数相乘来融入相对位置信息。\n\n2.3 相对位置编码\n\nShaw et al. [2018] 的作者对式 (1) 采用了如下不同的设置：\n\nr ∈Rd 是可训练的相对位置编码。注意 r = clip(m −n, rmin, rmax) 表示位置 m 与 n 之间的相对距离。他们对该相对距离进行了截断，其假设是：超过一定距离之后，精确的相对位置信息并不有用。沿用式 (3) 的形式，Dai et al. [2019] 的作者提出将式 (2) 中的 q⊺ r, ˜pv 其中 ˜pk mkn 分解为 qW kxn + p⊺ qW kpn + p⊺ qW kpn, (6)，其核心思想是用经正弦编码的相对对应项 ˜pm−n 替换绝对位置编码 pn，同时用两个与查询位置无关的可训练向量 u 和 v 替换第三、四项中的绝对位置 pm。此外，对基于内容的键向量 xn 与基于位置的键向量 pn 所使用的 W k 加以区分，分别记作 W k 和 f W k，由此得到：\n\nq f W k˜pm−n + u⊺W ⊺\n\nqW kxn + v⊺W ⊺\n\nq f W k˜pm−n (7)\n\n值得注意的是，通过设置 fv(xj) := W vxj，值项中的位置信息被移除。后续工作 Raffel et al. [2020]、He et al. [2020]、Ke et al. [2020]、Huang et al. [2020] 沿用了这些设置，仅将相对位置信息编码进注意力权重。然而，Raffel et al. [2020] 的作者将式 (6) 改写为：\n\nqW kxn + bi,j (8) 其中 bi,j 是可训练的偏置。Ke et al. [2020] 的作者研究了式 (6) 的中间两项，发现绝对位置与词之间几乎没有相关性。Raffel et al. [2020] 的作者提出使用不同的投影矩阵对一对词或位置进行建模。\n\nqW kxn + p⊺\n\nmU⊺\n\nqUkpn + bi,j (9)\n\nHe et al. [2020] 的作者认为，两个词元的相对位置只能利用式 (6) 的中间两项才能被完整建模。因此，绝对位置编码 pm 和 pn 被简单地替换为相对位置编码 ˜pm−n：\n\nqW k˜pm−n + ˜p⊺\n\nm−nW ⊺\n\nqW kxn (10)\n\nRadford and Narasimhan [2018] 对相对位置编码的四种变体所做的比较表明，与式 (10) 相似的变体在其余三种中最为高效。总体而言，所有这些方法都试图在式 (2) 的自注意力设置下、基于式 (3) 的分解来修改式 (6)，而式 (2) 最初由 Vaswani et al. [2017] 提出。它们通常引入的做法是直接将位置信息加到上下文表示之上。与此不同，我们的方法旨在某些约束下从式 (1) 推导出相对位置编码。接下来我们将展示，通过把相对位置信息与上下文表示的旋转相结合，所推导出的方法具有更强的可解释性。\n\n3 提出的方法\n\n本节讨论我们所提出的旋转位置编码 (RoPE)。我们首先在第 3.1 节中表述相对位置编码问题，然后在第 3.2 节中推导 RoPE，并在第 3.3 节中研究其性质。\n\n3.1 问题表述\n\n基于 Transformer 的语言建模通常通过自注意力机制利用各个词元的位置信息。如式 (2) 所示，q⊺ mkn 通常能在不同位置的词元之间传递知识。为了引入相对位置信息，我们要求查询 qm 与键 kn 的内积由函数 g 来表述，而 g 仅以词嵌入 xm、xn 及其相对位置 m −n 作为输入变量。换言之，我们希望内积仅以相对形式来编码位置信息：\n\n最终目标是找到一种等价的编码机制，以求解函数 fq(xm, m) 与 fk(xn, n)，从而符合上述关系。\n\n3.2 旋转位置编码\n\n3.2.1 二维情形\n\n我们从一个维度 d = 2 的简单情形开始。在此设置下，我们利用二维平面上向量的几何性质及其复数形式来证明（更多细节参见第 3.4.1 节）：我们的表述式 (11) 的一个解为：\n\n其中 Re[·] 表示复数的实部，(W kxn)∗ 表示 (W kxn) 的共轭复数。θ ∈R 是预设的非零常数。我们还可以将 f{q,k} 写成矩阵相乘的形式：\n\n{q,k} W (12)\n\nW (11)\n\n!\n\n!\n\ncos mθ −sin mθ sin mθ cos mθ\n\nm x(2)\n\nm) 即为在二维坐标下表示的 xm。类似地，g 可被视为一个矩阵，因而使第 3.1 节中的形式化在二维情形下得以求解。具体而言，引入相对位置编码是直接的：只需将经过仿射变换的词嵌入向量按其位置索引的倍数角度进行旋转，从而解释了旋转位置编码背后的直观含义。\n\n3.2.2 一般形式\n\n为了将我们在二维情形下的结果推广到任意 xi ∈Rd，其中 d 为偶数，我们将 d 维空间划分为 d/2 个子空间，并借助内积的线性性质将它们组合起来，从而将 f{q,k} 转化为：\n\n是旋转矩阵，其预定义参数为 Θ = {θi = 10000−2(i−1)/d, i ∈[1, 2, ..., d/2]}。RoPE 的图示见图 1。将我们的 RoPE 应用于式 (2) 中的自注意力，可得：\n\nΘ 是正交矩阵，这保证了编码位置信息过程中的稳定性。此外，由于 Rd 的稀疏性\n\nΘ，如式 (16) 那样直接进行矩阵乘法在计算上并不高效；我们在理论解释中给出了另一种实现方式。\n\n先前工作所采用的位置编码方法是加性的，即式 (3) 至式 (10)；与之相对，我们的方法是乘性的。此外，当应用于自注意力时，RoPE 通过旋转矩阵乘积自然地引入相对位置信息，而不是在加性位置编码的展开式中修改各项。\n\n位置编码后的查询 / 键\n\n位置\n\n图 1：旋转位置编码(RoPE)的实现。\n\n3.3 RoPE 的性质\n\n远程衰减：遵循 Vaswani 等 [2017] 的做法，我们设定 θi = 10000−2i/d。可以证明，该设定具有远程衰减性质（详情参见第 3.4.3 节），即当相对位置增大时，内积将会衰减。该性质与如下直觉相符：相对距离较长的一对词元之间应具有较弱的联系。\n\nRoPE 与线性注意力：自注意力可以改写为更一般的形式。\n\nn=1 sim(qm, kn)vn PN\n\n原始自注意力选择 sim(qm, kn) = exp(q⊺\n\nmkn/\n\nd)。注意，原始自注意力需要为每一对词元计算查询与键的内积，其具有二次复杂度 O(N 2)。遵循 Katharopoulos 等 [2020] 的做法，线性注意力将式 (17) 重新表述为 n=1 ϕ(qm)⊺φ(kn)vn PN\n\n其中 ϕ(·)、φ(·) 通常是非负函数。Katharopoulos 等 [2020] 的作者提出了 ϕ(x) = φ(x) = elu(x)+1，并首先利用矩阵乘法的结合性质计算键与值之间的乘积。Shen 等 [2021] 使用 softmax 函数，在内积之前分别对查询和键进行归一化，这等价于 ϕ(qi) = softmax(qi) 与 ϕ(kj) = exp(kj)。关于线性注意力的更多细节，我们建议读者参阅原始论文。在本节中，我们着重讨论将 RoPE 与式 (18) 相结合。由于 RoPE 通过旋转注入位置信息，而旋转保持隐藏表示的范数不变，因此我们可以通过将旋转矩阵与非负函数的输出相乘，把 RoPE 与线性注意力结合起来。\n\n值得注意的是，我们保持分母不变，以避免除零的风险，而分子中的求和可能包含负项。尽管式 (19) 中每个值 vi 的权重并未严格按照概率归一化，但我们认为该计算仍然能够刻画值的重要性。\n\n3.4 理论解释\n\n3.4.1 二维情形下 RoPE 的推导\n\n在 d = 2 的情形下，我们考虑两个词嵌入向量 xq 与 xk，它们分别对应查询与键，位置分别为 m 与 n。根据式 (1)，它们经位置编码后的对应向量为：\n\n其中 qm 与 kn 的下标表示已编码的位置信息。假设存在一个函数 g，它定义了由 f{q,k} 所生成向量之间的内积：\n\n我们进一步要求满足以下初始条件：\n\n该式可被理解为编码了空位置信息的向量。给定这些设定，我们尝试求出 fq、fk 的一个解。首先，我们利用二维中向量的几何意义及其复数对应形式，将式 (20) 与式 (21) 中的函数分解为：\n\n其中 Rf、Rg 以及 Θf、Θg 分别是 f{q,k} 与 g 的径向分量和角向分量。将它们代入式 (21)，我们得到如下关系：\n\n相应的初始条件为：\n\n其中 ∥q∥、∥k∥ 与 θq、θk 分别是 q 和 k 在二维平面上的径向部分与角向部分。\n\n接下来，我们在式 (24) 中令 m = n，并考虑式 (25) 中的初始条件：\n\n一方面，由式 (26a) 可以构造出 Rf 的一个直接解：\n\n这表明径向函数 Rq、Rk 与 Rg 与位置信息无关。另一方面，正如在式 (26b) 中所注意到的，Θq(xq, m) −θq = Θk(xk, m) −θk 表明角向函数并不依赖于查询和键，我们令它们为 Θf := Θq = Θk，而项 Θf(x{q,k}, m) −θ{q,k} 是位置 m 的函数且与词嵌入 x{q,k} 无关，我们将其记为 ϕ(m)，从而得到：\n\n进一步，将 n = m + 1 代入式 (24) 并结合上式，我们可以得到：\n\n由于 RHS 是一个与 m 无关的常数，因此以连续整数为输入的 ϕ(m) 构成一个等差数列：\n\n其中 θ, γ ∈R 为常数且 θ 非零。为总结我们从式 (27) 到式 (30) 的解：\n\n注意，我们并未对式 (22) 中的 fq 和 fk 施加任何约束，因此 fq(xm, 0) 与 fk(xn, 0) 可以自由选择。为使我们的结果与式 (3) 可比，我们定义：\n\n然后，我们简单地将最终解的式 (31) 中的 γ 设为 0：\n\n3.4.2 旋转矩阵乘法的计算高效实现\n\n利用 Rd\n\nΘ,m 在式 (15) 中的稀疏性，可以得到一种计算效率更高的 Rd\n\nΘ 与 x ∈Rd 之乘法的实现，具体为：\n\nsin mθ1 sin mθ1 sin mθ2 sin mθ2\n\ncos mθ1 cos mθ1 cos mθ2 cos mθ2\n\n−x2\n\nx1 x2 x3 x4\n\n... sin mθd/2 sin mθd/2\n\n50 100 150 200 250 相对距离\n\n图 2：RoPE 的远程衰减。\n\n3.4.3 RoPE 的远程衰减\n\n我们可以将向量 q = W qxm 与 k = W kxn 的分量成对分组，于是式 (16) 中 RoPE 的内积可以写成复数乘法的形式。\n\n其中 q[2i:2i+1] 表示 q 的第 2i 到第 (2i + 1) 个分量。记 hi = q[2i:2i+1]k∗\n\ni=0 ei(m−n)θi，并令 hd/2 = 0、S0 = 0，则可利用 Abel 变换重写该求和式 d/2−1 X d/2−1 X d/2−1 X\n\ni=1 |Si| 会随着相对距离 m −n 的增大而衰减，只需设置 θi = 10000−2i/d，如图 (2) 所示。\n\n4 实验与评估\n\n我们按如下方式在各种 NLP 任务上评估所提出的 RoFormer。我们在机器翻译任务第 (4.1) 节上验证所提解决方案的性能。然后，我们在预训练阶段将我们的 RoPE 实现与 BERTDevlin et al. [2019] 进行比较，见第 (4.2) 节。基于该预训练模型，在第 (4.3) 节中，我们进一步在来自 GLUE 基准Singh et al. [2018] 的不同下游任务上开展评估。此外，我们还使用 PerFormer Choromanski et al. [2020] 的线性注意力配合所提出的 RoPE 进行实验，详见\n\n表 1：在 WMT 2014 英德翻译任务Bojar et al. [2014] 上，所提出的 RoFormer 相比其基线替代方案 Vaswani et al. [2017] 取得了更好的 BLEU 分数。\n\n模型 BLEU\n\nTransformer-baseVaswani et al. [2017] 27.3 RoFormer 27.5\n\n第 (4.4) 节。最后，在中文数据上的额外测试包含在第 (4.5) 节中。所有实验均在两台配备 4 x V100 GPU 的云服务器上运行。\n\n4.1 机器翻译\n\n我们首先在序列到序列的语言翻译任务上展示 RoFormer 的性能。\n\n4.1.1 实验设置\n\n我们选用标准的 WMT 2014 英德数据集 Bojar et al. [2014]，该数据集由约 4.5 百万个句对组成。我们与基于 transformer 的基线方案 Vaswani et al. [2017] 进行比较。\n\n4.1.2 实现细节\n\n我们对基线模型 Vaswani et al. [2017] 的自注意力层进行了一些修改，使其学习过程能够使用 RoPE。我们复现了英德翻译的设置，基于联合源端与目标端的字节对编码（BPE）Sennrich et al. [2015]，词表规模为 37k。在评估过程中，对最后 5 个检查点取平均得到一个单一模型。结果使用束搜索，束大小为 4，长度惩罚为 0.6。我们在 fairseq 工具包（MIT License）Ott et al. [2019] 中用 PyTorch 实现该实验。我们的模型使用 Adam 优化器进行优化，β1 = 0.9，β2 = 0.98，学习率从 1e −7 线性增加到 5e −4，然后按步数平方根的倒数成比例衰减。同时采用了 0.1 的标签平滑。我们在测试集上报告 BLEU Papineni et al. [2002] 分数作为最终指标。\n\n4.1.3 结果\n\n我们在相同的设置下训练基线模型和我们的 RoFormer，并在表 1 中报告结果。可以看出，与基线 Transformer 相比，我们的模型给出了更好的 BLEU 分数。\n\n4.2 预训练语言建模\n\n第二个实验旨在验证我们的方案在学习上下文表示方面的性能。为此，我们在预训练步骤中用我们的 RoPE 替换 BERT 原有的正弦位置编码。\n\n4.2.1 实验设置\n\n我们使用 Huggingface Datasets 库（Apache License 2.0）中的 BookCorpus Zhu et al. [2015] 和 Wikipedia Corpus Foundation [2021] 进行预训练。语料进一步按 8:2 的比例划分为训练集和验证集。我们使用训练过程中的掩码语言建模（MLM）损失值作为评估指标。我们采用广为人知的 BERT Devlin et al. [2019] 作为基线模型。注意，我们在实验中使用的是 bert-base-uncased。\n\n4.2.2 实现细节\n\n对于 RoFormer，我们将基线模型自注意力模块中的正弦位置编码替换为我们提出的 RoPE，并按照式 (16) 实现自注意力。我们以批大小 64、最大序列长度 512 训练 BERT 和 RoFormer 各 100k 步。使用 AdamW Loshchilov and Hutter [2017] 作为优化器，学习率为 1e-5。\n\n4.2.3 结果\n\n预训练过程中的 MLM 损失展示在图 3 的左图中。与原始 BERT 相比，RoFormer 的收敛更快。\n\nRoFormer BERT\n\nPerFormer w/. RoPE PerFormer w/o. RoPE\n\nMLM 损失\n\nLM 损失\n\n图 3：RoPE 在语言建模预训练中的评估。左：BERT 与 RoFormer 的训练损失。右：PerFormer 在使用与不使用 RoPE 时的训练损失。\n\n4.3 在 GLUE 任务上的微调\n\n与前文实验一致，我们在各种 GLUE 任务上微调预训练好的 RoFormer 的权重，以评估其在下游 NLP 任务上的泛化能力。\n\n4.3.1 实验设置\n\n我们考察了 GLUE 中的若干数据集，即 MRPC Dolan and Brockett [2005]、SST-2 Socher et al. [2013]、QNLI Rajpurkar et al. [2016]、STS-B Al-Natsheh [2017]、QQP Chen et al. [2018b] 和 MNLI Williams et al. [2018]。我们对 MRPC 和 QQP 数据集使用 F1 分数，对 STS-B 使用斯皮尔曼相关系数，对剩余数据集使用准确率作为评估指标。\n\n4.3.2 实现细节\n\n我们使用 Huggingface Transformers 库（Apache License 2.0）Wolf et al. [2020] 对上述每个下游任务微调 3 个轮次，最大序列长度为 512，批大小为 32，学习率为 2,3,4,5e-5。遵循 Devlin et al. [2019]，我们报告验证集上的最佳平均结果。\n\n表 2：在下游 GLEU 任务上通过微调比较 RoFormer 与 BERT。\n\n4.3.3 结果\n\n微调任务的评估结果报告在表 2 中。可以看出，RoFormer 在六个数据集中的三个上能够显著优于 BERT，且提升幅度可观。\n\n4.4 带有 RoPE 的 PerFormer\n\nPerFormer Choromanski et al. [2020] 引入了一种替代的注意力机制，即线性注意力，其设计目的是避免随输入序列长度增长的二次计算开销。如第 3.3 节所述，所提出的 RoPE 可以很容易地在 PerFormer 模型中实现，从而在自注意力中实现相对位置编码，同时保持其线性伸缩的复杂度。我们通过语言建模的预训练任务展示了其性能。\n\n4.4.1 实现细节\n\n我们在 Enwik8 数据集 Mahoney [2006] 上进行测试，该数据集来自英文维基百科，除英文文本外，还包含标记、特殊字符以及其他语言的文本。我们将 RoPE 引入 768 维、12 个头的 12 层基于字符的 PerFormer。为更好地说明 RoPE 的有效性，我们报告了在相同设置（即学习率 1e-4、批大小 128 以及固定的最大序列长度 1024 等）下，使用和不使用 RoPE 的预训练过程的损失曲线。\n\n4.4.2 结果\n\n如图 3 右侧的图所示，在相同训练步数下，将 RoPE 替换进 Performer 会带来更快的收敛和更低的损失。这些改进连同线性复杂度一起，使 Performer 更具吸引力。\n\n4.5 中文数据上的评估\n\n除英文数据上的实验之外，我们还给出了中文数据上的额外结果。为验证 RoFormer 在长文本上的性能，我们在长度超过 512 个字符的长文档上开展实验。\n\n4.5.1 实现\n\n在这些实验中，我们对 WoBERT Su [2020] 作了一些修改，将绝对位置编码替换为我们提出的 RoPE。为与中文领域其他基于 Transformer 的预训练模型进行交叉比较，即 BERT Devlin et al. [2019]、WoBERT Su [2020] 和 NEZHA Wei et al. [2019]，我们在表 3 中列出了它们的词元化粒度与位置编码信息。\n\n表 3：我们的 RoFormer 与其他预训练模型在中文数据上的交叉比较。'abs' 与 'rel' 分别表示绝对位置编码和相对位置编码。\n\n4.5.2 预训练\n\n我们在从中文维基百科、新闻和论坛收集的约 34GB 数据上预训练 RoFormer。预训练分多个阶段进行，各阶段的批大小和最大输入序列长度会发生变化，以使模型适应各种场景。如表 4 所示，RoFormer 的准确率随序列长度上限的增加而提升，这证明了 RoFormer 处理长文本的能力。我们认为这归因于所提出的 RoPE 优异的泛化能力。\n\n表 4：RoFormer 在中文数据集上的预训练策略。训练过程被划分为多个连续阶段。在每个阶段，我们以特定的最大序列长度与批大小的组合训练模型。\n\n4.5.3 下游任务与数据集\n\n我们选择中国人工智能与法律 2019 相似案例匹配（CAIL2019-SCM）Xiao et al. [2019] 数据集来展示 RoFormer 处理长文本的能力，即语义文本匹配。CAIL2019-SCM 包含中国最高人民法院公布的 8964 组案件三元组。输入三元组记为 (A, B 和 C)，是三个案件的事实描述。任务是预测在预定义的相似度度量下，(A, B) 是否比 (A, C) 更接近。需要注意的是，由于文档长度（即大多超过 512 个字符），现有方法大多无法在 CAIL2019-SCM 数据集上取得显著的表现。我们按照广为人知的 6:2:2 比例划分训练集、验证集和测试集。\n\n4.5.4 结果\n\n我们将预训练的 RoFormer 模型应用于不同输入长度的 CAIL2019-SCM。该模型与在相同预训练数据上预训练的 BERT 和 WoBERT 模型进行比较，如表 5 所示。在短文本截断的情况下，即 512，RoFormer 的结果与 WoBERT 相当，并略优于 BERT 实现。然而，当把最大输入文本长度增加到 1024 时，RoFormer 以 1.5% 的绝对提升优于 WoBERT。\n\n表 5：CAIL2019-SCM 任务上的实验结果。第一列的数字表示最大截断序列长度。结果以准确率百分比表示。\n\n模型 验证集 测试集\n\n4.5.5 本工作的局限性\n\n尽管我们提供了理论依据以及有前景的实验验证，但我们的方法受到以下事实的限制：\n\n• 尽管我们在数学上将相对位置关系表述为二维子空间下的旋转，但对于它为何比采用其他位置编码策略的基线模型收敛得更快，仍缺乏充分的解释。 • 尽管我们已证明我们的模型在词元间乘积上具有良好的远程衰减性质，第 3.3 节，这与现有的位置编码机制相似，且我们的模型在长文本上表现出优于同类模型的性能，但我们尚未提出一个忠实的解释。\n\n我们提出的 RoFormer 构建于基于 Transformer 的基础架构之上，这需要用于预训练目的的硬件资源。\n\n5 结论\n\n在本工作中，我们提出了一种新的位置编码方法，该方法将显式的相对位置依赖融入自注意力，以提升 Transformer 架构的性能。我们的理论分析表明，相对位置可以自然地借助自注意力中的向量乘积来表述，而绝对位置信息则通过旋转矩阵进行编码。此外，我们从数学上说明了所提方法在应用于 Transformer 时所具有的优势特性。最后，在英文与中文基准数据集上的实验表明，我们的方法能够促进预训练中更快的收敛。实验结果还表明，我们提出的 RoFormer 在长文本任务上能够取得更好的性能。",
+  "glossary": [
+    {
+      "en": "RoPE",
+      "zh": "RoPE",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p000",
+      "authoritative": false
+    },
+    {
+      "en": "RoFormer",
+      "zh": "RoFormer",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p000",
+      "authoritative": false
+    },
+    {
+      "en": "Rotary Position Embedding",
+      "zh": "旋转位置编码",
+      "source_variants": [
+        "rotary position embedding",
+        "rotary position embeddings",
+        "rotary embedding",
+        "Rotary Position Embeddings"
+      ],
+      "zh_variants": [
+        "旋转式位置编码",
+        "轮转位置编码"
+      ],
+      "first_at": "p000",
+      "authoritative": false
+    },
+    {
+      "en": "position embedding",
+      "zh": "位置编码",
+      "source_variants": [
+        "position embeddings",
+        "positional embedding",
+        "positional embeddings"
+      ],
+      "zh_variants": [
+        "位置嵌入"
+      ],
+      "first_at": "p010",
+      "authoritative": false
+    },
+    {
+      "en": "self-attention",
+      "zh": "自注意力",
+      "source_variants": [
+        "self attention",
+        "self-attentions"
+      ],
+      "zh_variants": [
+        "自关注"
+      ],
+      "first_at": "p006",
+      "authoritative": false
+    },
+    {
+      "en": "attention",
+      "zh": "注意力",
+      "source_variants": [],
+      "zh_variants": [
+        "关注度"
+      ],
+      "first_at": "p006",
+      "authoritative": false
+    },
+    {
+      "en": "pre-training",
+      "zh": "预训练",
+      "source_variants": [
+        "pretraining",
+        "pre-trained",
+        "pretrained"
+      ],
+      "zh_variants": [
+        "预学习"
+      ],
+      "first_at": "p002",
+      "authoritative": false
+    },
+    {
+      "en": "fine-tuning",
+      "zh": "微调",
+      "source_variants": [
+        "fine-tune",
+        "fine-tuned",
+        "finetune",
+        "finetuning"
+      ],
+      "zh_variants": [
+        "精调"
+      ],
+      "first_at": "p020",
+      "authoritative": false
+    },
+    {
+      "en": "rotation matrix",
+      "zh": "旋转矩阵",
+      "source_variants": [
+        "rotation matrices"
+      ],
+      "zh_variants": [],
+      "first_at": "p030",
+      "authoritative": false
+    },
+    {
+      "en": "rotation",
+      "zh": "旋转",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p030",
+      "authoritative": false
+    },
+    {
+      "en": "relative position",
+      "zh": "相对位置",
+      "source_variants": [
+        "relative positions",
+        "relative positional"
+      ],
+      "zh_variants": [],
+      "first_at": "p030",
+      "authoritative": false
+    },
+    {
+      "en": "absolute position",
+      "zh": "绝对位置",
+      "source_variants": [
+        "absolute positional",
+        "absolute positions"
+      ],
+      "zh_variants": [],
+      "first_at": "p030",
+      "authoritative": false
+    },
+    {
+      "en": "long-term decay",
+      "zh": "远程衰减",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p033",
+      "authoritative": false
+    },
+    {
+      "en": "position-agnostic",
+      "zh": "位置无关",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p008",
+      "authoritative": false
+    },
+    {
+      "en": "token",
+      "zh": "词元",
+      "source_variants": [
+        "tokens"
+      ],
+      "zh_variants": [
+        "令牌"
+      ],
+      "first_at": "p030",
+      "authoritative": false
+    },
+    {
+      "en": "sequence",
+      "zh": "序列",
+      "source_variants": [
+        "sequences"
+      ],
+      "zh_variants": [],
+      "first_at": "p006",
+      "authoritative": false
+    },
+    {
+      "en": "representation",
+      "zh": "表示",
+      "source_variants": [
+        "representations"
+      ],
+      "zh_variants": [
+        "表征"
+      ],
+      "first_at": "p004",
+      "authoritative": false
+    },
+    {
+      "en": "hidden state",
+      "zh": "隐状态",
+      "source_variants": [
+        "hidden states"
+      ],
+      "zh_variants": [
+        "隐藏状态"
+      ],
+      "first_at": "p030",
+      "authoritative": false
+    },
+    {
+      "en": "perplexity",
+      "zh": "困惑度",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p060",
+      "authoritative": false
+    },
+    {
+      "en": "downstream task",
+      "zh": "下游任务",
+      "source_variants": [
+        "downstream tasks"
+      ],
+      "zh_variants": [],
+      "first_at": "p004",
+      "authoritative": false
+    },
+    {
+      "en": "linear attention",
+      "zh": "线性注意力",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p033",
+      "authoritative": false
+    },
+    {
+      "en": "flash attention",
+      "zh": "FlashAttention",
+      "source_variants": [
+        "FlashAttention",
+        "flash-attention"
+      ],
+      "zh_variants": [],
+      "first_at": "p050",
+      "authoritative": false
+    },
+    {
+      "en": "BERT",
+      "zh": "BERT",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p004",
+      "authoritative": false
+    },
+    {
+      "en": "GLUE",
+      "zh": "GLUE",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p070",
+      "authoritative": false
+    },
+    {
+      "en": "NLP",
+      "zh": "NLP",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p002",
+      "authoritative": false
+    },
+    {
+      "en": "BLEU",
+      "zh": "BLEU",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p060",
+      "authoritative": false
+    },
+    {
+      "en": "CNNs",
+      "zh": "CNN",
+      "source_variants": [
+        "CNN"
+      ],
+      "zh_variants": [],
+      "first_at": "p008",
+      "authoritative": false
+    },
+    {
+      "en": "PerFormer",
+      "zh": "PerFormer",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p008",
+      "authoritative": false
+    },
+    {
+      "en": "WoBERT",
+      "zh": "WoBERT",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p070",
+      "authoritative": false
+    },
+    {
+      "en": "CAIL2019-SCM",
+      "zh": "CAIL2019-SCM",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p075",
+      "authoritative": false
+    },
+    {
+      "en": "complexity",
+      "zh": "复杂度",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p033",
+      "authoritative": false
+    },
+    {
+      "en": "convergence",
+      "zh": "收敛",
+      "source_variants": [],
+      "zh_variants": [],
+      "first_at": "p055",
+      "authoritative": false
+    },
+    {
+      "en": "generalization",
+      "zh": "泛化",
+      "source_variants": [
+        "generalisation"
+      ],
+      "zh_variants": [],
+      "first_at": "p004",
+      "authoritative": false
+    }
+  ],
+  "checks": {
+    "status": "pass",
+    "stats": {
+      "segments_translatable": 169,
+      "segments_translated": 169,
+      "segments_clean": 168,
+      "blockers": 0,
+      "warnings": 1,
+      "coverage": 1.0,
+      "segment_pass_rate": 0.9941,
+      "terminology_consistency": 1.0,
+      "numbers_checked": 282,
+      "citations_checked": 77
+    },
+    "issues": [
+      {
+        "check": "number_mismatch",
+        "severity": "warning",
+        "segment": "p072",
+        "detail": "numeric tokens do not match the source",
+        "missing_in_target": [],
+        "extra_in_target": [
+          "2"
+        ],
+        "source_excerpt": "A comparison of the four variants of the relative position embeddings Radford and Narasimhan [2018] has shown that the variant similar to Equation (10) is the most efficient among "
+      }
+    ],
+    "terminology_check": null
+  },
+  "notes": [
+    "术语一致性由脚本保证，译名是否最贴合领域习惯仍需人工判断"
+  ],
+  "sources": [
+    {
+      "kind": "pdf",
+      "path": "D:\\dsh work\\reading-03\\cases\\raw\\roformer-2104.09864.pdf",
+      "name": "roformer-2104.09864.pdf",
+      "sha256": "e9a481fbe1c8a20b7b1fa566b13102a1896c7829fa9a8b4c80528452a5ddaf79",
+      "pages": 14
+    }
+  ],
+  "uncertainty": [
+    "术语一致性由脚本保证，译名是否最贴合领域习惯仍需人工判断"
+  ],
+  "change_records": [
+    {
+      "step": "segment",
+      "tool": "segment.py",
+      "detail": "355 segments, 169 translatable"
+    },
+    {
+      "step": "glossary",
+      "tool": "glossary.py",
+      "detail": "33 locked terms"
+    },
+    {
+      "step": "translate",
+      "tool": "model",
+      "detail": "169 segments translated"
+    },
+    {
+      "step": "verify",
+      "tool": "verify.py",
+      "detail": "status=pass"
+    },
+    {
+      "step": "assemble",
+      "tool": "assemble.py",
+      "detail": "bilingual.md + translation.md"
+    }
+  ],
+  "contract_mapping": [
+    {
+      "contract_key": "paragraphs",
+      "filled_from": "bilingual",
+      "note": "段落级双语对照"
+    },
+    {
+      "contract_key": "target_text",
+      "filled_from": "translation",
+      "note": "中文译文全文"
+    },
+    {
+      "contract_key": "glossary",
+      "filled_from": "terminology",
+      "note": "术语表"
+    },
+    {
+      "contract_key": "checks",
+      "filled_from": "verification",
+      "note": "核验清单"
+    },
+    {
+      "contract_key": "notes",
+      "filled_from": "uncertainty",
+      "note": "不确定项与需人工确认项"
+    }
+  ],
+  "unmapped_contract_keys": [],
+  "deliverables": {
+    "bilingual_md": "D:\\dsh work\\reading-03\\work\\caseB\\out\\bilingual.md",
+    "translation_md": "D:\\dsh work\\reading-03\\work\\caseB\\out\\translation.md",
+    "segments_json": "D:\\dsh work\\reading-03\\work\\caseB\\segments.json",
+    "verify_report": "D:\\dsh work\\reading-03\\work\\caseB\\verify.json",
+    "verify_md": "D:\\dsh work\\reading-03\\work\\caseB\\verify.md",
+    "terminology_md": "D:\\dsh work\\reading-03\\work\\caseB\\terminology.md"
+  }
+}
